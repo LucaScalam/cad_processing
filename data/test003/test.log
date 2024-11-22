@@ -1,0 +1,1689 @@
+
+[2024-09-19 15:16:15.172444] 40 47 00 47 01 46 00 00 00 01 00 00 00 01 13 be 1b 00 47 02 4c 00 00 
+PrCode: 71; ID: 71; #Seq: 1; Health-v2 ; Time: 1 (1970-01-01 01:00:01); Uptime: 1; Battery: 5054; Temperature 27; SN: 71; ; FW: 02.76 ; Delta: 0 seconds 
+
+[2024-09-19 15:16:20.386187] 40 47 00 47 02 72 00 00 00 06 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 2; CADTEST_RX; CAD Rx Time: 6 (1970-01-01 01:00:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:16:22.482807] 40 47 00 47 03 72 00 00 00 08 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 3; CADTEST_RX; CAD Rx Time: 8 (1970-01-01 01:00:08); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:16:27.600409] 40 47 00 47 04 72 00 00 00 0d 00 02 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 4; CADTEST_RX; CAD Rx Time: 13 (1970-01-01 01:00:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 1; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:16:29.697100] 40 47 00 47 05 72 00 00 00 0f 00 02 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 5; CADTEST_RX; CAD Rx Time: 15 (1970-01-01 01:00:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 1; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:16:31.793796] 40 47 00 47 06 72 00 00 00 11 00 02 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 6; CADTEST_RX; CAD Rx Time: 17 (1970-01-01 01:00:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 1; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:16:34.622351] 40 47 00 47 07 73 00 00 00 14 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 7; CADTEST_TOUT; CAD Timeout Time: 20 (1970-01-01 01:00:20); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:16:36.911431] 40 47 00 47 08 72 00 00 00 16 00 04 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 8; CADTEST_RX; CAD Rx Time: 22 (1970-01-01 01:00:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 2; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:16:37.995569] 40 47 00 47 09 73 00 00 00 17 00 00 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 9; CADTEST_TOUT; CAD Timeout Time: 23 (1970-01-01 01:00:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:16:39.008044] 40 47 00 47 0a 72 00 00 00 18 00 04 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 10; CADTEST_RX; CAD Rx Time: 24 (1970-01-01 01:00:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 2; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:16:41.016705] 40 47 00 47 0b 73 00 00 00 1a 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 11; CADTEST_TOUT; CAD Timeout Time: 26 (1970-01-01 01:00:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:16:41.105680] 40 47 00 47 0c 72 00 00 00 1a 00 04 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 12; CADTEST_RX; CAD Rx Time: 26 (1970-01-01 01:00:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 2; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:16:47.222317] 40 47 00 47 0d 72 00 00 00 21 00 06 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 13; CADTEST_RX; CAD Rx Time: 33 (1970-01-01 01:00:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 3; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:16:49.319004] 40 47 00 47 0e 72 00 00 00 23 00 06 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 14; CADTEST_RX; CAD Rx Time: 35 (1970-01-01 01:00:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 3; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:16:51.415728] 40 47 00 47 0f 72 00 00 00 25 00 06 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 15; CADTEST_RX; CAD Rx Time: 37 (1970-01-01 01:00:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 3; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:16:57.533405] 40 47 00 47 10 72 00 00 00 2b 00 08 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 16; CADTEST_RX; CAD Rx Time: 43 (1970-01-01 01:00:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 4; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:16:59.630133] 40 47 00 47 11 72 00 00 00 2d 00 08 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 17; CADTEST_RX; CAD Rx Time: 45 (1970-01-01 01:00:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 4; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:17:01.726821] 40 47 00 47 12 72 00 00 00 2f 00 08 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 18; CADTEST_RX; CAD Rx Time: 47 (1970-01-01 01:00:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 4; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:17:06.844342] 40 47 00 47 13 72 00 00 00 34 00 0a 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 19; CADTEST_RX; CAD Rx Time: 52 (1970-01-01 01:00:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 5; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:17:08.941187] 40 47 00 47 14 72 00 00 00 36 00 0a 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 20; CADTEST_RX; CAD Rx Time: 54 (1970-01-01 01:00:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 5; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:17:11.037966] 40 47 00 47 15 72 00 00 00 38 00 0a 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 21; CADTEST_RX; CAD Rx Time: 56 (1970-01-01 01:00:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 5; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:17:17.155359] 40 47 00 47 16 72 00 00 00 3f 00 0c 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 22; CADTEST_RX; CAD Rx Time: 63 (1970-01-01 01:01:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:17:19.252269] 40 47 00 47 17 72 00 00 00 41 00 0c 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 23; CADTEST_RX; CAD Rx Time: 65 (1970-01-01 01:01:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:17:21.348901] 40 47 00 47 18 72 00 00 00 43 00 0c 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 24; CADTEST_RX; CAD Rx Time: 67 (1970-01-01 01:01:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:17:27.466387] 40 47 00 47 19 72 00 00 00 49 00 0e 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 25; CADTEST_RX; CAD Rx Time: 73 (1970-01-01 01:01:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:17:28.599025] 40 47 00 47 1a 73 00 00 00 4a 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 26; CADTEST_TOUT; CAD Timeout Time: 74 (1970-01-01 01:01:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:17:29.563022] 40 47 00 47 1b 72 00 00 00 4b 00 0e 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 27; CADTEST_RX; CAD Rx Time: 75 (1970-01-01 01:01:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:17:31.659834] 40 47 00 47 1c 72 00 00 00 4d 00 0e 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 28; CADTEST_RX; CAD Rx Time: 77 (1970-01-01 01:01:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:17:36.777369] 40 47 00 47 1d 72 00 00 00 52 00 10 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 29; CADTEST_RX; CAD Rx Time: 82 (1970-01-01 01:01:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 8; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:17:38.874037] 40 47 00 47 1e 72 00 00 00 54 00 10 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 30; CADTEST_RX; CAD Rx Time: 84 (1970-01-01 01:01:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 8; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:17:40.970818] 40 47 00 47 1f 72 00 00 00 56 00 10 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 31; CADTEST_RX; CAD Rx Time: 86 (1970-01-01 01:01:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 8; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:17:47.088220] 40 47 00 47 20 72 00 00 00 5c 00 12 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 32; CADTEST_RX; CAD Rx Time: 92 (1970-01-01 01:01:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 9; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:17:49.185044] 40 47 00 47 21 72 00 00 00 5f 00 12 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 33; CADTEST_RX; CAD Rx Time: 95 (1970-01-01 01:01:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 9; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:17:51.281703] 40 47 00 47 22 72 00 00 00 61 00 12 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 34; CADTEST_RX; CAD Rx Time: 97 (1970-01-01 01:01:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 9; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:17:57.399276] 40 47 00 47 23 72 00 00 00 67 00 14 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 35; CADTEST_RX; CAD Rx Time: 103 (1970-01-01 01:01:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 10; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:17:59.495989] 40 47 00 47 24 72 00 00 00 69 00 14 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 36; CADTEST_RX; CAD Rx Time: 105 (1970-01-01 01:01:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 10; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:18:01.592694] 40 47 00 47 25 72 00 00 00 6b 00 14 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 37; CADTEST_RX; CAD Rx Time: 107 (1970-01-01 01:01:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 10; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:18:06.710253] 40 47 00 47 26 72 00 00 00 70 00 16 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 38; CADTEST_RX; CAD Rx Time: 112 (1970-01-01 01:01:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 11; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:18:08.807083] 40 47 00 47 27 72 00 00 00 72 00 16 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 39; CADTEST_RX; CAD Rx Time: 114 (1970-01-01 01:01:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 11; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:18:10.903809] 40 47 00 47 28 72 00 00 00 74 00 16 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 40; CADTEST_RX; CAD Rx Time: 116 (1970-01-01 01:01:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 11; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:18:17.021203] 40 47 00 47 29 72 00 00 00 7a 00 18 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 41; CADTEST_RX; CAD Rx Time: 122 (1970-01-01 01:02:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 12; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:18:19.117944] 40 47 00 47 2a 72 00 00 00 7c 00 18 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 42; CADTEST_RX; CAD Rx Time: 124 (1970-01-01 01:02:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 12; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:18:21.214633] 40 47 00 47 2b 72 00 00 00 7f 00 18 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 43; CADTEST_RX; CAD Rx Time: 127 (1970-01-01 01:02:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 12; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:18:27.332186] 40 47 00 47 2c 72 00 00 00 85 00 1a 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 44; CADTEST_RX; CAD Rx Time: 133 (1970-01-01 01:02:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 13; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:18:29.429024] 40 47 00 47 2d 72 00 00 00 87 00 1a 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 45; CADTEST_RX; CAD Rx Time: 135 (1970-01-01 01:02:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 13; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:18:31.525628] 40 47 00 47 2e 72 00 00 00 89 00 1a 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 46; CADTEST_RX; CAD Rx Time: 137 (1970-01-01 01:02:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 13; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:18:37.643149] 40 47 00 47 2f 72 00 00 00 8f 00 1c 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 47; CADTEST_RX; CAD Rx Time: 143 (1970-01-01 01:02:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 14; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:18:39.739971] 40 47 00 47 30 72 00 00 00 91 00 1c 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 48; CADTEST_RX; CAD Rx Time: 145 (1970-01-01 01:02:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 14; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:18:41.836691] 40 47 00 47 31 72 00 00 00 93 00 1c 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 49; CADTEST_RX; CAD Rx Time: 147 (1970-01-01 01:02:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 14; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:18:45.020440] 40 47 00 47 32 73 00 00 00 96 00 00 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 50; CADTEST_TOUT; CAD Timeout Time: 150 (1970-01-01 01:02:30); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:18:46.954269] 40 47 00 47 33 72 00 00 00 98 00 1e 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 51; CADTEST_RX; CAD Rx Time: 152 (1970-01-01 01:02:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 15; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:18:49.050987] 40 47 00 47 34 72 00 00 00 9a 00 1e 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 52; CADTEST_RX; CAD Rx Time: 154 (1970-01-01 01:02:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 15; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:18:51.147847] 40 47 00 47 35 72 00 00 00 9d 00 1e 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 53; CADTEST_RX; CAD Rx Time: 157 (1970-01-01 01:02:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 15; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:18:57.265275] 40 47 00 47 36 72 00 00 00 a3 00 20 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 54; CADTEST_RX; CAD Rx Time: 163 (1970-01-01 01:02:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 16; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:18:59.361998] 40 47 00 47 37 72 00 00 00 a5 00 20 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 55; CADTEST_RX; CAD Rx Time: 165 (1970-01-01 01:02:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 16; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:19:01.458890] 40 47 00 47 38 72 00 00 00 a7 00 20 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 56; CADTEST_RX; CAD Rx Time: 167 (1970-01-01 01:02:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 16; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:19:07.576404] 40 47 00 47 39 72 00 00 00 ad 00 22 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 57; CADTEST_RX; CAD Rx Time: 173 (1970-01-01 01:02:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 17; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:19:09.673038] 40 47 00 47 3a 72 00 00 00 af 00 22 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 58; CADTEST_RX; CAD Rx Time: 175 (1970-01-01 01:02:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 17; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:19:11.769835] 40 47 00 47 3b 72 00 00 00 b1 00 22 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 59; CADTEST_RX; CAD Rx Time: 177 (1970-01-01 01:02:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 17; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:19:16.887382] 40 47 00 47 3c 72 00 00 00 b6 00 24 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 60; CADTEST_RX; CAD Rx Time: 182 (1970-01-01 01:03:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 18; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:19:18.984209] 40 47 00 47 3d 72 00 00 00 b8 00 24 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 61; CADTEST_RX; CAD Rx Time: 184 (1970-01-01 01:03:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 18; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:19:21.080927] 40 47 00 47 3e 72 00 00 00 ba 00 24 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 62; CADTEST_RX; CAD Rx Time: 186 (1970-01-01 01:03:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 18; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:19:22.646555] 40 47 00 47 3f 73 00 00 00 bc 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 63; CADTEST_TOUT; CAD Timeout Time: 188 (1970-01-01 01:03:08); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:19:23.796070] 40 47 00 47 40 73 00 00 00 bd 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 64; CADTEST_TOUT; CAD Timeout Time: 189 (1970-01-01 01:03:09); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:19:27.198708] 40 47 00 47 41 72 00 00 00 c1 00 26 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 65; CADTEST_RX; CAD Rx Time: 193 (1970-01-01 01:03:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 19; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:19:29.295285] 40 47 00 47 42 72 00 00 00 c3 00 26 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 66; CADTEST_RX; CAD Rx Time: 195 (1970-01-01 01:03:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 19; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:19:31.392081] 40 47 00 47 43 72 00 00 00 c5 00 26 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 67; CADTEST_RX; CAD Rx Time: 197 (1970-01-01 01:03:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 19; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:19:37.509624] 40 47 00 47 44 72 00 00 00 cb 00 28 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 68; CADTEST_RX; CAD Rx Time: 203 (1970-01-01 01:03:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 20; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:19:39.606493] 40 47 00 47 45 72 00 00 00 cd 00 28 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 69; CADTEST_RX; CAD Rx Time: 205 (1970-01-01 01:03:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 20; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:19:41.703311] 40 47 00 47 46 72 00 00 00 cf 00 28 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 70; CADTEST_RX; CAD Rx Time: 207 (1970-01-01 01:03:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 20; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:19:46.821007] 40 47 00 47 47 72 00 00 00 d4 00 2a 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 71; CADTEST_RX; CAD Rx Time: 212 (1970-01-01 01:03:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 21; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:19:48.917475] 40 47 00 47 48 72 00 00 00 d6 00 2a 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 72; CADTEST_RX; CAD Rx Time: 214 (1970-01-01 01:03:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 21; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:19:51.014176] 40 47 00 47 49 72 00 00 00 d8 00 2a 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 73; CADTEST_RX; CAD Rx Time: 216 (1970-01-01 01:03:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 21; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:19:57.131902] 40 47 00 47 4a 72 00 00 00 de 00 2c 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 74; CADTEST_RX; CAD Rx Time: 222 (1970-01-01 01:03:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 22; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:19:59.228708] 40 47 00 47 4b 72 00 00 00 e1 00 2c 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 75; CADTEST_RX; CAD Rx Time: 225 (1970-01-01 01:03:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 22; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:20:01.325491] 40 47 00 47 4c 72 00 00 00 e3 00 2c 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 76; CADTEST_RX; CAD Rx Time: 227 (1970-01-01 01:03:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 22; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:20:07.442739] 40 47 00 47 4d 72 00 00 00 e9 00 2e 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 77; CADTEST_RX; CAD Rx Time: 233 (1970-01-01 01:03:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 23; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:20:09.539526] 40 47 00 47 4e 72 00 00 00 eb 00 2e 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 78; CADTEST_RX; CAD Rx Time: 235 (1970-01-01 01:03:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 23; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:20:11.636410] 40 47 00 47 4f 72 00 00 00 ed 00 2e 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 79; CADTEST_RX; CAD Rx Time: 237 (1970-01-01 01:03:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 23; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:20:16.753818] 40 47 00 47 50 72 00 00 00 f2 00 30 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 80; CADTEST_RX; CAD Rx Time: 242 (1970-01-01 01:04:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 24; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:20:18.850524] 40 47 00 47 51 72 00 00 00 f4 00 30 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 81; CADTEST_RX; CAD Rx Time: 244 (1970-01-01 01:04:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 24; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:20:20.947280] 40 47 00 47 52 72 00 00 00 f6 00 30 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 82; CADTEST_RX; CAD Rx Time: 246 (1970-01-01 01:04:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 24; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:20:27.064926] 40 47 00 47 53 72 00 00 00 fc 00 32 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 83; CADTEST_RX; CAD Rx Time: 252 (1970-01-01 01:04:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 25; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:20:29.161871] 40 47 00 47 54 72 00 00 00 ff 00 32 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 84; CADTEST_RX; CAD Rx Time: 255 (1970-01-01 01:04:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 25; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:20:31.258403] 40 47 00 47 55 72 00 00 01 01 00 32 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 85; CADTEST_RX; CAD Rx Time: 257 (1970-01-01 01:04:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 25; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:20:37.375872] 40 47 00 47 56 72 00 00 01 07 00 34 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 86; CADTEST_RX; CAD Rx Time: 263 (1970-01-01 01:04:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 26; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:20:39.472697] 40 47 00 47 57 72 00 00 01 09 00 34 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 87; CADTEST_RX; CAD Rx Time: 265 (1970-01-01 01:04:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 26; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:20:41.569383] 40 47 00 47 58 72 00 00 01 0b 00 34 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 88; CADTEST_RX; CAD Rx Time: 267 (1970-01-01 01:04:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 26; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:20:45.846393] 40 47 00 47 59 73 00 00 01 0f 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 89; CADTEST_TOUT; CAD Timeout Time: 271 (1970-01-01 01:04:31); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:20:46.687039] 40 47 00 47 5a 72 00 00 01 10 00 36 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 90; CADTEST_RX; CAD Rx Time: 272 (1970-01-01 01:04:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 27; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:20:48.783760] 40 47 00 47 5b 72 00 00 01 12 00 36 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 91; CADTEST_RX; CAD Rx Time: 274 (1970-01-01 01:04:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 27; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:20:50.880515] 40 47 00 47 5c 72 00 00 01 14 00 36 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 92; CADTEST_RX; CAD Rx Time: 276 (1970-01-01 01:04:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 27; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:20:56.998036] 40 47 00 47 5d 72 00 00 01 1a 00 38 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 93; CADTEST_RX; CAD Rx Time: 282 (1970-01-01 01:04:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 28; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:20:59.094748] 40 47 00 47 5e 72 00 00 01 1c 00 38 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 94; CADTEST_RX; CAD Rx Time: 284 (1970-01-01 01:04:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 28; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:21:01.191545] 40 47 00 47 5f 72 00 00 01 1f 00 38 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 95; CADTEST_RX; CAD Rx Time: 287 (1970-01-01 01:04:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 28; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:21:04.096412] 40 47 00 47 60 73 00 00 01 21 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 96; CADTEST_TOUT; CAD Timeout Time: 289 (1970-01-01 01:04:49); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:21:07.309229] 40 47 00 47 61 72 00 00 01 25 00 3a 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 97; CADTEST_RX; CAD Rx Time: 293 (1970-01-01 01:04:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 29; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:21:09.406027] 40 47 00 47 62 72 00 00 01 27 00 3a 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 98; CADTEST_RX; CAD Rx Time: 295 (1970-01-01 01:04:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 29; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:21:11.502608] 40 47 00 47 63 72 00 00 01 29 00 3a 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 99; CADTEST_RX; CAD Rx Time: 297 (1970-01-01 01:04:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 29; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:21:17.620258] 40 47 00 47 64 72 00 00 01 2f 00 3c 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 100; CADTEST_RX; CAD Rx Time: 303 (1970-01-01 01:05:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 30; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:21:19.716890] 40 47 00 47 65 72 00 00 01 31 00 3c 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 101; CADTEST_RX; CAD Rx Time: 305 (1970-01-01 01:05:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 30; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:21:21.813616] 40 47 00 47 66 72 00 00 01 33 00 3c 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 102; CADTEST_RX; CAD Rx Time: 307 (1970-01-01 01:05:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 30; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:21:26.931309] 40 47 00 47 67 72 00 00 01 38 00 3e 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 103; CADTEST_RX; CAD Rx Time: 312 (1970-01-01 01:05:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 31; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:21:29.028112] 40 47 00 47 68 72 00 00 01 3a 00 3e 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 104; CADTEST_RX; CAD Rx Time: 314 (1970-01-01 01:05:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 31; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:21:31.129349] 40 47 00 47 69 72 00 00 01 3c 00 3e 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 105; CADTEST_RX; CAD Rx Time: 316 (1970-01-01 01:05:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 31; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:21:37.242253] 40 47 00 47 6a 72 00 00 01 43 00 40 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 106; CADTEST_RX; CAD Rx Time: 323 (1970-01-01 01:05:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 32; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:21:39.338956] 40 47 00 47 6b 72 00 00 01 45 00 40 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 107; CADTEST_RX; CAD Rx Time: 325 (1970-01-01 01:05:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 32; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:21:41.435721] 40 47 00 47 6c 72 00 00 01 47 00 40 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 108; CADTEST_RX; CAD Rx Time: 327 (1970-01-01 01:05:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 32; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:21:47.553431] 40 47 00 47 6d 72 00 00 01 4d 00 42 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 109; CADTEST_RX; CAD Rx Time: 333 (1970-01-01 01:05:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 33; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:21:49.650191] 40 47 00 47 6e 72 00 00 01 4f 00 42 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 110; CADTEST_RX; CAD Rx Time: 335 (1970-01-01 01:05:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 33; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:21:51.746846] 40 47 00 47 6f 72 00 00 01 51 00 42 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 111; CADTEST_RX; CAD Rx Time: 337 (1970-01-01 01:05:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 33; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:21:56.864500] 40 47 00 47 70 72 00 00 01 56 00 44 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 112; CADTEST_RX; CAD Rx Time: 342 (1970-01-01 01:05:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 34; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:21:58.961151] 40 47 00 47 71 72 00 00 01 58 00 44 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 113; CADTEST_RX; CAD Rx Time: 344 (1970-01-01 01:05:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 34; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:22:00.110821] 40 47 00 47 72 73 00 00 01 59 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 114; CADTEST_TOUT; CAD Timeout Time: 345 (1970-01-01 01:05:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:22:01.057958] 40 47 00 47 73 72 00 00 01 5a 00 44 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 115; CADTEST_RX; CAD Rx Time: 346 (1970-01-01 01:05:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 34; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:22:07.149250] 40 47 00 47 74 72 00 00 01 61 00 46 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 116; CADTEST_RX; CAD Rx Time: 353 (1970-01-01 01:05:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 35; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:22:09.246052] 40 47 00 47 75 72 00 00 01 63 00 46 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 117; CADTEST_RX; CAD Rx Time: 355 (1970-01-01 01:05:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 35; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:22:11.342756] 40 47 00 47 76 72 00 00 01 65 00 46 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 118; CADTEST_RX; CAD Rx Time: 357 (1970-01-01 01:05:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 35; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:22:12.460998] 40 47 00 47 77 73 00 00 01 66 00 00 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 119; CADTEST_TOUT; CAD Timeout Time: 358 (1970-01-01 01:05:58); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:22:17.460473] 40 47 00 47 78 72 00 00 01 6b 00 48 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 120; CADTEST_RX; CAD Rx Time: 363 (1970-01-01 01:06:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 36; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:22:19.557263] 40 47 00 47 79 72 00 00 01 6d 00 48 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 121; CADTEST_RX; CAD Rx Time: 365 (1970-01-01 01:06:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 36; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:22:21.653816] 40 47 00 47 7a 72 00 00 01 6f 00 48 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 122; CADTEST_RX; CAD Rx Time: 367 (1970-01-01 01:06:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 36; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:22:22.740880] 40 47 00 47 7b 73 00 00 01 70 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 123; CADTEST_TOUT; CAD Timeout Time: 368 (1970-01-01 01:06:08); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:22:26.771377] 40 47 00 47 7c 72 00 00 01 74 00 4a 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 124; CADTEST_RX; CAD Rx Time: 372 (1970-01-01 01:06:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 37; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:22:28.868217] 40 47 00 47 7d 72 00 00 01 76 00 4a 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 125; CADTEST_RX; CAD Rx Time: 374 (1970-01-01 01:06:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 37; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:22:30.964927] 40 47 00 47 7e 72 00 00 01 78 00 4a 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 126; CADTEST_RX; CAD Rx Time: 376 (1970-01-01 01:06:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 37; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:22:37.082466] 40 47 00 47 7f 72 00 00 01 7e 00 4c 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 127; CADTEST_RX; CAD Rx Time: 382 (1970-01-01 01:06:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 38; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:22:39.179274] 40 47 00 47 80 72 00 00 01 81 00 4c 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 128; CADTEST_RX; CAD Rx Time: 385 (1970-01-01 01:06:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 38; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:22:41.276039] 40 47 00 47 81 72 00 00 01 83 00 4c 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 129; CADTEST_RX; CAD Rx Time: 387 (1970-01-01 01:06:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 38; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:22:47.393602] 40 47 00 47 82 72 00 00 01 89 00 4e 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 130; CADTEST_RX; CAD Rx Time: 393 (1970-01-01 01:06:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 39; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:22:49.490330] 40 47 00 47 83 72 00 00 01 8b 00 4e 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 131; CADTEST_RX; CAD Rx Time: 395 (1970-01-01 01:06:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 39; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:22:51.587129] 40 47 00 47 84 72 00 00 01 8d 00 4e 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 132; CADTEST_RX; CAD Rx Time: 397 (1970-01-01 01:06:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 39; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:22:52.179097] 40 47 00 47 85 73 00 00 01 8e 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 133; CADTEST_TOUT; CAD Timeout Time: 398 (1970-01-01 01:06:38); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:22:56.705041] 40 47 00 47 86 72 00 00 01 92 00 50 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 134; CADTEST_RX; CAD Rx Time: 402 (1970-01-01 01:06:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 40; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:22:58.801709] 40 47 00 47 87 72 00 00 01 94 00 50 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 135; CADTEST_RX; CAD Rx Time: 404 (1970-01-01 01:06:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 40; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:23:00.898447] 40 47 00 47 88 72 00 00 01 96 00 50 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 136; CADTEST_RX; CAD Rx Time: 406 (1970-01-01 01:06:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 40; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:23:07.016009] 40 47 00 47 89 72 00 00 01 9c 00 52 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 137; CADTEST_RX; CAD Rx Time: 412 (1970-01-01 01:06:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 41; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:23:09.112850] 40 47 00 47 8a 72 00 00 01 9e 00 52 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 138; CADTEST_RX; CAD Rx Time: 414 (1970-01-01 01:06:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 41; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:23:11.209457] 40 47 00 47 8b 72 00 00 01 a1 00 52 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 139; CADTEST_RX; CAD Rx Time: 417 (1970-01-01 01:06:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 41; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:23:17.327046] 40 47 00 47 8c 72 00 00 01 a7 00 54 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 140; CADTEST_RX; CAD Rx Time: 423 (1970-01-01 01:07:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 42; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:23:19.423660] 40 47 00 47 8d 72 00 00 01 a9 00 54 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 141; CADTEST_RX; CAD Rx Time: 425 (1970-01-01 01:07:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 42; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:23:21.520485] 40 47 00 47 8e 72 00 00 01 ab 00 54 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 142; CADTEST_RX; CAD Rx Time: 427 (1970-01-01 01:07:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 42; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:23:27.637953] 40 47 00 47 8f 72 00 00 01 b1 00 56 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 143; CADTEST_RX; CAD Rx Time: 433 (1970-01-01 01:07:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 43; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:23:29.734733] 40 47 00 47 90 72 00 00 01 b3 00 56 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 144; CADTEST_RX; CAD Rx Time: 435 (1970-01-01 01:07:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 43; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:23:31.831424] 40 47 00 47 91 72 00 00 01 b5 00 56 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 145; CADTEST_RX; CAD Rx Time: 437 (1970-01-01 01:07:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 43; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:23:36.949018] 40 47 00 47 92 72 00 00 01 ba 00 58 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 146; CADTEST_RX; CAD Rx Time: 442 (1970-01-01 01:07:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 44; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:23:39.045785] 40 47 00 47 93 72 00 00 01 bc 00 58 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 147; CADTEST_RX; CAD Rx Time: 444 (1970-01-01 01:07:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 44; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:23:39.637931] 40 47 00 47 94 73 00 00 01 bd 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 148; CADTEST_TOUT; CAD Timeout Time: 445 (1970-01-01 01:07:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:23:41.142461] 40 47 00 47 95 72 00 00 01 bf 00 58 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 149; CADTEST_RX; CAD Rx Time: 447 (1970-01-01 01:07:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 44; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:23:42.835334] 40 47 00 47 96 73 00 00 01 c0 00 00 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 150; CADTEST_TOUT; CAD Timeout Time: 448 (1970-01-01 01:07:28); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:23:47.260087] 40 47 00 47 97 72 00 00 01 c5 00 5a 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 151; CADTEST_RX; CAD Rx Time: 453 (1970-01-01 01:07:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 45; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:23:49.356819] 40 47 00 47 98 72 00 00 01 c7 00 5a 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 152; CADTEST_RX; CAD Rx Time: 455 (1970-01-01 01:07:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 45; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:23:51.453538] 40 47 00 47 99 72 00 00 01 c9 00 5a 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 153; CADTEST_RX; CAD Rx Time: 457 (1970-01-01 01:07:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 45; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:23:57.570988] 40 47 00 47 9a 72 00 00 01 cf 00 5c 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 154; CADTEST_RX; CAD Rx Time: 463 (1970-01-01 01:07:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 46; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:23:59.667806] 40 47 00 47 9b 72 00 00 01 d1 00 5c 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 155; CADTEST_RX; CAD Rx Time: 465 (1970-01-01 01:07:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 46; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:24:01.764542] 40 47 00 47 9c 72 00 00 01 d3 00 5c 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 156; CADTEST_RX; CAD Rx Time: 467 (1970-01-01 01:07:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 46; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:24:06.882062] 40 47 00 47 9d 72 00 00 01 d8 00 5e 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 157; CADTEST_RX; CAD Rx Time: 472 (1970-01-01 01:07:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 47; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:24:08.978738] 40 47 00 47 9e 72 00 00 01 da 00 5e 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 158; CADTEST_RX; CAD Rx Time: 474 (1970-01-01 01:07:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 47; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:24:11.075494] 40 47 00 47 9f 72 00 00 01 dc 00 5e 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 159; CADTEST_RX; CAD Rx Time: 476 (1970-01-01 01:07:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 47; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:24:17.193079] 40 47 00 47 a0 72 00 00 01 e3 00 60 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 160; CADTEST_RX; CAD Rx Time: 483 (1970-01-01 01:08:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 48; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:24:17.694029] 40 47 00 47 a1 73 00 00 01 e3 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 161; CADTEST_TOUT; CAD Timeout Time: 483 (1970-01-01 01:08:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:24:19.289883] 40 47 00 47 a2 72 00 00 01 e5 00 60 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 162; CADTEST_RX; CAD Rx Time: 485 (1970-01-01 01:08:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 48; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:24:21.386553] 40 47 00 47 a3 72 00 00 01 e7 00 60 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 163; CADTEST_RX; CAD Rx Time: 487 (1970-01-01 01:08:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 48; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:24:27.504143] 40 47 00 47 a4 72 00 00 01 ed 00 62 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 164; CADTEST_RX; CAD Rx Time: 493 (1970-01-01 01:08:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 49; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:24:29.600799] 40 47 00 47 a5 72 00 00 01 ef 00 62 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 165; CADTEST_RX; CAD Rx Time: 495 (1970-01-01 01:08:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 49; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:24:31.697498] 40 47 00 47 a6 72 00 00 01 f1 00 62 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 166; CADTEST_RX; CAD Rx Time: 497 (1970-01-01 01:08:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 49; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:24:36.815127] 40 47 00 47 a7 72 00 00 01 f6 00 64 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 167; CADTEST_RX; CAD Rx Time: 502 (1970-01-01 01:08:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 50; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:24:38.911837] 40 47 00 47 a8 72 00 00 01 f8 00 64 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 168; CADTEST_RX; CAD Rx Time: 504 (1970-01-01 01:08:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 50; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:24:41.008542] 40 47 00 47 a9 72 00 00 01 fa 00 64 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 169; CADTEST_RX; CAD Rx Time: 506 (1970-01-01 01:08:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 50; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:24:47.126164] 40 47 00 47 aa 72 00 00 02 00 00 66 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 170; CADTEST_RX; CAD Rx Time: 512 (1970-01-01 01:08:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 51; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:24:49.222888] 40 47 00 47 ab 72 00 00 02 03 00 66 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 171; CADTEST_RX; CAD Rx Time: 515 (1970-01-01 01:08:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 51; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:24:51.319584] 40 47 00 47 ac 72 00 00 02 05 00 66 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 172; CADTEST_RX; CAD Rx Time: 517 (1970-01-01 01:08:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 51; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:24:57.437070] 40 47 00 47 ad 72 00 00 02 0b 00 68 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 173; CADTEST_RX; CAD Rx Time: 523 (1970-01-01 01:08:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 52; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:24:59.533877] 40 47 00 47 ae 72 00 00 02 0d 00 68 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 174; CADTEST_RX; CAD Rx Time: 525 (1970-01-01 01:08:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 52; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:25:01.630675] 40 47 00 47 af 72 00 00 02 0f 00 68 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 175; CADTEST_RX; CAD Rx Time: 527 (1970-01-01 01:08:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 52; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:25:06.748158] 40 47 00 47 b0 72 00 00 02 14 00 6a 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 176; CADTEST_RX; CAD Rx Time: 532 (1970-01-01 01:08:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 53; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:25:08.844937] 40 47 00 47 b1 72 00 00 02 16 00 6a 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 177; CADTEST_RX; CAD Rx Time: 534 (1970-01-01 01:08:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 53; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:25:10.941626] 40 47 00 47 b2 72 00 00 02 18 00 6a 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 178; CADTEST_RX; CAD Rx Time: 536 (1970-01-01 01:08:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 53; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:25:17.059184] 40 47 00 47 b3 72 00 00 02 1e 00 6c 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 179; CADTEST_RX; CAD Rx Time: 542 (1970-01-01 01:09:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 54; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:25:19.156581] 40 47 00 47 b4 72 00 00 02 21 00 6c 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 180; CADTEST_RX; CAD Rx Time: 545 (1970-01-01 01:09:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 54; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:25:21.252660] 40 47 00 47 b5 72 00 00 02 23 00 6c 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 181; CADTEST_RX; CAD Rx Time: 547 (1970-01-01 01:09:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 54; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:25:27.370114] 40 47 00 47 b6 72 00 00 02 29 00 6e 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 182; CADTEST_RX; CAD Rx Time: 553 (1970-01-01 01:09:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 55; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:25:29.392606] 40 47 00 47 b7 73 00 00 02 2b 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 183; CADTEST_TOUT; CAD Timeout Time: 555 (1970-01-01 01:09:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:25:29.466822] 40 47 00 47 b8 72 00 00 02 2b 00 6e 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 184; CADTEST_RX; CAD Rx Time: 555 (1970-01-01 01:09:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 55; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:25:31.563579] 40 47 00 47 b9 72 00 00 02 2d 00 6e 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 185; CADTEST_RX; CAD Rx Time: 557 (1970-01-01 01:09:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 55; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:25:36.682350] 40 47 00 47 ba 72 00 00 02 32 00 70 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 186; CADTEST_RX; CAD Rx Time: 562 (1970-01-01 01:09:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 56; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:25:38.778016] 40 47 00 47 bb 72 00 00 02 34 00 70 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 187; CADTEST_RX; CAD Rx Time: 564 (1970-01-01 01:09:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 56; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:25:40.874719] 40 47 00 47 bc 72 00 00 02 36 00 70 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 188; CADTEST_RX; CAD Rx Time: 566 (1970-01-01 01:09:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 56; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:25:46.992137] 40 47 00 47 bd 72 00 00 02 3c 00 72 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 189; CADTEST_RX; CAD Rx Time: 572 (1970-01-01 01:09:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 57; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:25:49.088956] 40 47 00 47 be 72 00 00 02 3e 00 72 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 190; CADTEST_RX; CAD Rx Time: 574 (1970-01-01 01:09:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 57; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:25:51.185650] 40 47 00 47 bf 72 00 00 02 41 00 72 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 191; CADTEST_RX; CAD Rx Time: 577 (1970-01-01 01:09:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 57; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:25:57.303367] 40 47 00 47 c0 72 00 00 02 47 00 74 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 192; CADTEST_RX; CAD Rx Time: 583 (1970-01-01 01:09:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 58; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:25:59.400054] 40 47 00 47 c1 72 00 00 02 49 00 74 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 193; CADTEST_RX; CAD Rx Time: 585 (1970-01-01 01:09:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 58; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:26:01.498759] 40 47 00 47 c2 72 00 00 02 4b 00 74 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 194; CADTEST_RX; CAD Rx Time: 587 (1970-01-01 01:09:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 58; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:26:07.619414] 40 47 00 47 c3 72 00 00 02 51 00 76 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 195; CADTEST_RX; CAD Rx Time: 593 (1970-01-01 01:09:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 59; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:26:09.711183] 40 47 00 47 c4 72 00 00 02 53 00 76 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 196; CADTEST_RX; CAD Rx Time: 595 (1970-01-01 01:09:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 59; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:26:11.807979] 40 47 00 47 c5 72 00 00 02 55 00 76 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 197; CADTEST_RX; CAD Rx Time: 597 (1970-01-01 01:09:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 59; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:26:16.925562] 40 47 00 47 c6 72 00 00 02 5a 00 78 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 198; CADTEST_RX; CAD Rx Time: 602 (1970-01-01 01:10:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 60; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:26:19.022167] 40 47 00 47 c7 72 00 00 02 5c 00 78 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 199; CADTEST_RX; CAD Rx Time: 604 (1970-01-01 01:10:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 60; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:26:21.118835] 40 47 00 47 c8 72 00 00 02 5e 00 78 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 200; CADTEST_RX; CAD Rx Time: 606 (1970-01-01 01:10:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 60; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:26:27.236378] 40 47 00 47 c9 72 00 00 02 65 00 7a 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 201; CADTEST_RX; CAD Rx Time: 613 (1970-01-01 01:10:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 61; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:26:29.333330] 40 47 00 47 ca 72 00 00 02 67 00 7a 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 202; CADTEST_RX; CAD Rx Time: 615 (1970-01-01 01:10:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 61; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:26:31.429824] 40 47 00 47 cb 72 00 00 02 69 00 7a 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 203; CADTEST_RX; CAD Rx Time: 617 (1970-01-01 01:10:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 61; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:26:37.547521] 40 47 00 47 cc 72 00 00 02 6f 00 7c 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 204; CADTEST_RX; CAD Rx Time: 623 (1970-01-01 01:10:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 62; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:26:39.644165] 40 47 00 47 cd 72 00 00 02 71 00 7c 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 205; CADTEST_RX; CAD Rx Time: 625 (1970-01-01 01:10:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 62; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:26:40.588993] 40 47 00 47 ce 73 00 00 02 72 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 206; CADTEST_TOUT; CAD Timeout Time: 626 (1970-01-01 01:10:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:26:41.050130] 40 47 00 47 cf 73 00 00 02 72 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 207; CADTEST_TOUT; CAD Timeout Time: 626 (1970-01-01 01:10:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:26:41.740805] 40 47 00 47 d0 72 00 00 02 73 00 7c 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 208; CADTEST_RX; CAD Rx Time: 627 (1970-01-01 01:10:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 62; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:26:46.858575] 40 47 00 47 d1 72 00 00 02 78 00 7e 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 209; CADTEST_RX; CAD Rx Time: 632 (1970-01-01 01:10:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 63; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:26:48.955183] 40 47 00 47 d2 72 00 00 02 7a 00 7e 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 210; CADTEST_RX; CAD Rx Time: 634 (1970-01-01 01:10:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 63; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:26:51.051871] 40 47 00 47 d3 72 00 00 02 7c 00 7e 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 211; CADTEST_RX; CAD Rx Time: 636 (1970-01-01 01:10:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 63; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:26:57.169466] 40 47 00 47 d4 72 00 00 02 83 00 80 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 212; CADTEST_RX; CAD Rx Time: 643 (1970-01-01 01:10:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 64; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:26:59.266197] 40 47 00 47 d5 72 00 00 02 85 00 80 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 213; CADTEST_RX; CAD Rx Time: 645 (1970-01-01 01:10:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 64; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:27:01.363096] 40 47 00 47 d6 72 00 00 02 87 00 80 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 214; CADTEST_RX; CAD Rx Time: 647 (1970-01-01 01:10:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 64; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:27:07.480800] 40 47 00 47 d7 72 00 00 02 8d 00 82 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 215; CADTEST_RX; CAD Rx Time: 653 (1970-01-01 01:10:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 65; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:27:09.577527] 40 47 00 47 d8 72 00 00 02 8f 00 82 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 216; CADTEST_RX; CAD Rx Time: 655 (1970-01-01 01:10:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 65; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:27:11.674049] 40 47 00 47 d9 72 00 00 02 91 00 82 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 217; CADTEST_RX; CAD Rx Time: 657 (1970-01-01 01:10:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 65; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:27:14.589807] 40 47 00 47 da 73 00 00 02 94 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 218; CADTEST_TOUT; CAD Timeout Time: 660 (1970-01-01 01:11:00); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:27:16.791603] 40 47 00 47 db 72 00 00 02 96 00 84 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 219; CADTEST_RX; CAD Rx Time: 662 (1970-01-01 01:11:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 66; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:27:18.888249] 40 47 00 47 dc 72 00 00 02 98 00 84 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 220; CADTEST_RX; CAD Rx Time: 664 (1970-01-01 01:11:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 66; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:27:19.830594] 40 47 00 47 dd 73 00 00 02 99 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 221; CADTEST_TOUT; CAD Timeout Time: 665 (1970-01-01 01:11:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:27:20.985168] 40 47 00 47 de 72 00 00 02 9a 00 84 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 222; CADTEST_RX; CAD Rx Time: 666 (1970-01-01 01:11:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 66; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:27:27.102702] 40 47 00 47 df 72 00 00 02 a0 00 86 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 223; CADTEST_RX; CAD Rx Time: 672 (1970-01-01 01:11:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 67; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:27:29.199534] 40 47 00 47 e0 72 00 00 02 a3 00 86 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 224; CADTEST_RX; CAD Rx Time: 675 (1970-01-01 01:11:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 67; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:27:31.296067] 40 47 00 47 e1 72 00 00 02 a5 00 86 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 225; CADTEST_RX; CAD Rx Time: 677 (1970-01-01 01:11:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 67; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:27:37.413644] 40 47 00 47 e2 72 00 00 02 ab 00 88 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 226; CADTEST_RX; CAD Rx Time: 683 (1970-01-01 01:11:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 68; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:27:39.510370] 40 47 00 47 e3 72 00 00 02 ad 00 88 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 227; CADTEST_RX; CAD Rx Time: 685 (1970-01-01 01:11:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 68; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:27:41.607120] 40 47 00 47 e4 72 00 00 02 af 00 88 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 228; CADTEST_RX; CAD Rx Time: 687 (1970-01-01 01:11:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 68; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:27:46.724659] 40 47 00 47 e5 72 00 00 02 b4 00 8a 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 229; CADTEST_RX; CAD Rx Time: 692 (1970-01-01 01:11:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 69; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:27:48.821504] 40 47 00 47 e6 72 00 00 02 b6 00 8a 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 230; CADTEST_RX; CAD Rx Time: 694 (1970-01-01 01:11:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 69; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:27:50.918165] 40 47 00 47 e7 72 00 00 02 b8 00 8a 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 231; CADTEST_RX; CAD Rx Time: 696 (1970-01-01 01:11:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 69; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:27:53.956451] 40 47 00 47 e8 73 00 00 02 bb 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 232; CADTEST_TOUT; CAD Timeout Time: 699 (1970-01-01 01:11:39); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:27:57.248389] 40 47 00 47 e9 73 00 00 02 bf 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 233; CADTEST_TOUT; CAD Timeout Time: 703 (1970-01-01 01:11:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:27:59.132483] 40 47 00 47 ea 72 00 00 02 c0 00 8c 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 234; CADTEST_RX; CAD Rx Time: 704 (1970-01-01 01:11:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 70; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:28:01.229094] 40 47 00 47 eb 72 00 00 02 c3 00 8c 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 235; CADTEST_RX; CAD Rx Time: 707 (1970-01-01 01:11:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 70; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:28:07.346698] 40 47 00 47 ec 72 00 00 02 c9 00 8e 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 236; CADTEST_RX; CAD Rx Time: 713 (1970-01-01 01:11:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 71; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:28:09.443511] 40 47 00 47 ed 72 00 00 02 cb 00 8e 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 237; CADTEST_RX; CAD Rx Time: 715 (1970-01-01 01:11:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 71; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:28:10.453599] 40 47 00 47 ee 73 00 00 02 cc 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 238; CADTEST_TOUT; CAD Timeout Time: 716 (1970-01-01 01:11:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:28:11.540211] 40 47 00 47 ef 72 00 00 02 cd 00 8e 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 239; CADTEST_RX; CAD Rx Time: 717 (1970-01-01 01:11:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 71; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:28:16.657986] 40 47 00 47 f0 72 00 00 02 d2 00 90 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 240; CADTEST_RX; CAD Rx Time: 722 (1970-01-01 01:12:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 72; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:28:18.754704] 40 47 00 47 f1 72 00 00 02 d4 00 90 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 241; CADTEST_RX; CAD Rx Time: 724 (1970-01-01 01:12:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 72; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:28:20.851374] 40 47 00 47 f2 72 00 00 02 d6 00 90 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 242; CADTEST_RX; CAD Rx Time: 726 (1970-01-01 01:12:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 72; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:28:26.968937] 40 47 00 47 f3 72 00 00 02 dc 00 92 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 243; CADTEST_RX; CAD Rx Time: 732 (1970-01-01 01:12:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 73; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:28:29.065847] 40 47 00 47 f4 72 00 00 02 de 00 92 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 244; CADTEST_RX; CAD Rx Time: 734 (1970-01-01 01:12:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 73; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:28:31.162556] 40 47 00 47 f5 72 00 00 02 e1 00 92 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 245; CADTEST_RX; CAD Rx Time: 737 (1970-01-01 01:12:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 73; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:28:37.279954] 40 47 00 47 f6 72 00 00 02 e7 00 94 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 246; CADTEST_RX; CAD Rx Time: 743 (1970-01-01 01:12:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 74; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:28:39.353680] 40 47 00 47 f7 73 00 00 02 e9 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 247; CADTEST_TOUT; CAD Timeout Time: 745 (1970-01-01 01:12:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:28:41.473474] 40 47 00 47 f8 72 00 00 02 eb 00 94 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 248; CADTEST_RX; CAD Rx Time: 747 (1970-01-01 01:12:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 74; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:28:47.591032] 40 47 00 47 f9 72 00 00 02 f1 00 96 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 249; CADTEST_RX; CAD Rx Time: 753 (1970-01-01 01:12:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 75; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:28:49.687691] 40 47 00 47 fa 72 00 00 02 f3 00 96 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 250; CADTEST_RX; CAD Rx Time: 755 (1970-01-01 01:12:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 75; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:28:51.784532] 40 47 00 47 fb 72 00 00 02 f5 00 96 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 251; CADTEST_RX; CAD Rx Time: 757 (1970-01-01 01:12:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 75; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:28:56.902065] 40 47 00 47 fc 72 00 00 02 fa 00 98 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 252; CADTEST_RX; CAD Rx Time: 762 (1970-01-01 01:12:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 76; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:28:58.998873] 40 47 00 47 fd 72 00 00 02 fc 00 98 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 253; CADTEST_RX; CAD Rx Time: 764 (1970-01-01 01:12:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 76; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:29:01.095556] 40 47 00 47 fe 72 00 00 02 fe 00 98 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 254; CADTEST_RX; CAD Rx Time: 766 (1970-01-01 01:12:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 76; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:29:07.213159] 40 47 00 47 ff 72 00 00 03 05 00 9a 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 255; CADTEST_RX; CAD Rx Time: 773 (1970-01-01 01:12:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 77; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:29:09.309831] 40 47 00 47 00 72 00 00 03 07 00 9a 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 0; CADTEST_RX; CAD Rx Time: 775 (1970-01-01 01:12:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 77; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:29:11.406668] 40 47 00 47 01 72 00 00 03 09 00 9a 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 1; CADTEST_RX; CAD Rx Time: 777 (1970-01-01 01:12:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 77; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:29:17.524249] 40 47 00 47 02 72 00 00 03 0f 00 9c 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 2; CADTEST_RX; CAD Rx Time: 783 (1970-01-01 01:13:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 78; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:29:19.621061] 40 47 00 47 03 72 00 00 03 11 00 9c 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 3; CADTEST_RX; CAD Rx Time: 785 (1970-01-01 01:13:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 78; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:29:21.717758] 40 47 00 47 04 72 00 00 03 13 00 9c 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 4; CADTEST_RX; CAD Rx Time: 787 (1970-01-01 01:13:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 78; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:29:22.417867] 40 47 00 47 05 73 00 00 03 14 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 5; CADTEST_TOUT; CAD Timeout Time: 788 (1970-01-01 01:13:08); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:29:26.835413] 40 47 00 47 06 72 00 00 03 18 00 9e 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 6; CADTEST_RX; CAD Rx Time: 792 (1970-01-01 01:13:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 79; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:29:28.932164] 40 47 00 47 07 72 00 00 03 1a 00 9e 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 7; CADTEST_RX; CAD Rx Time: 794 (1970-01-01 01:13:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 79; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:29:31.028764] 40 47 00 47 08 72 00 00 03 1c 00 9e 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 8; CADTEST_RX; CAD Rx Time: 796 (1970-01-01 01:13:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 79; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:29:33.441428] 40 47 00 47 09 73 00 00 03 1f 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 9; CADTEST_TOUT; CAD Timeout Time: 799 (1970-01-01 01:13:19); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:29:37.146372] 40 47 00 47 0a 72 00 00 03 23 00 a0 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 10; CADTEST_RX; CAD Rx Time: 803 (1970-01-01 01:13:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 80; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:29:39.243122] 40 47 00 47 0b 72 00 00 03 25 00 a0 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 11; CADTEST_RX; CAD Rx Time: 805 (1970-01-01 01:13:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 80; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:29:41.339824] 40 47 00 47 0c 72 00 00 03 27 00 a0 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 12; CADTEST_RX; CAD Rx Time: 807 (1970-01-01 01:13:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 80; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:29:46.150856] 40 47 00 47 0d 73 00 00 03 2c 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 13; CADTEST_TOUT; CAD Timeout Time: 812 (1970-01-01 01:13:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:29:46.612028] 40 47 00 47 0e 73 00 00 03 2c 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 14; CADTEST_TOUT; CAD Timeout Time: 812 (1970-01-01 01:13:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:29:47.457364] 40 47 00 47 0f 72 00 00 03 2d 00 a2 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 15; CADTEST_RX; CAD Rx Time: 813 (1970-01-01 01:13:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 81; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:29:49.554162] 40 47 00 47 10 72 00 00 03 2f 00 a2 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 16; CADTEST_RX; CAD Rx Time: 815 (1970-01-01 01:13:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 81; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:29:51.650870] 40 47 00 47 11 72 00 00 03 31 00 a2 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 17; CADTEST_RX; CAD Rx Time: 817 (1970-01-01 01:13:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 81; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:29:55.110814] 40 47 00 47 12 73 00 00 03 34 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 18; CADTEST_TOUT; CAD Timeout Time: 820 (1970-01-01 01:13:40); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:29:56.092666] 40 47 00 47 13 73 00 00 03 35 00 00 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 19; CADTEST_TOUT; CAD Timeout Time: 821 (1970-01-01 01:13:41); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:29:56.768369] 40 47 00 47 14 72 00 00 03 36 00 a4 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 20; CADTEST_RX; CAD Rx Time: 822 (1970-01-01 01:13:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 82; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:29:58.865119] 40 47 00 47 15 72 00 00 03 38 00 a4 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 21; CADTEST_RX; CAD Rx Time: 824 (1970-01-01 01:13:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 82; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:30:00.961860] 40 47 00 47 16 72 00 00 03 3a 00 a4 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 22; CADTEST_RX; CAD Rx Time: 826 (1970-01-01 01:13:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 82; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:30:07.079487] 40 47 00 47 17 72 00 00 03 40 00 a6 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 23; CADTEST_RX; CAD Rx Time: 832 (1970-01-01 01:13:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 83; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:30:09.176129] 40 47 00 47 18 72 00 00 03 43 00 a6 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 24; CADTEST_RX; CAD Rx Time: 835 (1970-01-01 01:13:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 83; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:30:11.272979] 40 47 00 47 19 72 00 00 03 45 00 a6 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 25; CADTEST_RX; CAD Rx Time: 837 (1970-01-01 01:13:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 83; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:30:17.390530] 40 47 00 47 1a 72 00 00 03 4b 00 a8 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 26; CADTEST_RX; CAD Rx Time: 843 (1970-01-01 01:14:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 84; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:30:19.487352] 40 47 00 47 1b 72 00 00 03 4d 00 a8 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 27; CADTEST_RX; CAD Rx Time: 845 (1970-01-01 01:14:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 84; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:30:21.584227] 40 47 00 47 1c 72 00 00 03 4f 00 a8 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 28; CADTEST_RX; CAD Rx Time: 847 (1970-01-01 01:14:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 84; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:30:22.890177] 40 47 00 47 1d 73 00 00 03 50 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 29; CADTEST_TOUT; CAD Timeout Time: 848 (1970-01-01 01:14:08); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:30:26.702527] 40 47 00 47 1e 72 00 00 03 54 00 aa 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 30; CADTEST_RX; CAD Rx Time: 852 (1970-01-01 01:14:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 85; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:30:28.799471] 40 47 00 47 1f 72 00 00 03 56 00 aa 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 31; CADTEST_RX; CAD Rx Time: 854 (1970-01-01 01:14:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 85; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:30:30.897415] 40 47 00 47 20 72 00 00 03 58 00 aa 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 32; CADTEST_RX; CAD Rx Time: 856 (1970-01-01 01:14:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 85; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:30:37.013510] 40 47 00 47 21 72 00 00 03 5e 00 ac 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 33; CADTEST_RX; CAD Rx Time: 862 (1970-01-01 01:14:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 86; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:30:39.090278] 40 47 00 47 22 72 00 00 03 60 00 ac 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 34; CADTEST_RX; CAD Rx Time: 864 (1970-01-01 01:14:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 86; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:30:41.186859] 40 47 00 47 23 72 00 00 03 63 00 ac 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 35; CADTEST_RX; CAD Rx Time: 867 (1970-01-01 01:14:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 86; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:30:47.304487] 40 47 00 47 24 72 00 00 03 69 00 ae 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 36; CADTEST_RX; CAD Rx Time: 873 (1970-01-01 01:14:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 87; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:30:49.401313] 40 47 00 47 25 72 00 00 03 6b 00 ae 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 37; CADTEST_RX; CAD Rx Time: 875 (1970-01-01 01:14:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 87; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:30:51.497993] 40 47 00 47 26 72 00 00 03 6d 00 ae 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 38; CADTEST_RX; CAD Rx Time: 877 (1970-01-01 01:14:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 87; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:30:57.615542] 40 47 00 47 27 72 00 00 03 73 00 b0 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 39; CADTEST_RX; CAD Rx Time: 883 (1970-01-01 01:14:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 88; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:30:59.712316] 40 47 00 47 28 72 00 00 03 75 00 b0 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 40; CADTEST_RX; CAD Rx Time: 885 (1970-01-01 01:14:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 88; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:31:01.809040] 40 47 00 47 29 72 00 00 03 77 00 b0 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 41; CADTEST_RX; CAD Rx Time: 887 (1970-01-01 01:14:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 88; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:31:06.926503] 40 47 00 47 2a 72 00 00 03 7c 00 b2 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 42; CADTEST_RX; CAD Rx Time: 892 (1970-01-01 01:14:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 89; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:31:09.023170] 40 47 00 47 2b 72 00 00 03 7e 00 b2 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 43; CADTEST_RX; CAD Rx Time: 894 (1970-01-01 01:14:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 89; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:31:11.119987] 40 47 00 47 2c 72 00 00 03 80 00 b2 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 44; CADTEST_RX; CAD Rx Time: 896 (1970-01-01 01:14:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 89; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:31:17.237489] 40 47 00 47 2d 72 00 00 03 87 00 b4 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 45; CADTEST_RX; CAD Rx Time: 903 (1970-01-01 01:15:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 90; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:31:19.334420] 40 47 00 47 2e 72 00 00 03 89 00 b4 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 46; CADTEST_RX; CAD Rx Time: 905 (1970-01-01 01:15:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 90; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:31:21.430990] 40 47 00 47 2f 72 00 00 03 8b 00 b4 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 47; CADTEST_RX; CAD Rx Time: 907 (1970-01-01 01:15:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 90; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:31:27.548649] 40 47 00 47 30 72 00 00 03 91 00 b6 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 48; CADTEST_RX; CAD Rx Time: 913 (1970-01-01 01:15:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 91; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:31:29.645551] 40 47 00 47 31 72 00 00 03 93 00 b6 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 49; CADTEST_RX; CAD Rx Time: 915 (1970-01-01 01:15:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 91; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:31:31.742252] 40 47 00 47 32 72 00 00 03 95 00 b6 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 50; CADTEST_RX; CAD Rx Time: 917 (1970-01-01 01:15:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 91; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:31:36.859830] 40 47 00 47 33 72 00 00 03 9a 00 b8 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 51; CADTEST_RX; CAD Rx Time: 922 (1970-01-01 01:15:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 92; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:31:38.410553] 40 47 00 47 34 73 00 00 03 9c 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 52; CADTEST_TOUT; CAD Timeout Time: 924 (1970-01-01 01:15:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:31:38.956582] 40 47 00 47 35 72 00 00 03 9c 00 b8 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 53; CADTEST_RX; CAD Rx Time: 924 (1970-01-01 01:15:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 92; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:31:41.053338] 40 47 00 47 36 72 00 00 03 9e 00 b8 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 54; CADTEST_RX; CAD Rx Time: 926 (1970-01-01 01:15:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 92; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:31:47.170857] 40 47 00 47 37 72 00 00 03 a5 00 ba 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 55; CADTEST_RX; CAD Rx Time: 933 (1970-01-01 01:15:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 93; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:31:49.267701] 40 47 00 47 38 72 00 00 03 a7 00 ba 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 56; CADTEST_RX; CAD Rx Time: 935 (1970-01-01 01:15:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 93; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:31:51.364356] 40 47 00 47 39 72 00 00 03 a9 00 ba 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 57; CADTEST_RX; CAD Rx Time: 937 (1970-01-01 01:15:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 93; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:31:57.481993] 40 47 00 47 3a 72 00 00 03 af 00 bc 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 58; CADTEST_RX; CAD Rx Time: 943 (1970-01-01 01:15:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 94; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:31:58.578082] 40 47 00 47 3b 73 00 00 03 b0 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 59; CADTEST_TOUT; CAD Timeout Time: 944 (1970-01-01 01:15:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:31:59.578741] 40 47 00 47 3c 72 00 00 03 b1 00 bc 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 60; CADTEST_RX; CAD Rx Time: 945 (1970-01-01 01:15:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 94; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:32:01.675575] 40 47 00 47 3d 72 00 00 03 b3 00 bc 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 61; CADTEST_RX; CAD Rx Time: 947 (1970-01-01 01:15:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 94; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:32:06.793047] 40 47 00 47 3e 72 00 00 03 b8 00 be 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 62; CADTEST_RX; CAD Rx Time: 952 (1970-01-01 01:15:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 95; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:32:08.889833] 40 47 00 47 3f 72 00 00 03 ba 00 be 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 63; CADTEST_RX; CAD Rx Time: 954 (1970-01-01 01:15:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 95; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:32:10.986497] 40 47 00 47 40 72 00 00 03 bc 00 be 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 64; CADTEST_RX; CAD Rx Time: 956 (1970-01-01 01:15:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 95; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:32:17.103946] 40 47 00 47 41 72 00 00 03 c2 00 c0 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 65; CADTEST_RX; CAD Rx Time: 962 (1970-01-01 01:16:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 96; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:32:19.200717] 40 47 00 47 42 72 00 00 03 c5 00 c0 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 66; CADTEST_RX; CAD Rx Time: 965 (1970-01-01 01:16:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 96; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:32:21.297442] 40 47 00 47 43 72 00 00 03 c7 00 c0 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 67; CADTEST_RX; CAD Rx Time: 967 (1970-01-01 01:16:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 96; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:32:27.415047] 40 47 00 47 44 72 00 00 03 cd 00 c2 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 68; CADTEST_RX; CAD Rx Time: 973 (1970-01-01 01:16:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 97; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:32:29.511775] 40 47 00 47 45 72 00 00 03 cf 00 c2 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 69; CADTEST_RX; CAD Rx Time: 975 (1970-01-01 01:16:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 97; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:32:30.450814] 40 47 00 47 46 73 00 00 03 d0 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 70; CADTEST_TOUT; CAD Timeout Time: 976 (1970-01-01 01:16:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:32:31.608504] 40 47 00 47 47 72 00 00 03 d1 00 c2 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 71; CADTEST_RX; CAD Rx Time: 977 (1970-01-01 01:16:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 97; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:32:36.726130] 40 47 00 47 48 72 00 00 03 d6 00 c4 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 72; CADTEST_RX; CAD Rx Time: 982 (1970-01-01 01:16:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 98; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:32:38.822846] 40 47 00 47 49 72 00 00 03 d8 00 c4 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 73; CADTEST_RX; CAD Rx Time: 984 (1970-01-01 01:16:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 98; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:32:40.919596] 40 47 00 47 4a 72 00 00 03 da 00 c4 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 74; CADTEST_RX; CAD Rx Time: 986 (1970-01-01 01:16:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 98; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:32:47.037092] 40 47 00 47 4b 72 00 00 03 e0 00 c6 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 75; CADTEST_RX; CAD Rx Time: 992 (1970-01-01 01:16:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 99; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:32:49.133901] 40 47 00 47 4c 72 00 00 03 e3 00 c6 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 76; CADTEST_RX; CAD Rx Time: 995 (1970-01-01 01:16:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 99; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:32:51.230575] 40 47 00 47 4d 72 00 00 03 e5 00 c6 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 77; CADTEST_RX; CAD Rx Time: 997 (1970-01-01 01:16:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 99; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:32:57.348087] 40 47 00 47 4e 72 00 00 03 eb 00 c8 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 78; CADTEST_RX; CAD Rx Time: 1003 (1970-01-01 01:16:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 100; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:32:59.444863] 40 47 00 47 4f 72 00 00 03 ed 00 c8 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 79; CADTEST_RX; CAD Rx Time: 1005 (1970-01-01 01:16:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 100; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:33:01.541706] 40 47 00 47 50 72 00 00 03 ef 00 c8 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 80; CADTEST_RX; CAD Rx Time: 1007 (1970-01-01 01:16:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 100; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:33:06.659263] 40 47 00 47 51 72 00 00 03 f4 00 ca 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 81; CADTEST_RX; CAD Rx Time: 1012 (1970-01-01 01:16:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 101; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:33:08.756034] 40 47 00 47 52 72 00 00 03 f6 00 ca 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 82; CADTEST_RX; CAD Rx Time: 1014 (1970-01-01 01:16:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 101; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:33:10.852778] 40 47 00 47 53 72 00 00 03 f8 00 ca 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 83; CADTEST_RX; CAD Rx Time: 1016 (1970-01-01 01:16:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 101; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:33:16.970420] 40 47 00 47 54 72 00 00 03 fe 00 cc 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 84; CADTEST_RX; CAD Rx Time: 1022 (1970-01-01 01:17:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 102; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:33:19.067125] 40 47 00 47 55 72 00 00 04 00 00 cc 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 85; CADTEST_RX; CAD Rx Time: 1024 (1970-01-01 01:17:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 102; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:33:21.163949] 40 47 00 47 56 72 00 00 04 03 00 cc 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 86; CADTEST_RX; CAD Rx Time: 1027 (1970-01-01 01:17:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 102; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:33:27.281723] 40 47 00 47 57 72 00 00 04 09 00 ce 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 87; CADTEST_RX; CAD Rx Time: 1033 (1970-01-01 01:17:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 103; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:33:29.378307] 40 47 00 47 58 72 00 00 04 0b 00 ce 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 88; CADTEST_RX; CAD Rx Time: 1035 (1970-01-01 01:17:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 103; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:33:31.475157] 40 47 00 47 59 72 00 00 04 0d 00 ce 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 89; CADTEST_RX; CAD Rx Time: 1037 (1970-01-01 01:17:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 103; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:33:32.889340] 40 47 00 47 5a 73 00 00 04 0e 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 90; CADTEST_TOUT; CAD Timeout Time: 1038 (1970-01-01 01:17:18); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:33:37.671238] 40 47 00 47 5b 73 00 00 04 13 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 91; CADTEST_TOUT; CAD Timeout Time: 1043 (1970-01-01 01:17:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:33:39.689407] 40 47 00 47 5c 72 00 00 04 15 00 d0 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 92; CADTEST_RX; CAD Rx Time: 1045 (1970-01-01 01:17:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 104; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:33:41.786159] 40 47 00 47 5d 72 00 00 04 17 00 d0 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 93; CADTEST_RX; CAD Rx Time: 1047 (1970-01-01 01:17:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 104; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:33:45.248667] 40 47 00 47 5e 73 00 00 04 1b 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 94; CADTEST_TOUT; CAD Timeout Time: 1051 (1970-01-01 01:17:31); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:33:46.903833] 40 47 00 47 5f 72 00 00 04 1c 00 d2 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 95; CADTEST_RX; CAD Rx Time: 1052 (1970-01-01 01:17:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 105; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:33:49.000529] 40 47 00 47 60 72 00 00 04 1e 00 d2 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 96; CADTEST_RX; CAD Rx Time: 1054 (1970-01-01 01:17:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 105; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:33:51.097343] 40 47 00 47 61 72 00 00 04 20 00 d2 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 97; CADTEST_RX; CAD Rx Time: 1056 (1970-01-01 01:17:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 105; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:33:57.214891] 40 47 00 47 62 72 00 00 04 27 00 d4 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 98; CADTEST_RX; CAD Rx Time: 1063 (1970-01-01 01:17:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 106; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:33:59.311705] 40 47 00 47 63 72 00 00 04 29 00 d4 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 99; CADTEST_RX; CAD Rx Time: 1065 (1970-01-01 01:17:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 106; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:34:01.408510] 40 47 00 47 64 72 00 00 04 2b 00 d4 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 100; CADTEST_RX; CAD Rx Time: 1067 (1970-01-01 01:17:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 106; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:34:07.526064] 40 47 00 47 65 72 00 00 04 31 00 d6 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 101; CADTEST_RX; CAD Rx Time: 1073 (1970-01-01 01:17:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 107; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:34:09.622759] 40 47 00 47 66 72 00 00 04 33 00 d6 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 102; CADTEST_RX; CAD Rx Time: 1075 (1970-01-01 01:17:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 107; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:34:11.719580] 40 47 00 47 67 72 00 00 04 35 00 d6 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 103; CADTEST_RX; CAD Rx Time: 1077 (1970-01-01 01:17:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 107; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:34:16.837180] 40 47 00 47 68 72 00 00 04 3a 00 d8 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 104; CADTEST_RX; CAD Rx Time: 1082 (1970-01-01 01:18:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 108; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:34:18.933934] 40 47 00 47 69 72 00 00 04 3c 00 d8 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 105; CADTEST_RX; CAD Rx Time: 1084 (1970-01-01 01:18:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 108; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:34:21.030675] 40 47 00 47 6a 72 00 00 04 3e 00 d8 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 106; CADTEST_RX; CAD Rx Time: 1086 (1970-01-01 01:18:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 108; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:34:27.148186] 40 47 00 47 6b 72 00 00 04 45 00 da 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 107; CADTEST_RX; CAD Rx Time: 1093 (1970-01-01 01:18:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 109; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:34:29.230164] 40 47 00 47 6c 72 00 00 04 47 00 da 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 108; CADTEST_RX; CAD Rx Time: 1095 (1970-01-01 01:18:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 109; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:34:31.327027] 40 47 00 47 6d 72 00 00 04 49 00 da 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 109; CADTEST_RX; CAD Rx Time: 1097 (1970-01-01 01:18:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 109; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:34:33.225293] 40 47 00 47 6e 73 00 00 04 4b 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 110; CADTEST_TOUT; CAD Timeout Time: 1099 (1970-01-01 01:18:19); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:34:37.444606] 40 47 00 47 6f 72 00 00 04 4f 00 dc 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 111; CADTEST_RX; CAD Rx Time: 1103 (1970-01-01 01:18:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 110; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:34:39.541277] 40 47 00 47 70 72 00 00 04 51 00 dc 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 112; CADTEST_RX; CAD Rx Time: 1105 (1970-01-01 01:18:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 110; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:34:40.406462] 40 47 00 47 71 73 00 00 04 52 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 113; CADTEST_TOUT; CAD Timeout Time: 1106 (1970-01-01 01:18:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:34:41.638104] 40 47 00 47 72 72 00 00 04 53 00 dc 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 114; CADTEST_RX; CAD Rx Time: 1107 (1970-01-01 01:18:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 110; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:34:46.755662] 40 47 00 47 73 72 00 00 04 58 00 de 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 115; CADTEST_RX; CAD Rx Time: 1112 (1970-01-01 01:18:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 111; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:34:48.852422] 40 47 00 47 74 72 00 00 04 5a 00 de 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 116; CADTEST_RX; CAD Rx Time: 1114 (1970-01-01 01:18:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 111; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:34:50.949266] 40 47 00 47 75 72 00 00 04 5c 00 de 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 117; CADTEST_RX; CAD Rx Time: 1116 (1970-01-01 01:18:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 111; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:34:57.066916] 40 47 00 47 76 72 00 00 04 62 00 e0 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 118; CADTEST_RX; CAD Rx Time: 1122 (1970-01-01 01:18:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 112; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:34:59.163723] 40 47 00 47 77 72 00 00 04 65 00 e0 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 119; CADTEST_RX; CAD Rx Time: 1125 (1970-01-01 01:18:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 112; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:35:01.260590] 40 47 00 47 78 72 00 00 04 67 00 e0 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 120; CADTEST_RX; CAD Rx Time: 1127 (1970-01-01 01:18:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 112; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:35:07.374648] 40 47 00 47 79 72 00 00 04 6d 00 e2 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 121; CADTEST_RX; CAD Rx Time: 1133 (1970-01-01 01:18:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 113; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:35:09.471478] 40 47 00 47 7a 72 00 00 04 6f 00 e2 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 122; CADTEST_RX; CAD Rx Time: 1135 (1970-01-01 01:18:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 113; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:35:11.568263] 40 47 00 47 7b 72 00 00 04 71 00 e2 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 123; CADTEST_RX; CAD Rx Time: 1137 (1970-01-01 01:18:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 113; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:35:16.685988] 40 47 00 47 7c 72 00 00 04 76 00 e4 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 124; CADTEST_RX; CAD Rx Time: 1142 (1970-01-01 01:19:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 114; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:35:18.782719] 40 47 00 47 7d 72 00 00 04 78 00 e4 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 125; CADTEST_RX; CAD Rx Time: 1144 (1970-01-01 01:19:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 114; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:35:19.713099] 40 47 00 47 7e 73 00 00 04 79 00 00 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 126; CADTEST_TOUT; CAD Timeout Time: 1145 (1970-01-01 01:19:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:35:20.879431] 40 47 00 47 7f 72 00 00 04 7a 00 e4 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 127; CADTEST_RX; CAD Rx Time: 1146 (1970-01-01 01:19:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 114; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:35:26.997060] 40 47 00 47 80 72 00 00 04 80 00 e6 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 128; CADTEST_RX; CAD Rx Time: 1152 (1970-01-01 01:19:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 115; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:35:29.093895] 40 47 00 47 81 72 00 00 04 82 00 e6 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 129; CADTEST_RX; CAD Rx Time: 1154 (1970-01-01 01:19:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 115; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:35:29.913556] 40 47 00 47 82 73 00 00 04 83 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 130; CADTEST_TOUT; CAD Timeout Time: 1155 (1970-01-01 01:19:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:35:31.190615] 40 47 00 47 83 72 00 00 04 85 00 e6 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 131; CADTEST_RX; CAD Rx Time: 1157 (1970-01-01 01:19:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 115; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:35:37.308107] 40 47 00 47 84 72 00 00 04 8b 00 e8 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 132; CADTEST_RX; CAD Rx Time: 1163 (1970-01-01 01:19:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 116; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:35:39.404918] 40 47 00 47 85 72 00 00 04 8d 00 e8 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 133; CADTEST_RX; CAD Rx Time: 1165 (1970-01-01 01:19:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 116; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:35:40.875939] 40 47 00 47 86 73 00 00 04 8e 00 00 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 134; CADTEST_TOUT; CAD Timeout Time: 1166 (1970-01-01 01:19:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:35:41.501644] 40 47 00 47 87 72 00 00 04 8f 00 e8 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 135; CADTEST_RX; CAD Rx Time: 1167 (1970-01-01 01:19:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 116; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:35:47.619315] 40 47 00 47 88 72 00 00 04 95 00 ea 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 136; CADTEST_RX; CAD Rx Time: 1173 (1970-01-01 01:19:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 117; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:35:49.716031] 40 47 00 47 89 72 00 00 04 97 00 ea 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 137; CADTEST_RX; CAD Rx Time: 1175 (1970-01-01 01:19:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 117; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:35:51.812865] 40 47 00 47 8a 72 00 00 04 99 00 ea 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 138; CADTEST_RX; CAD Rx Time: 1177 (1970-01-01 01:19:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 117; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:35:54.297088] 40 47 00 47 8b 73 00 00 04 9c 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 139; CADTEST_TOUT; CAD Timeout Time: 1180 (1970-01-01 01:19:40); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:35:55.455081] 40 47 00 47 8c 73 00 00 04 9d 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 140; CADTEST_TOUT; CAD Timeout Time: 1181 (1970-01-01 01:19:41); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:35:56.930452] 40 47 00 47 8d 72 00 00 04 9e 00 ec 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 141; CADTEST_RX; CAD Rx Time: 1182 (1970-01-01 01:19:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 118; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:35:59.027359] 40 47 00 47 8e 72 00 00 04 a0 00 ec 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 142; CADTEST_RX; CAD Rx Time: 1184 (1970-01-01 01:19:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 118; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:36:00.156884] 40 47 00 47 8f 73 00 00 04 a2 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 143; CADTEST_TOUT; CAD Timeout Time: 1186 (1970-01-01 01:19:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:36:01.124267] 40 47 00 47 90 72 00 00 04 a2 00 ec 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 144; CADTEST_RX; CAD Rx Time: 1186 (1970-01-01 01:19:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 118; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:36:07.241869] 40 47 00 47 91 72 00 00 04 a9 00 ee 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 145; CADTEST_RX; CAD Rx Time: 1193 (1970-01-01 01:19:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 119; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:36:09.339098] 40 47 00 47 92 72 00 00 04 ab 00 ee 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 146; CADTEST_RX; CAD Rx Time: 1195 (1970-01-01 01:19:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 119; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:36:11.435365] 40 47 00 47 93 72 00 00 04 ad 00 ee 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 147; CADTEST_RX; CAD Rx Time: 1197 (1970-01-01 01:19:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 119; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:36:17.552746] 40 47 00 47 94 72 00 00 04 b3 00 f0 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 148; CADTEST_RX; CAD Rx Time: 1203 (1970-01-01 01:20:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 120; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:36:19.649578] 40 47 00 47 95 72 00 00 04 b5 00 f0 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 149; CADTEST_RX; CAD Rx Time: 1205 (1970-01-01 01:20:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 120; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:36:21.746321] 40 47 00 47 96 72 00 00 04 b7 00 f0 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 150; CADTEST_RX; CAD Rx Time: 1207 (1970-01-01 01:20:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 120; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:36:26.864038] 40 47 00 47 97 72 00 00 04 bc 00 f2 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 151; CADTEST_RX; CAD Rx Time: 1212 (1970-01-01 01:20:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 121; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:36:28.960750] 40 47 00 47 98 72 00 00 04 be 00 f2 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 152; CADTEST_RX; CAD Rx Time: 1214 (1970-01-01 01:20:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 121; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:36:31.057293] 40 47 00 47 99 72 00 00 04 c0 00 f2 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 153; CADTEST_RX; CAD Rx Time: 1216 (1970-01-01 01:20:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 121; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:36:37.174995] 40 47 00 47 9a 72 00 00 04 c7 00 f4 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 154; CADTEST_RX; CAD Rx Time: 1223 (1970-01-01 01:20:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 122; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:36:39.271741] 40 47 00 47 9b 72 00 00 04 c9 00 f4 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 155; CADTEST_RX; CAD Rx Time: 1225 (1970-01-01 01:20:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 122; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:36:41.368527] 40 47 00 47 9c 72 00 00 04 cb 00 f4 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 156; CADTEST_RX; CAD Rx Time: 1227 (1970-01-01 01:20:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 122; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:36:42.003183] 40 47 00 47 9d 73 00 00 04 cb 00 00 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 157; CADTEST_TOUT; CAD Timeout Time: 1227 (1970-01-01 01:20:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:36:47.486265] 40 47 00 47 9e 72 00 00 04 d1 00 f6 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 158; CADTEST_RX; CAD Rx Time: 1233 (1970-01-01 01:20:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 123; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:36:49.582959] 40 47 00 47 9f 72 00 00 04 d3 00 f6 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 159; CADTEST_RX; CAD Rx Time: 1235 (1970-01-01 01:20:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 123; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:36:51.679764] 40 47 00 47 a0 72 00 00 04 d5 00 f6 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 160; CADTEST_RX; CAD Rx Time: 1237 (1970-01-01 01:20:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 123; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:36:56.797294] 40 47 00 47 a1 72 00 00 04 da 00 f8 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 161; CADTEST_RX; CAD Rx Time: 1242 (1970-01-01 01:20:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 124; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:36:58.894176] 40 47 00 47 a2 72 00 00 04 dc 00 f8 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 162; CADTEST_RX; CAD Rx Time: 1244 (1970-01-01 01:20:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 124; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:37:00.990921] 40 47 00 47 a3 72 00 00 04 de 00 f8 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 163; CADTEST_RX; CAD Rx Time: 1246 (1970-01-01 01:20:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 124; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:37:04.430211] 40 47 00 47 a4 73 00 00 04 e2 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 164; CADTEST_TOUT; CAD Timeout Time: 1250 (1970-01-01 01:20:50); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:37:07.108372] 40 47 00 47 a5 72 00 00 04 e4 00 fa 00 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 165; CADTEST_RX; CAD Rx Time: 1252 (1970-01-01 01:20:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 125; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:37:09.205245] 40 47 00 47 a6 72 00 00 04 e7 00 fa 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 166; CADTEST_RX; CAD Rx Time: 1255 (1970-01-01 01:20:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 125; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:37:11.302053] 40 47 00 47 a7 72 00 00 04 e9 00 fa 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 167; CADTEST_RX; CAD Rx Time: 1257 (1970-01-01 01:20:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 125; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:37:17.419516] 40 47 00 47 a8 72 00 00 04 ef 00 fc 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 168; CADTEST_RX; CAD Rx Time: 1263 (1970-01-01 01:21:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 126; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:37:19.516344] 40 47 00 47 a9 72 00 00 04 f1 00 fc 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 169; CADTEST_RX; CAD Rx Time: 1265 (1970-01-01 01:21:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 126; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:37:21.613167] 40 47 00 47 aa 72 00 00 04 f3 00 fc 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 170; CADTEST_RX; CAD Rx Time: 1267 (1970-01-01 01:21:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 126; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:37:26.730685] 40 47 00 47 ab 72 00 00 04 f8 00 fe 00 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 171; CADTEST_RX; CAD Rx Time: 1272 (1970-01-01 01:21:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 127; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:37:28.827493] 40 47 00 47 ac 72 00 00 04 fa 00 fe 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 172; CADTEST_RX; CAD Rx Time: 1274 (1970-01-01 01:21:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 127; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:37:30.924331] 40 47 00 47 ad 72 00 00 04 fc 00 fe 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 173; CADTEST_RX; CAD Rx Time: 1276 (1970-01-01 01:21:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 127; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:37:37.041925] 40 47 00 47 ae 72 00 00 05 02 00 00 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 174; CADTEST_RX; CAD Rx Time: 1282 (1970-01-01 01:21:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 128; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:37:39.138653] 40 47 00 47 af 72 00 00 05 05 00 00 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 175; CADTEST_RX; CAD Rx Time: 1285 (1970-01-01 01:21:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 128; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:37:41.235400] 40 47 00 47 b0 72 00 00 05 07 00 00 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 176; CADTEST_RX; CAD Rx Time: 1287 (1970-01-01 01:21:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 128; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:37:47.352902] 40 47 00 47 b1 72 00 00 05 0d 00 02 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 177; CADTEST_RX; CAD Rx Time: 1293 (1970-01-01 01:21:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 129; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:37:49.449749] 40 47 00 47 b2 72 00 00 05 0f 00 02 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 178; CADTEST_RX; CAD Rx Time: 1295 (1970-01-01 01:21:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 129; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:37:51.546506] 40 47 00 47 b3 72 00 00 05 11 00 02 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 179; CADTEST_RX; CAD Rx Time: 1297 (1970-01-01 01:21:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 129; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:37:56.664261] 40 47 00 47 b4 72 00 00 05 16 00 04 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 180; CADTEST_RX; CAD Rx Time: 1302 (1970-01-01 01:21:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 130; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:37:58.167002] 40 47 00 47 b5 73 00 00 05 18 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 181; CADTEST_TOUT; CAD Timeout Time: 1304 (1970-01-01 01:21:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:37:58.761028] 40 47 00 47 b6 72 00 00 05 18 00 04 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 182; CADTEST_RX; CAD Rx Time: 1304 (1970-01-01 01:21:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 130; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:38:00.857722] 40 47 00 47 b7 72 00 00 05 1a 00 04 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 183; CADTEST_RX; CAD Rx Time: 1306 (1970-01-01 01:21:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 130; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:38:06.986528] 40 47 00 47 b8 72 00 00 05 20 00 06 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 184; CADTEST_RX; CAD Rx Time: 1312 (1970-01-01 01:21:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 131; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:38:09.083428] 40 47 00 47 b9 72 00 00 05 22 00 06 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 185; CADTEST_RX; CAD Rx Time: 1314 (1970-01-01 01:21:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 131; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:38:11.180077] 40 47 00 47 ba 72 00 00 05 25 00 06 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 186; CADTEST_RX; CAD Rx Time: 1317 (1970-01-01 01:21:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 131; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:38:17.297669] 40 47 00 47 bb 72 00 00 05 2b 00 08 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 187; CADTEST_RX; CAD Rx Time: 1323 (1970-01-01 01:22:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 132; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:38:19.394623] 40 47 00 47 bc 72 00 00 05 2d 00 08 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 188; CADTEST_RX; CAD Rx Time: 1325 (1970-01-01 01:22:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 132; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:38:21.491221] 40 47 00 47 bd 72 00 00 05 2f 00 08 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 189; CADTEST_RX; CAD Rx Time: 1327 (1970-01-01 01:22:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 132; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:38:27.608896] 40 47 00 47 be 72 00 00 05 35 00 0a 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 190; CADTEST_RX; CAD Rx Time: 1333 (1970-01-01 01:22:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 133; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:38:29.705593] 40 47 00 47 bf 72 00 00 05 37 00 0a 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 191; CADTEST_RX; CAD Rx Time: 1335 (1970-01-01 01:22:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 133; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:38:31.802313] 40 47 00 47 c0 72 00 00 05 39 00 0a 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 192; CADTEST_RX; CAD Rx Time: 1337 (1970-01-01 01:22:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 133; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:38:36.919875] 40 47 00 47 c1 72 00 00 05 3e 00 0c 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 193; CADTEST_RX; CAD Rx Time: 1342 (1970-01-01 01:22:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 134; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:38:39.016697] 40 47 00 47 c2 72 00 00 05 40 00 0c 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 194; CADTEST_RX; CAD Rx Time: 1344 (1970-01-01 01:22:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 134; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:38:41.113424] 40 47 00 47 c3 72 00 00 05 42 00 0c 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 195; CADTEST_RX; CAD Rx Time: 1346 (1970-01-01 01:22:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 134; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:38:47.231002] 40 47 00 47 c4 72 00 00 05 49 00 0e 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 196; CADTEST_RX; CAD Rx Time: 1353 (1970-01-01 01:22:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 135; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:38:49.327596] 40 47 00 47 c5 72 00 00 05 4b 00 0e 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 197; CADTEST_RX; CAD Rx Time: 1355 (1970-01-01 01:22:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 135; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:38:51.424514] 40 47 00 47 c6 72 00 00 05 4d 00 0e 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 198; CADTEST_RX; CAD Rx Time: 1357 (1970-01-01 01:22:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 135; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:38:57.542229] 40 47 00 47 c7 72 00 00 05 53 00 10 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 199; CADTEST_RX; CAD Rx Time: 1363 (1970-01-01 01:22:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 136; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:38:59.639102] 40 47 00 47 c8 72 00 00 05 55 00 10 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 200; CADTEST_RX; CAD Rx Time: 1365 (1970-01-01 01:22:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 136; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:39:01.735935] 40 47 00 47 c9 72 00 00 05 57 00 10 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 201; CADTEST_RX; CAD Rx Time: 1367 (1970-01-01 01:22:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 136; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:39:06.853371] 40 47 00 47 ca 72 00 00 05 5c 00 12 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 202; CADTEST_RX; CAD Rx Time: 1372 (1970-01-01 01:22:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 137; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:39:08.950072] 40 47 00 47 cb 72 00 00 05 5e 00 12 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 203; CADTEST_RX; CAD Rx Time: 1374 (1970-01-01 01:22:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 137; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:39:11.046944] 40 47 00 47 cc 72 00 00 05 60 00 12 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 204; CADTEST_RX; CAD Rx Time: 1376 (1970-01-01 01:22:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 137; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:39:17.164575] 40 47 00 47 cd 72 00 00 05 67 00 14 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 205; CADTEST_RX; CAD Rx Time: 1383 (1970-01-01 01:23:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 138; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:39:19.261343] 40 47 00 47 ce 72 00 00 05 69 00 14 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 206; CADTEST_RX; CAD Rx Time: 1385 (1970-01-01 01:23:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 138; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:39:21.358200] 40 47 00 47 cf 72 00 00 05 6b 00 14 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 207; CADTEST_RX; CAD Rx Time: 1387 (1970-01-01 01:23:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 138; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:39:27.475711] 40 47 00 47 d0 72 00 00 05 71 00 16 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 208; CADTEST_RX; CAD Rx Time: 1393 (1970-01-01 01:23:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 139; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:39:29.572503] 40 47 00 47 d1 72 00 00 05 73 00 16 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 209; CADTEST_RX; CAD Rx Time: 1395 (1970-01-01 01:23:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 139; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:39:31.669369] 40 47 00 47 d2 72 00 00 05 75 00 16 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 210; CADTEST_RX; CAD Rx Time: 1397 (1970-01-01 01:23:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 139; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:39:36.787009] 40 47 00 47 d3 72 00 00 05 7a 00 18 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 211; CADTEST_RX; CAD Rx Time: 1402 (1970-01-01 01:23:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 140; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:39:38.688132] 40 47 00 47 d4 73 00 00 05 7c 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 212; CADTEST_TOUT; CAD Timeout Time: 1404 (1970-01-01 01:23:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:39:38.883826] 40 47 00 47 d5 72 00 00 05 7c 00 18 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 213; CADTEST_RX; CAD Rx Time: 1404 (1970-01-01 01:23:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 140; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:39:40.980536] 40 47 00 47 d6 72 00 00 05 7e 00 18 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 214; CADTEST_RX; CAD Rx Time: 1406 (1970-01-01 01:23:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 140; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:39:47.098097] 40 47 00 47 d7 72 00 00 05 84 00 1a 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 215; CADTEST_RX; CAD Rx Time: 1412 (1970-01-01 01:23:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 141; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:39:49.194936] 40 47 00 47 d8 72 00 00 05 87 00 1a 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 216; CADTEST_RX; CAD Rx Time: 1415 (1970-01-01 01:23:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 141; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:39:51.291629] 40 47 00 47 d9 72 00 00 05 89 00 1a 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 217; CADTEST_RX; CAD Rx Time: 1417 (1970-01-01 01:23:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 141; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:39:52.543521] 40 47 00 47 da 73 00 00 05 8a 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 218; CADTEST_TOUT; CAD Timeout Time: 1418 (1970-01-01 01:23:38); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:39:57.409272] 40 47 00 47 db 72 00 00 05 8f 00 1c 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 219; CADTEST_RX; CAD Rx Time: 1423 (1970-01-01 01:23:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 142; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:39:59.506158] 40 47 00 47 dc 72 00 00 05 91 00 1c 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 220; CADTEST_RX; CAD Rx Time: 1425 (1970-01-01 01:23:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 142; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:40:01.602794] 40 47 00 47 dd 72 00 00 05 93 00 1c 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 221; CADTEST_RX; CAD Rx Time: 1427 (1970-01-01 01:23:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 142; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:40:06.720448] 40 47 00 47 de 72 00 00 05 98 00 1e 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 222; CADTEST_RX; CAD Rx Time: 1432 (1970-01-01 01:23:52); Node ID: 0; SF: 0; BW: 0; Pkt ID: 143; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:40:08.817268] 40 47 00 47 df 72 00 00 05 9a 00 1e 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 223; CADTEST_RX; CAD Rx Time: 1434 (1970-01-01 01:23:54); Node ID: 0; SF: 0; BW: 0; Pkt ID: 143; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:40:10.914155] 40 47 00 47 e0 72 00 00 05 9c 00 1e 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 224; CADTEST_RX; CAD Rx Time: 1436 (1970-01-01 01:23:56); Node ID: 0; SF: 0; BW: 0; Pkt ID: 143; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:40:17.031498] 40 47 00 47 e1 72 00 00 05 a2 00 20 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 225; CADTEST_RX; CAD Rx Time: 1442 (1970-01-01 01:24:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 144; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:40:19.128299] 40 47 00 47 e2 72 00 00 05 a4 00 20 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 226; CADTEST_RX; CAD Rx Time: 1444 (1970-01-01 01:24:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 144; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:40:21.225219] 40 47 00 47 e3 72 00 00 05 a7 00 20 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 227; CADTEST_RX; CAD Rx Time: 1447 (1970-01-01 01:24:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 144; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:40:27.342741] 40 47 00 47 e4 72 00 00 05 ad 00 22 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 228; CADTEST_RX; CAD Rx Time: 1453 (1970-01-01 01:24:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 145; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:40:29.439578] 40 47 00 47 e5 72 00 00 05 af 00 22 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 229; CADTEST_RX; CAD Rx Time: 1455 (1970-01-01 01:24:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 145; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:40:30.563526] 40 47 00 47 e6 73 00 00 05 b0 00 00 00 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 230; CADTEST_TOUT; CAD Timeout Time: 1456 (1970-01-01 01:24:16); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:40:31.536347] 40 47 00 47 e7 72 00 00 05 b1 00 22 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 231; CADTEST_RX; CAD Rx Time: 1457 (1970-01-01 01:24:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 145; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:40:36.653745] 40 47 00 47 e8 72 00 00 05 b6 00 24 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 232; CADTEST_RX; CAD Rx Time: 1462 (1970-01-01 01:24:22); Node ID: 0; SF: 0; BW: 0; Pkt ID: 146; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:40:38.750523] 40 47 00 47 e9 72 00 00 05 b8 00 24 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 233; CADTEST_RX; CAD Rx Time: 1464 (1970-01-01 01:24:24); Node ID: 0; SF: 0; BW: 0; Pkt ID: 146; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:40:40.847313] 40 47 00 47 ea 72 00 00 05 ba 00 24 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 234; CADTEST_RX; CAD Rx Time: 1466 (1970-01-01 01:24:26); Node ID: 0; SF: 0; BW: 0; Pkt ID: 146; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:40:46.964983] 40 47 00 47 eb 72 00 00 05 c0 00 26 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 235; CADTEST_RX; CAD Rx Time: 1472 (1970-01-01 01:24:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 147; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:40:49.061834] 40 47 00 47 ec 72 00 00 05 c2 00 26 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 236; CADTEST_RX; CAD Rx Time: 1474 (1970-01-01 01:24:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 147; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:40:51.158570] 40 47 00 47 ed 72 00 00 05 c5 00 26 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 237; CADTEST_RX; CAD Rx Time: 1477 (1970-01-01 01:24:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 147; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:40:57.276149] 40 47 00 47 ee 72 00 00 05 cb 00 28 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 238; CADTEST_RX; CAD Rx Time: 1483 (1970-01-01 01:24:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 148; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:40:59.372878] 40 47 00 47 ef 72 00 00 05 cd 00 28 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 239; CADTEST_RX; CAD Rx Time: 1485 (1970-01-01 01:24:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 148; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:41:01.469706] 40 47 00 47 f0 72 00 00 05 cf 00 28 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 240; CADTEST_RX; CAD Rx Time: 1487 (1970-01-01 01:24:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 148; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:41:07.587270] 40 47 00 47 f1 72 00 00 05 d5 00 2a 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 241; CADTEST_RX; CAD Rx Time: 1493 (1970-01-01 01:24:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 149; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:41:09.684109] 40 47 00 47 f2 72 00 00 05 d7 00 2a 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 242; CADTEST_RX; CAD Rx Time: 1495 (1970-01-01 01:24:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 149; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:41:11.780960] 40 47 00 47 f3 72 00 00 05 d9 00 2a 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 243; CADTEST_RX; CAD Rx Time: 1497 (1970-01-01 01:24:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 149; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:41:16.898602] 40 47 00 47 f4 72 00 00 05 de 00 2c 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 244; CADTEST_RX; CAD Rx Time: 1502 (1970-01-01 01:25:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 150; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:41:18.995251] 40 47 00 47 f5 72 00 00 05 e0 00 2c 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 245; CADTEST_RX; CAD Rx Time: 1504 (1970-01-01 01:25:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 150; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:41:21.091997] 40 47 00 47 f6 72 00 00 05 e2 00 2c 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 246; CADTEST_RX; CAD Rx Time: 1506 (1970-01-01 01:25:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 150; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:41:27.209680] 40 47 00 47 f7 72 00 00 05 e9 00 2e 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 247; CADTEST_RX; CAD Rx Time: 1513 (1970-01-01 01:25:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 151; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:41:29.306316] 40 47 00 47 f8 72 00 00 05 eb 00 2e 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 248; CADTEST_RX; CAD Rx Time: 1515 (1970-01-01 01:25:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 151; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:41:31.403155] 40 47 00 47 f9 72 00 00 05 ed 00 2e 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 249; CADTEST_RX; CAD Rx Time: 1517 (1970-01-01 01:25:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 151; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:41:37.520828] 40 47 00 47 fa 72 00 00 05 f3 00 30 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 250; CADTEST_RX; CAD Rx Time: 1523 (1970-01-01 01:25:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 152; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:41:39.617514] 40 47 00 47 fb 72 00 00 05 f5 00 30 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 251; CADTEST_RX; CAD Rx Time: 1525 (1970-01-01 01:25:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 152; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:41:41.714276] 40 47 00 47 fc 72 00 00 05 f7 00 30 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 252; CADTEST_RX; CAD Rx Time: 1527 (1970-01-01 01:25:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 152; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:41:46.831828] 40 47 00 47 fd 72 00 00 05 fc 00 32 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 253; CADTEST_RX; CAD Rx Time: 1532 (1970-01-01 01:25:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 153; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:41:48.928736] 40 47 00 47 fe 72 00 00 05 fe 00 32 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 254; CADTEST_RX; CAD Rx Time: 1534 (1970-01-01 01:25:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 153; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:41:51.025539] 40 47 00 47 ff 72 00 00 06 00 00 32 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 255; CADTEST_RX; CAD Rx Time: 1536 (1970-01-01 01:25:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 153; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:41:57.143151] 40 47 00 47 00 72 00 00 06 07 00 34 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 0; CADTEST_RX; CAD Rx Time: 1543 (1970-01-01 01:25:43); Node ID: 0; SF: 0; BW: 0; Pkt ID: 154; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:41:59.239940] 40 47 00 47 01 72 00 00 06 09 00 34 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 1; CADTEST_RX; CAD Rx Time: 1545 (1970-01-01 01:25:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 154; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:42:01.336773] 40 47 00 47 02 72 00 00 06 0b 00 34 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 2; CADTEST_RX; CAD Rx Time: 1547 (1970-01-01 01:25:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 154; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:42:07.454098] 40 47 00 47 03 72 00 00 06 11 00 36 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 3; CADTEST_RX; CAD Rx Time: 1553 (1970-01-01 01:25:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 155; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:42:09.551028] 40 47 00 47 04 72 00 00 06 13 00 36 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 4; CADTEST_RX; CAD Rx Time: 1555 (1970-01-01 01:25:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 155; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:42:11.647727] 40 47 00 47 05 72 00 00 06 15 00 36 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 5; CADTEST_RX; CAD Rx Time: 1557 (1970-01-01 01:25:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 155; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:42:16.655981] 40 47 00 47 06 73 00 00 06 1a 00 00 00 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 6; CADTEST_TOUT; CAD Timeout Time: 1562 (1970-01-01 01:26:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:42:16.770659] 40 47 00 47 07 72 00 00 06 1a 00 38 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 7; CADTEST_RX; CAD Rx Time: 1562 (1970-01-01 01:26:02); Node ID: 0; SF: 0; BW: 0; Pkt ID: 156; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:42:18.862350] 40 47 00 47 08 72 00 00 06 1c 00 38 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 8; CADTEST_RX; CAD Rx Time: 1564 (1970-01-01 01:26:04); Node ID: 0; SF: 0; BW: 0; Pkt ID: 156; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:42:20.959242] 40 47 00 47 09 72 00 00 06 1e 00 38 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 9; CADTEST_RX; CAD Rx Time: 1566 (1970-01-01 01:26:06); Node ID: 0; SF: 0; BW: 0; Pkt ID: 156; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:42:25.926218] 40 47 00 47 0a 73 00 00 06 23 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 10; CADTEST_TOUT; CAD Timeout Time: 1571 (1970-01-01 01:26:11); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:42:27.076582] 40 47 00 47 0b 72 00 00 06 24 00 3a 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 11; CADTEST_RX; CAD Rx Time: 1572 (1970-01-01 01:26:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 157; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:42:29.173249] 40 47 00 47 0c 72 00 00 06 27 00 3a 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 12; CADTEST_RX; CAD Rx Time: 1575 (1970-01-01 01:26:15); Node ID: 0; SF: 0; BW: 0; Pkt ID: 157; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:42:31.270756] 40 47 00 47 0d 72 00 00 06 29 00 3a 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 13; CADTEST_RX; CAD Rx Time: 1577 (1970-01-01 01:26:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 157; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:42:37.387723] 40 47 00 47 0e 72 00 00 06 2f 00 3c 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 14; CADTEST_RX; CAD Rx Time: 1583 (1970-01-01 01:26:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 158; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:42:39.484377] 40 47 00 47 0f 72 00 00 06 31 00 3c 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 15; CADTEST_RX; CAD Rx Time: 1585 (1970-01-01 01:26:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 158; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:42:41.581247] 40 47 00 47 10 72 00 00 06 33 00 3c 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 16; CADTEST_RX; CAD Rx Time: 1587 (1970-01-01 01:26:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 158; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:42:42.935441] 40 47 00 47 11 73 00 00 06 34 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 17; CADTEST_TOUT; CAD Timeout Time: 1588 (1970-01-01 01:26:28); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:42:46.699282] 40 47 00 47 12 72 00 00 06 38 00 3e 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 18; CADTEST_RX; CAD Rx Time: 1592 (1970-01-01 01:26:32); Node ID: 0; SF: 0; BW: 0; Pkt ID: 159; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:42:48.795630] 40 47 00 47 13 72 00 00 06 3a 00 3e 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 19; CADTEST_RX; CAD Rx Time: 1594 (1970-01-01 01:26:34); Node ID: 0; SF: 0; BW: 0; Pkt ID: 159; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:42:50.892248] 40 47 00 47 14 72 00 00 06 3c 00 3e 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 20; CADTEST_RX; CAD Rx Time: 1596 (1970-01-01 01:26:36); Node ID: 0; SF: 0; BW: 0; Pkt ID: 159; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:42:52.014191] 40 47 00 47 15 73 00 00 06 3d 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 21; CADTEST_TOUT; CAD Timeout Time: 1597 (1970-01-01 01:26:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:42:57.009811] 40 47 00 47 16 72 00 00 06 42 00 40 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 22; CADTEST_RX; CAD Rx Time: 1602 (1970-01-01 01:26:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 160; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:42:59.106552] 40 47 00 47 17 72 00 00 06 44 00 40 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 23; CADTEST_RX; CAD Rx Time: 1604 (1970-01-01 01:26:44); Node ID: 0; SF: 0; BW: 0; Pkt ID: 160; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:43:01.203346] 40 47 00 47 18 72 00 00 06 47 00 40 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 24; CADTEST_RX; CAD Rx Time: 1607 (1970-01-01 01:26:47); Node ID: 0; SF: 0; BW: 0; Pkt ID: 160; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:43:07.321426] 40 47 00 47 19 72 00 00 06 4d 00 42 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 25; CADTEST_RX; CAD Rx Time: 1613 (1970-01-01 01:26:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 161; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:43:09.417848] 40 47 00 47 1a 72 00 00 06 4f 00 42 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 26; CADTEST_RX; CAD Rx Time: 1615 (1970-01-01 01:26:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 161; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:43:11.514479] 40 47 00 47 1b 72 00 00 06 51 00 42 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 27; CADTEST_RX; CAD Rx Time: 1617 (1970-01-01 01:26:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 161; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:43:17.632023] 40 47 00 47 1c 72 00 00 06 57 00 44 01 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 28; CADTEST_RX; CAD Rx Time: 1623 (1970-01-01 01:27:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 162; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:43:19.728680] 40 47 00 47 1d 72 00 00 06 59 00 44 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 29; CADTEST_RX; CAD Rx Time: 1625 (1970-01-01 01:27:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 162; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:43:21.825494] 40 47 00 47 1e 72 00 00 06 5b 00 44 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 30; CADTEST_RX; CAD Rx Time: 1627 (1970-01-01 01:27:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 162; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:43:26.942984] 40 47 00 47 1f 72 00 00 06 60 00 46 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 31; CADTEST_RX; CAD Rx Time: 1632 (1970-01-01 01:27:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 163; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:43:27.506502] 40 47 00 47 20 73 00 00 06 61 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 32; CADTEST_TOUT; CAD Timeout Time: 1633 (1970-01-01 01:27:13); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:43:29.039847] 40 47 00 47 21 72 00 00 06 62 00 46 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 33; CADTEST_RX; CAD Rx Time: 1634 (1970-01-01 01:27:14); Node ID: 0; SF: 0; BW: 0; Pkt ID: 163; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:43:31.136624] 40 47 00 47 22 72 00 00 06 65 00 46 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 34; CADTEST_RX; CAD Rx Time: 1637 (1970-01-01 01:27:17); Node ID: 0; SF: 0; BW: 0; Pkt ID: 163; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:43:37.254080] 40 47 00 47 23 72 00 00 06 6b 00 48 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 35; CADTEST_RX; CAD Rx Time: 1643 (1970-01-01 01:27:23); Node ID: 0; SF: 0; BW: 0; Pkt ID: 164; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:43:39.350859] 40 47 00 47 24 72 00 00 06 6d 00 48 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 36; CADTEST_RX; CAD Rx Time: 1645 (1970-01-01 01:27:25); Node ID: 0; SF: 0; BW: 0; Pkt ID: 164; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:43:41.447599] 40 47 00 47 25 72 00 00 06 6f 00 48 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 37; CADTEST_RX; CAD Rx Time: 1647 (1970-01-01 01:27:27); Node ID: 0; SF: 0; BW: 0; Pkt ID: 164; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:43:47.565248] 40 47 00 47 26 72 00 00 06 75 00 4a 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 38; CADTEST_RX; CAD Rx Time: 1653 (1970-01-01 01:27:33); Node ID: 0; SF: 0; BW: 0; Pkt ID: 165; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:43:49.662036] 40 47 00 47 27 72 00 00 06 77 00 4a 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 39; CADTEST_RX; CAD Rx Time: 1655 (1970-01-01 01:27:35); Node ID: 0; SF: 0; BW: 0; Pkt ID: 165; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:43:51.758777] 40 47 00 47 28 72 00 00 06 79 00 4a 01 00 00 00 00 80 20 42 c4 33 
+PrCode: 71; ID: 71; #Seq: 40; CADTEST_RX; CAD Rx Time: 1657 (1970-01-01 01:27:37); Node ID: 0; SF: 0; BW: 0; Pkt ID: 165; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868500000
+
+[2024-09-19 15:43:56.876392] 40 47 00 47 29 72 00 00 06 7e 00 4c 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 41; CADTEST_RX; CAD Rx Time: 1662 (1970-01-01 01:27:42); Node ID: 0; SF: 0; BW: 0; Pkt ID: 166; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:43:59.255067] 40 47 00 47 2a 73 00 00 06 81 00 00 00 00 00 00 00 80 e0 34 c1 33 
+PrCode: 71; ID: 71; #Seq: 42; CADTEST_TOUT; CAD Timeout Time: 1665 (1970-01-01 01:27:45); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868300000
+
+[2024-09-19 15:44:01.069998] 40 47 00 47 2b 72 00 00 06 82 00 4c 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 43; CADTEST_RX; CAD Rx Time: 1666 (1970-01-01 01:27:46); Node ID: 0; SF: 0; BW: 0; Pkt ID: 166; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:44:07.187615] 40 47 00 47 2c 72 00 00 06 89 00 4e 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 44; CADTEST_RX; CAD Rx Time: 1673 (1970-01-01 01:27:53); Node ID: 0; SF: 0; BW: 0; Pkt ID: 167; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:44:09.284440] 40 47 00 47 2d 72 00 00 06 8b 00 4e 01 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 45; CADTEST_RX; CAD Rx Time: 1675 (1970-01-01 01:27:55); Node ID: 0; SF: 0; BW: 0; Pkt ID: 167; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:44:11.381228] 40 47 00 47 2e 72 00 00 06 8d 00 4e 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 46; CADTEST_RX; CAD Rx Time: 1677 (1970-01-01 01:27:57); Node ID: 0; SF: 0; BW: 0; Pkt ID: 167; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:44:14.732700] 40 47 00 47 2f 73 00 00 06 90 00 00 00 00 00 00 00 80 08 e6 d3 33 
+PrCode: 71; ID: 71; #Seq: 47; CADTEST_TOUT; CAD Timeout Time: 1680 (1970-01-01 01:28:00); Node ID: 0; SF: 0; BW: 0; Pkt ID: 0; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869525000
+
+[2024-09-19 15:44:17.499412] 40 47 00 47 30 72 00 00 06 93 00 50 01 00 00 00 00 80 50 99 c9 33 
+PrCode: 71; ID: 71; #Seq: 48; CADTEST_RX; CAD Rx Time: 1683 (1970-01-01 01:28:03); Node ID: 0; SF: 0; BW: 0; Pkt ID: 168; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868850000
+
+[2024-09-19 15:44:19.595744] 40 47 00 47 31 72 00 00 06 95 00 50 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 49; CADTEST_RX; CAD Rx Time: 1685 (1970-01-01 01:28:05); Node ID: 0; SF: 0; BW: 0; Pkt ID: 168; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
+
+[2024-09-19 15:44:21.692626] 40 47 00 47 32 72 00 00 06 97 00 50 01 00 00 00 00 80 a0 27 be 33 
+PrCode: 71; ID: 71; #Seq: 50; CADTEST_RX; CAD Rx Time: 1687 (1970-01-01 01:28:07); Node ID: 0; SF: 0; BW: 0; Pkt ID: 168; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 868100000
+
+[2024-09-19 15:44:26.810175] 40 47 00 47 33 72 00 00 06 9c 00 52 01 00 00 00 00 80 90 a6 cc 33 
+PrCode: 71; ID: 71; #Seq: 51; CADTEST_RX; CAD Rx Time: 1692 (1970-01-01 01:28:12); Node ID: 0; SF: 0; BW: 0; Pkt ID: 169; Tx Pow: 0; Rssi[dB]: 0; Snr[dB]: 0; Raw snr: 0; Freq used: 869050000
