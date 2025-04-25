@@ -5,11 +5,11 @@ from datetime import datetime
 import seaborn as sns
 
 ### Params to configure by the user
-_TEST_ID = '05'
+_TEST_ID = '53'
 _NODES_ID = [0, 1, 2]
 _PATH_TEMPLATE = 'data/test{}/{}.log'
-_LOW_LIMIT_PKT_ID = 9069
-_HIGH_LIMIT_PKT_ID = 9696
+_LOW_LIMIT_PKT_ID = 17794
+_HIGH_LIMIT_PKT_ID = 18876
 
 
 ### Data required by the script
@@ -125,6 +125,63 @@ def reduce_data_container_per_type(data_container_per_type, low_limit_pkt_id, hi
 
     return data_container_per_type
 
+
+
+def show_rssi_snr(rssi_collection, snr_collection, x_axis_collection):
+    """
+    Plot the distributions and time-series of the SNR and RSSI of the experiment results.
+    """
+    COLORS = ['#EE7733', '#0077BB', '#33BBEE', '#EE3377', '#CC3311', '#009988', '#BBBBBB']
+
+    fig, axs = plt.subplots(2, 2, figsize=(14, 10))  # 2 rows, 2 columns
+
+    # --- ROW 1, COL 1: RSSI over time ---
+    for node_idx in range(len(rssi_collection)):
+        y_rssi_axis = rssi_collection[node_idx][0]
+        x_axis = x_axis_collection[node_idx][0]
+        axs[0, 0].scatter(x_axis, y_rssi_axis, color=COLORS[node_idx], label=f'Node {node_idx + 1}', alpha=0.5)
+
+    axs[0, 0].set_title("RSSI over Time")
+    axs[0, 0].set_xlabel("# Iteration")
+    axs[0, 0].set_ylabel("RSSI (dB)")
+    axs[0, 0].legend()
+    axs[0, 0].grid(True)
+
+    # --- ROW 1, COL 2: RSSI Histogram ---
+    for node_idx in range(len(rssi_collection)):
+        axs[0, 1].hist(rssi_collection[node_idx][0], bins=20, alpha=0.5, color=COLORS[node_idx], label=f'Node {node_idx + 1}')
+
+    axs[0, 1].set_title("RSSI Distribution")
+    axs[0, 1].set_xlabel("RSSI (dB)")
+    axs[0, 1].set_ylabel("Frequency")
+    axs[0, 1].legend()
+    axs[0, 1].grid(True)
+
+    # --- ROW 2, COL 1: SNR over time ---
+    for node_idx in range(len(snr_collection)):
+        y_snr_axis = snr_collection[node_idx][0]
+        x_axis = x_axis_collection[node_idx][0]
+        axs[1, 0].plot(x_axis, y_snr_axis, color=COLORS[node_idx], marker='x', label=f'Node {node_idx + 1}', alpha=0.5)
+
+    axs[1, 0].set_title("SNR over Time")
+    axs[1, 0].set_xlabel("# Iteration")
+    axs[1, 0].set_ylabel("SNR (dB)")
+    axs[1, 0].legend()
+    axs[1, 0].grid(True)
+
+    # --- ROW 2, COL 2: SNR Histogram ---
+    for node_idx in range(len(snr_collection)):
+        axs[1, 1].hist(snr_collection[node_idx][0], bins=20, alpha=0.5, color=COLORS[node_idx], label=f'Node {node_idx + 1}')
+
+    axs[1, 1].set_title("SNR Distribution")
+    axs[1, 1].set_xlabel("SNR (dB)")
+    axs[1, 1].set_ylabel("Frequency")
+    axs[1, 1].legend()
+    axs[1, 1].grid(True)
+
+    plt.tight_layout()
+    plt.show()
+
 def show_results(multiple_data_container):
     """
     Shows the results previously read and stored by the method read_rx_csv_file.
@@ -133,11 +190,18 @@ def show_results(multiple_data_container):
 
     x_axis_collection = []
     y_axis_collection = []
-
+    rssi_collection = []
+    snr_collection= []
+    x_rssi_collection = []
+    
+    node_id = 0
     for node_all_data in multiple_data_container:
         if node_all_data != []:
             x_axis_per_node = []
             y_axis_per_node = []
+            rssi_per_node = []
+            snr_per_node = []
+            x_rssi_per_node = []
             for node_container in node_all_data:
                 if (node_container['msg_type'] == 'CADTestBcnTx') and (len(node_container['time']) != 0):
                     x_axis_per_node.append('beacn_transmitted')
@@ -150,32 +214,42 @@ def show_results(multiple_data_container):
                     y_axis_per_node.append(data_transmitted)
                 
                 elif (node_container['msg_type'] == 'CADTestBcnRx') and (len(node_container['time']) != 0):
-                    x_axis_per_node.append('beacn_received')
+                    x_axis_per_node.append(f'beacn_received [node {node_id}]')
                     bcn_received = len(node_container['time'])
                     y_axis_per_node.append(bcn_received)
+                    rssi_per_node.append(node_container['rssi'])
+                    snr_per_node.append(node_container['snr'])
+                    x_rssi_per_node.append(node_container['pkt_id'] - node_container['pkt_id'][0])
 
                 elif (node_container['msg_type'] == 'CADTestDataRx') and (len(node_container['time']) != 0):
-                    x_axis_per_node.append('data_frame_received')
+                    x_axis_per_node.append('data_frame_received [Rx mode]')
                     data_received = len(node_container['time'])
                     y_axis_per_node.append(data_received)
 
                 elif (node_container['msg_type'] == 'CADTestCadDetection') and (len(node_container['time']) != 0):
-                    x_axis_per_node.append('busy_channel')
+                    x_axis_per_node.append('busy_channel [CAD mode]')
                     busy_chann = sum(node_container['cad_detection'])
-                    # busy_chann = sum(node_container['cad_detection'])/len(node_container['cad_detection'])
                     y_axis_per_node.append(busy_chann)
 
             if len(x_axis_per_node) != 0:
                 x_axis_collection.append(x_axis_per_node)
                 y_axis_collection.append(y_axis_per_node)
+                rssi_collection.append(rssi_per_node)
+                x_rssi_collection.append(x_rssi_per_node)
+                snr_collection.append(snr_per_node)
+        node_id = node_id + 1
 
     plt.figure(figsize=(12, 8))
     plt.subplot(1, 1, 1)
-
+    # print(node_all_data)
     for node_idx in range(len(y_axis_collection)):
         x_axis = x_axis_collection[node_idx]
+        print(x_axis)
         y_axis = y_axis_collection[node_idx]
-        plt.bar(x_axis, y_axis, color=COLORS[node_idx], width=0.4, label=f'Node: {node_idx + 1}, {x_axis[1]}/{x_axis[0]}: {y_axis[1]/y_axis[0]:.3f}', alpha=0.6) 
+        if ('busy_channel' in x_axis[1]):
+            plt.bar(x_axis, y_axis, color=COLORS[node_idx], width=0.4, label=f'Node: {node_idx + 1}, busy_channel/beacn_received = {y_axis[1]/y_axis[0]:.3f}', alpha=0.6)
+        elif ('data_frame_received' in x_axis[1]):
+            plt.bar(x_axis, y_axis, color=COLORS[node_idx], width=0.4, label=f'Node: {node_idx + 1}, data_frame_received/beacn_received = {y_axis[1]/y_axis[0]:.3f}', alpha=0.6)
 
     # plt.scatter(x_axis, y_axis)
     plt.ylabel('# of times', fontsize=12)
@@ -185,6 +259,8 @@ def show_results(multiple_data_container):
     plt.legend()
     plt.tight_layout()
     plt.show()
+
+    show_rssi_snr(rssi_collection, snr_collection, x_rssi_collection)
 
 def main():
 

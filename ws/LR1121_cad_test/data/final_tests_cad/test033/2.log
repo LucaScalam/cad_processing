@@ -1,0 +1,1767 @@
+
+[2025-04-24 09:43:01.999692] 41 5e 6f 32 00 4f 00 00 00 01 40 00 00 01 1d d1 77 94 00 00 01 6f 32 03 0a 00 00 
+PrCode: 94; ID: 94002; #Seq: 0; healthV3; nodeModel: LSG7ACL-BXLH-TIL; nodeId: 94002; readTimestamp: 1970-01-01T00:00:01Z; subVersion: 1; uptimeSeconds: 1; inputPowerVolts: 4.77; temperatureDegrees: 23; relativeHumidityPercentage: 48.5; relativeHumidityStd: 0.0; relativeHumidityDelta: 0.0; serialNumber: 94002; firmwareVersion: 3.10; timeDeltaUnits: seconds; timeDelta: 0
+
+[2025-04-24 09:43:02.666552] 41 5e 6f 32 01 5c 00 00 00 01 00 8c 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 1; CADTestBcnRx; Time: 1 (1970-01-01T00:00:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6982; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:03.790405] 41 5e 6f 32 02 5c 00 00 00 02 00 8e 36 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 2; CADTestBcnRx; Time: 2 (1970-01-01T00:00:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6983; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:04.641612] 41 5e 6f 32 03 5c 00 00 00 03 00 90 36 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 3; CADTestBcnRx; Time: 3 (1970-01-01T00:00:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6984; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:05.494227] 41 5e 6f 32 04 5c 00 00 00 04 00 92 36 9c 78 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 4; CADTestBcnRx; Time: 4 (1970-01-01T00:00:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6985; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -7; Raw snr: 226; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:05.829343] 41 5e 6f 32 05 5e 00 00 00 04 00 92 36 9c b5 3d e2 7f 53 3c d7 7d f5 bb 35 83 6c 0f 43 e0 06 28 93 d6 4d 72 90 0c 1e f5 
+PrCode: 94; ID: 94002; #Seq: 5; CADTestDataRx; Time: 4 (1970-01-01T00:00:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6985; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:43:06.619218] 41 5e 6f 32 06 5c 00 00 00 05 00 94 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 6; CADTestBcnRx; Time: 5 (1970-01-01T00:00:05Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6986; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:07.470022] 41 5e 6f 32 07 5c 00 00 00 06 00 96 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 7; CADTestBcnRx; Time: 6 (1970-01-01T00:00:06Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6987; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:08.322229] 41 5e 6f 32 08 5c 00 00 00 07 00 98 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 8; CADTestBcnRx; Time: 7 (1970-01-01T00:00:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6988; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:10.298698] 41 5e 6f 32 09 5c 00 00 00 09 00 9c 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 9; CADTestBcnRx; Time: 9 (1970-01-01T00:00:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6990; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:10.633565] 41 5e 6f 32 0a 5e 00 00 00 09 00 9c 36 9c 37 3e e2 7f d2 ae 6a be 5c 21 3e 06 b3 7b e9 ce 4d a5 91 0b 69 cf 57 8e 68 f8 
+PrCode: 94; ID: 94002; #Seq: 10; CADTestDataRx; Time: 9 (1970-01-01T00:00:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6990; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:43:11.422733] 41 5e 6f 32 0b 5c 00 00 00 0a 00 9e 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 11; CADTestBcnRx; Time: 10 (1970-01-01T00:00:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6991; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:12.274336] 41 5e 6f 32 0c 5c 00 00 00 0b 00 a0 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 12; CADTestBcnRx; Time: 11 (1970-01-01T00:00:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6992; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:13.126466] 41 5e 6f 32 0d 5c 00 00 00 0c 00 a2 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 13; CADTestBcnRx; Time: 12 (1970-01-01T00:00:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6993; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:13.460681] 41 5e 6f 32 0e 5e 00 00 00 0c 00 a2 36 9c f6 3d e2 7f cd 16 8d 77 ea e2 8a 8b 06 3b 5d a4 7f 7f 51 e5 12 c5 a6 45 a5 c9 
+PrCode: 94; ID: 94002; #Seq: 14; CADTestDataRx; Time: 12 (1970-01-01T00:00:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6993; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:14.250464] 41 5e 6f 32 0f 5c 00 00 00 0d 00 a4 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 15; CADTestBcnRx; Time: 13 (1970-01-01T00:00:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6994; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:14.586164] 41 5e 6f 32 10 5e 00 00 00 0d 00 a4 36 9c f6 3d e2 7f ed 66 9e 48 24 ef 82 73 2f 26 05 43 18 91 28 72 10 9b d0 f7 6a 89 
+PrCode: 94; ID: 94002; #Seq: 16; CADTestDataRx; Time: 13 (1970-01-01T00:00:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6994; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:16.226971] 41 5e 6f 32 11 5c 00 00 00 0f 00 a8 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 17; CADTestBcnRx; Time: 15 (1970-01-01T00:00:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6996; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:17.078505] 41 5e 6f 32 12 5c 00 00 00 10 00 aa 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 18; CADTestBcnRx; Time: 16 (1970-01-01T00:00:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6997; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:17.414277] 41 5e 6f 32 13 5e 00 00 00 10 00 aa 36 9c f6 3d e2 7f a5 89 fa 74 af 83 91 e2 2d 5b 8b 60 2e bf 09 ec 7f 65 6d fa 7f cf 
+PrCode: 94; ID: 94002; #Seq: 19; CADTestDataRx; Time: 16 (1970-01-01T00:00:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6997; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:18.203700] 41 5e 6f 32 14 5c 00 00 00 11 00 ac 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 20; CADTestBcnRx; Time: 17 (1970-01-01T00:00:17Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6998; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:19.053880] 41 5e 6f 32 15 5c 00 00 00 12 00 ae 36 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 21; CADTestBcnRx; Time: 18 (1970-01-01T00:00:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6999; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:19.389728] 41 5e 6f 32 16 5e 00 00 00 12 00 ae 36 9c f6 3d e2 7f 1a cb ae 0d 01 00 04 e1 4e ad 98 9c c4 d7 78 2e ba db de 0d 13 f4 
+PrCode: 94; ID: 94002; #Seq: 22; CADTestDataRx; Time: 18 (1970-01-01T00:00:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6999; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:20.178693] 41 5e 6f 32 17 5c 00 00 00 13 00 b0 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 23; CADTestBcnRx; Time: 19 (1970-01-01T00:00:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7000; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:20.514434] 41 5e 6f 32 18 5e 00 00 00 13 00 b0 36 9c f6 3d e2 7f 9f 85 e9 c5 0b e1 48 43 32 ea fb d0 b7 1f e2 5c 8d 61 6a 34 67 ae 
+PrCode: 94; ID: 94002; #Seq: 24; CADTestDataRx; Time: 19 (1970-01-01T00:00:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7000; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:21.303282] 41 5e 6f 32 19 5c 00 00 00 14 00 b2 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 25; CADTestBcnRx; Time: 20 (1970-01-01T00:00:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7001; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:22.155011] 41 5e 6f 32 1a 5c 00 00 00 15 00 b4 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 26; CADTestBcnRx; Time: 21 (1970-01-01T00:00:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7002; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:22.489372] 41 5e 6f 32 1b 5e 00 00 00 15 00 b4 36 9c f6 3d e2 7f 26 8b 2a 16 10 4f 30 8e 7f ab 76 6a 24 eb d1 15 26 47 3d dc 6c 0a 
+PrCode: 94; ID: 94002; #Seq: 27; CADTestDataRx; Time: 21 (1970-01-01T00:00:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7002; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:24.130756] 41 5e 6f 32 1c 5c 00 00 00 17 00 b8 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 28; CADTestBcnRx; Time: 23 (1970-01-01T00:00:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7004; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:25.834704] 41 5e 6f 32 1d 5c 00 00 00 18 00 bc 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 29; CADTestBcnRx; Time: 24 (1970-01-01T00:00:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7006; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:26.169875] 41 5e 6f 32 1e 5e 00 00 00 19 00 bc 36 9c f6 3d e2 7f 56 2c 33 37 59 21 3d 9f 6e e0 d1 d7 2c 09 64 7f 3a 2b 5d 90 77 95 
+PrCode: 94; ID: 94002; #Seq: 30; CADTestDataRx; Time: 25 (1970-01-01T00:00:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7006; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:26.959149] 41 5e 6f 32 1f 5c 00 00 00 1a 00 be 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 31; CADTestBcnRx; Time: 26 (1970-01-01T00:00:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7007; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:27.810686] 41 5e 6f 32 20 5c 00 00 00 1a 00 c0 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 32; CADTestBcnRx; Time: 26 (1970-01-01T00:00:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7008; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:28.145679] 41 5e 6f 32 21 5e 00 00 00 1b 00 c0 36 9c b5 3d e2 7f 59 8b 19 46 48 4f 1e 43 00 53 e4 64 df 06 b2 06 49 40 c7 e0 83 6c 
+PrCode: 94; ID: 94002; #Seq: 33; CADTestDataRx; Time: 27 (1970-01-01T00:00:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7008; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:43:28.935021] 41 5e 6f 32 22 5c 00 00 00 1b 00 c2 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 34; CADTestBcnRx; Time: 27 (1970-01-01T00:00:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7009; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:29.786617] 41 5e 6f 32 23 5c 00 00 00 1c 00 c4 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 35; CADTestBcnRx; Time: 28 (1970-01-01T00:00:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7010; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:30.121885] 41 5e 6f 32 24 5e 00 00 00 1d 00 c4 36 9c b5 3d e2 7f ce cd 59 30 13 63 7f 35 e2 d0 a2 31 92 df ec 67 90 ae b1 a5 ac 05 
+PrCode: 94; ID: 94002; #Seq: 36; CADTestDataRx; Time: 29 (1970-01-01T00:00:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7010; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:43:31.762447] 41 5e 6f 32 25 5c 00 00 00 1e 00 c8 36 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 37; CADTestBcnRx; Time: 30 (1970-01-01T00:00:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7012; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:32.615334] 41 5e 6f 32 26 5c 00 00 00 1f 00 ca 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 38; CADTestBcnRx; Time: 31 (1970-01-01T00:00:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7013; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:33.466558] 41 5e 6f 32 27 5c 00 00 00 20 00 cc 36 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 39; CADTestBcnRx; Time: 32 (1970-01-01T00:00:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7014; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:34.318530] 41 5e 6f 32 28 5c 00 00 00 21 00 ce 36 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 40; CADTestBcnRx; Time: 33 (1970-01-01T00:00:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7015; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:35.442560] 41 5e 6f 32 29 5c 00 00 00 22 00 d0 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 41; CADTestBcnRx; Time: 34 (1970-01-01T00:00:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7016; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:38.270499] 41 5e 6f 32 2a 5c 00 00 00 25 00 d6 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 42; CADTestBcnRx; Time: 37 (1970-01-01T00:00:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7019; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:38.605667] 41 5e 6f 32 2b 5e 00 00 00 25 00 d6 36 9c f6 3d e2 7f 89 bb 78 6c ee b5 df dc 89 d6 62 ec 51 87 7e b9 ba 29 f8 15 41 fe 
+PrCode: 94; ID: 94002; #Seq: 43; CADTestDataRx; Time: 37 (1970-01-01T00:00:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7019; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:39.394799] 41 5e 6f 32 2c 5c 00 00 00 26 00 d8 36 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 44; CADTestBcnRx; Time: 38 (1970-01-01T00:00:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7020; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:40.246448] 41 5e 6f 32 2d 5c 00 00 00 27 00 da 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 45; CADTestBcnRx; Time: 39 (1970-01-01T00:00:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7021; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:40.582091] 41 5e 6f 32 2e 5e 00 00 00 27 00 da 36 9c f6 3d e2 7f 7b d4 53 38 ef b3 e5 e0 0e df a8 ca 99 24 ce 7f 15 cd c5 ff c1 6b 
+PrCode: 94; ID: 94002; #Seq: 46; CADTestDataRx; Time: 39 (1970-01-01T00:00:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7021; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:41.371048] 41 5e 6f 32 2f 5c 00 00 00 28 00 dc 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 47; CADTestBcnRx; Time: 40 (1970-01-01T00:00:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7022; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:42.223075] 41 5e 6f 32 30 5c 00 00 00 29 00 de 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 48; CADTestBcnRx; Time: 41 (1970-01-01T00:00:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7023; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:43.074600] 41 5e 6f 32 31 5c 00 00 00 2a 00 e0 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 49; CADTestBcnRx; Time: 42 (1970-01-01T00:00:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7024; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:43.925665] 41 5e 6f 32 32 5c 00 00 00 2a 00 e2 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 50; CADTestBcnRx; Time: 42 (1970-01-01T00:00:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7025; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:44.261287] 41 5e 6f 32 33 5e 00 00 00 2b 00 e2 36 9c 37 3e e2 7f 79 d0 11 1c 16 ab bb 50 0e 0b 6f ab c9 e9 61 95 b6 ee 9f 69 b6 5d 
+PrCode: 94; ID: 94002; #Seq: 51; CADTestDataRx; Time: 43 (1970-01-01T00:00:43Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7025; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:43:45.050442] 41 5e 6f 32 34 5c 00 00 00 2c 00 e4 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 52; CADTestBcnRx; Time: 44 (1970-01-01T00:00:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7026; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:45.902160] 41 5e 6f 32 35 5c 00 00 00 2c 00 e6 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 53; CADTestBcnRx; Time: 44 (1970-01-01T00:00:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7027; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:46.236459] 41 5e 6f 32 36 5e 00 00 00 2d 00 e6 36 9c 37 3e e2 7f 97 64 87 0c 91 fe 45 93 d2 e7 f5 4e 1c 52 7a 9d b9 a8 67 09 83 9b 
+PrCode: 94; ID: 94002; #Seq: 54; CADTestDataRx; Time: 45 (1970-01-01T00:00:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7027; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:43:47.026393] 41 5e 6f 32 37 5c 00 00 00 2e 00 e8 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 55; CADTestBcnRx; Time: 46 (1970-01-01T00:00:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7028; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:47.879018] 41 5e 6f 32 38 5c 00 00 00 2e 00 ea 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 56; CADTestBcnRx; Time: 46 (1970-01-01T00:00:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7029; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:48.214240] 41 5e 6f 32 39 5e 00 00 00 2f 00 ea 36 9c 37 7e e2 7f 11 70 41 e9 4c 59 e0 ec 02 64 7c 9f cb 30 e5 23 29 a2 a4 1c f3 02 
+PrCode: 94; ID: 94002; #Seq: 57; CADTestDataRx; Time: 47 (1970-01-01T00:00:47Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7029; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:43:49.002408] 41 5e 6f 32 3a 5c 00 00 00 30 00 ec 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 58; CADTestBcnRx; Time: 48 (1970-01-01T00:00:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7030; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:49.854718] 41 5e 6f 32 3b 5c 00 00 00 30 00 ee 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 59; CADTestBcnRx; Time: 48 (1970-01-01T00:00:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7031; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:50.189526] 41 5e 6f 32 3c 5e 00 00 00 31 00 ee 36 9c 37 3e e2 7f e7 5b c3 4b fa c6 05 60 ce e4 83 58 23 7a 4a 77 e7 d9 a3 63 af 1f 
+PrCode: 94; ID: 94002; #Seq: 60; CADTestDataRx; Time: 49 (1970-01-01T00:00:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7031; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:43:52.103187] 41 5e 6f 32 3d 5c 00 00 00 33 00 f2 36 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 61; CADTestBcnRx; Time: 51 (1970-01-01T00:00:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7033; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:52.438146] 41 5e 6f 32 3e 5e 00 00 00 33 00 f2 36 9c f6 3d e2 7f 87 dd 0c d7 c8 02 f1 b4 a6 4e bb e7 8a f0 a7 57 7c 90 56 f9 66 99 
+PrCode: 94; ID: 94002; #Seq: 62; CADTestDataRx; Time: 51 (1970-01-01T00:00:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7033; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:53.227075] 41 5e 6f 32 3f 5c 00 00 00 34 00 f4 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 63; CADTestBcnRx; Time: 52 (1970-01-01T00:00:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7034; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:53.562093] 41 5e 6f 32 40 5e 00 00 00 34 00 f4 36 9c f6 3d e2 7f 95 7f c7 7e 63 af f9 cb d8 08 f4 38 5e 0c ef 57 e8 0e df 43 11 81 
+PrCode: 94; ID: 94002; #Seq: 64; CADTestDataRx; Time: 52 (1970-01-01T00:00:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7034; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:54.351048] 41 5e 6f 32 41 5c 00 00 00 35 00 f6 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 65; CADTestBcnRx; Time: 53 (1970-01-01T00:00:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7035; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:54.686363] 41 5e 6f 32 42 5e 00 00 00 35 00 f6 36 9c 37 3e e2 7f 6b 2a f6 f2 f3 cc da 61 0f cb 5a 47 7f d6 e6 9d 00 21 94 ef 63 01 
+PrCode: 94; ID: 94002; #Seq: 66; CADTestDataRx; Time: 53 (1970-01-01T00:00:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7035; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:43:56.327083] 41 5e 6f 32 43 5c 00 00 00 37 00 fa 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 67; CADTestBcnRx; Time: 55 (1970-01-01T00:00:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7037; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:56.663387] 41 5e 6f 32 44 5e 00 00 00 37 00 fa 36 9c f6 3d e2 7f 3f 4f 70 18 32 f7 6d 9e 5d ff 40 b0 17 e1 37 40 fa be 55 a4 cf e5 
+PrCode: 94; ID: 94002; #Seq: 68; CADTestDataRx; Time: 55 (1970-01-01T00:00:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7037; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:43:57.451484] 41 5e 6f 32 45 5c 00 00 00 38 00 fc 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 69; CADTestBcnRx; Time: 56 (1970-01-01T00:00:56Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7038; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:43:58.302955] 41 5e 6f 32 46 5c 00 00 00 39 00 fe 36 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 70; CADTestBcnRx; Time: 57 (1970-01-01T00:00:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7039; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:00.279382] 41 5e 6f 32 47 5c 00 00 00 3b 00 02 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 71; CADTestBcnRx; Time: 59 (1970-01-01T00:00:59Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7041; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:01.131656] 41 5e 6f 32 48 5c 00 00 00 3c 00 04 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 72; CADTestBcnRx; Time: 60 (1970-01-01T00:01:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7042; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:01.983322] 41 5e 6f 32 49 5c 00 00 00 3d 00 06 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 73; CADTestBcnRx; Time: 61 (1970-01-01T00:01:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7043; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:02.835579] 41 5e 6f 32 4a 5c 00 00 00 3d 00 08 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 74; CADTestBcnRx; Time: 61 (1970-01-01T00:01:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7044; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:03.169667] 41 5e 6f 32 4b 5e 00 00 00 3e 00 08 37 9c f6 3d e2 7f cd c8 f8 4c 7c 9f 0a cb f8 47 04 91 6c 1f 5d d2 d3 6e db ce 82 4a 
+PrCode: 94; ID: 94002; #Seq: 75; CADTestDataRx; Time: 62 (1970-01-01T00:01:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7044; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:09.034542] 41 5e 6f 32 4c 5c 00 00 00 44 00 14 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 76; CADTestBcnRx; Time: 68 (1970-01-01T00:01:08Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7050; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:10.159366] 41 5e 6f 32 4d 5c 00 00 00 45 00 16 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 77; CADTestBcnRx; Time: 69 (1970-01-01T00:01:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7051; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:12.135399] 41 5e 6f 32 4e 5c 00 00 00 47 00 1a 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 78; CADTestBcnRx; Time: 71 (1970-01-01T00:01:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7053; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:14.111530] 41 5e 6f 32 4f 5c 00 00 00 49 00 1e 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 79; CADTestBcnRx; Time: 73 (1970-01-01T00:01:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7055; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:14.963491] 41 5e 6f 32 50 5c 00 00 00 4a 00 20 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 80; CADTestBcnRx; Time: 74 (1970-01-01T00:01:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7056; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:15.815033] 41 5e 6f 32 51 5c 00 00 00 4a 00 22 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 81; CADTestBcnRx; Time: 74 (1970-01-01T00:01:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7057; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:16.667121] 41 5e 6f 32 52 5c 00 00 00 4b 00 24 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 82; CADTestBcnRx; Time: 75 (1970-01-01T00:01:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7058; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:17.002497] 41 5e 6f 32 53 5e 00 00 00 4c 00 06 35 8e 74 3d e2 7f 0d ad 6f 72 7f f0 c7 f9 e3 0b 24 df 96 8a a7 40 e1 3e 87 00 a6 45 
+PrCode: 94; ID: 94002; #Seq: 83; CADTestDataRx; Time: 76 (1970-01-01T00:01:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6787; Tx Pow: 7; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:44:20.346450] 41 5e 6f 32 54 5c 00 00 00 4f 00 2c 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 84; CADTestBcnRx; Time: 79 (1970-01-01T00:01:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7062; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:21.198780] 41 5e 6f 32 55 5c 00 00 00 50 00 2e 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 85; CADTestBcnRx; Time: 80 (1970-01-01T00:01:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7063; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:22.050413] 41 5e 6f 32 56 5c 00 00 00 51 00 30 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 86; CADTestBcnRx; Time: 81 (1970-01-01T00:01:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7064; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:22.385817] 41 5e 6f 32 57 5e 00 00 00 51 00 30 37 9c b5 3d e2 7f 44 66 82 95 83 fa 82 26 f0 75 68 3c 7e 07 2a 67 2a 7b 7d a7 c4 17 
+PrCode: 94; ID: 94002; #Seq: 87; CADTestDataRx; Time: 81 (1970-01-01T00:01:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7064; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:44:26.854603] 41 5e 6f 32 58 5c 00 00 00 55 00 3a 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 88; CADTestBcnRx; Time: 85 (1970-01-01T00:01:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7069; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:27.188664] 41 5e 6f 32 59 5e 00 00 00 56 00 3a 37 bc b5 3d e2 7f e3 83 e3 0d 08 23 e5 6b 22 43 44 30 3f df fc b9 82 a0 89 ca 20 31 
+PrCode: 94; ID: 94002; #Seq: 89; CADTestDataRx; Time: 86 (1970-01-01T00:01:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7069; Tx Pow: 30; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:44:27.979221] 41 5e 6f 32 5a 5c 00 00 00 57 00 3c 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 90; CADTestBcnRx; Time: 87 (1970-01-01T00:01:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7070; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:28.312676] 41 5e 6f 32 5b 5e 00 00 00 57 00 3c 37 9c f6 3d e2 7f b5 92 87 ef 46 66 0b fe db 0a 3b 30 31 01 a9 82 72 b1 13 e3 ac 0a 
+PrCode: 94; ID: 94002; #Seq: 91; CADTestDataRx; Time: 87 (1970-01-01T00:01:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7070; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:29.102581] 41 5e 6f 32 5c 5c 00 00 00 58 00 3e 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 92; CADTestBcnRx; Time: 88 (1970-01-01T00:01:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7071; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:29.437922] 41 5e 6f 32 5d 5e 00 00 00 58 04 3e 37 9c f6 3d e2 7f 5c ad c1 01 d0 47 71 a9 ea c6 9b 0a 48 f6 2f a4 62 bf e9 12 ed 8c 
+PrCode: 94; ID: 94002; #Seq: 93; CADTestDataRx; Time: 88 (1970-01-01T00:01:28Z); Node ID: 4; SF: 0; BW: 0; Pkt ID: 7071; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:32.203025] 41 5e 6f 32 5e 5c 00 00 00 5b 00 44 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 94; CADTestBcnRx; Time: 91 (1970-01-01T00:01:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7074; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:33.055082] 41 5e 6f 32 5f 5c 00 00 00 5c 00 46 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 95; CADTestBcnRx; Time: 92 (1970-01-01T00:01:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7075; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:33.390272] 41 5e 6f 32 60 5e 00 00 00 5c 00 46 37 9c f6 3d e2 7f 8e 1a 74 b1 0b 93 d8 0c b2 96 65 59 7e af bf b1 16 e1 9b 4c 06 5f 
+PrCode: 94; ID: 94002; #Seq: 96; CADTestDataRx; Time: 92 (1970-01-01T00:01:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7075; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:35.030329] 41 5e 6f 32 61 5c 00 00 00 5e 00 4a 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 97; CADTestBcnRx; Time: 94 (1970-01-01T00:01:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7077; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:35.365162] 41 5e 6f 32 62 5e 00 00 00 5e 00 4a 37 9c f6 3d e2 7f eb c2 7c 2d a9 79 4d 2d 6e 58 d8 50 39 3c 8d 9c d8 ed b9 1b 48 e7 
+PrCode: 94; ID: 94002; #Seq: 98; CADTestDataRx; Time: 94 (1970-01-01T00:01:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7077; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:36.155361] 41 5e 6f 32 63 5c 00 00 00 5f 00 4c 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 99; CADTestBcnRx; Time: 95 (1970-01-01T00:01:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7078; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:36.490254] 41 5e 6f 32 64 5e 00 00 00 5f 00 4c 37 9c 37 3e e2 7f 93 dc c4 29 b8 a2 22 70 71 d3 d9 91 12 bf d9 7c 37 6d 21 d7 01 70 
+PrCode: 94; ID: 94002; #Seq: 100; CADTestDataRx; Time: 95 (1970-01-01T00:01:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7078; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:44:37.279862] 41 5e 6f 32 65 5c 00 00 00 60 00 4e 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 101; CADTestBcnRx; Time: 96 (1970-01-01T00:01:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7079; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:37.613532] 41 5e 6f 32 66 5e 00 00 00 60 00 4e 37 9c f6 3d e2 7f bd 66 72 b0 2b 19 e4 1e 83 bb f5 de 8f 83 5f b5 24 04 09 4f 4a df 
+PrCode: 94; ID: 94002; #Seq: 102; CADTestDataRx; Time: 96 (1970-01-01T00:01:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7079; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:38.403665] 41 5e 6f 32 67 5c 00 00 00 61 00 50 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 103; CADTestBcnRx; Time: 97 (1970-01-01T00:01:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7080; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:38.738669] 41 5e 6f 32 68 5e 00 00 00 61 00 50 37 9c b5 3d e2 7f 6a 7b e4 d1 73 e5 ff b3 50 75 49 7b f9 58 0d 8f 66 8a f3 82 d5 9b 
+PrCode: 94; ID: 94002; #Seq: 104; CADTestDataRx; Time: 97 (1970-01-01T00:01:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7080; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:44:40.651912] 41 5e 6f 32 69 5c 00 00 00 63 00 54 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 105; CADTestBcnRx; Time: 99 (1970-01-01T00:01:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7082; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:41.503814] 41 5e 6f 32 6a 5c 00 00 00 64 00 56 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 106; CADTestBcnRx; Time: 100 (1970-01-01T00:01:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7083; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:41.839109] 41 5e 6f 32 6b 5e 00 00 00 64 00 56 37 9c f6 3d e2 7f 5e 42 b6 96 1b f2 71 6b cf 92 f1 fd 53 60 14 27 79 90 69 de 0e 16 
+PrCode: 94; ID: 94002; #Seq: 107; CADTestDataRx; Time: 100 (1970-01-01T00:01:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7083; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:43.479839] 41 5e 6f 32 6c 5c 00 00 00 66 00 5a 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 108; CADTestBcnRx; Time: 102 (1970-01-01T00:01:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7085; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:43.815019] 41 5e 6f 32 6d 5e 00 00 00 66 00 5a 37 9c b5 3d e2 7f ba 70 98 ae f7 74 b0 c6 ac 5c 7c 81 a8 c3 4c 89 ca ca 18 86 38 5b 
+PrCode: 94; ID: 94002; #Seq: 109; CADTestDataRx; Time: 102 (1970-01-01T00:01:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7085; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:44:44.603991] 41 5e 6f 32 6e 5c 00 00 00 67 00 5c 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 110; CADTestBcnRx; Time: 103 (1970-01-01T00:01:43Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7086; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:45.455685] 41 5e 6f 32 6f 5c 00 00 00 68 00 5e 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 111; CADTestBcnRx; Time: 104 (1970-01-01T00:01:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7087; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:46.308078] 41 5e 6f 32 70 5c 00 00 00 69 00 60 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 112; CADTestBcnRx; Time: 105 (1970-01-01T00:01:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7088; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:46.642847] 41 5e 6f 32 71 5e 00 00 00 69 00 60 37 9c f6 3d e2 7f 30 a0 1f ac 29 18 e6 33 98 f1 54 df fd 72 25 96 4f c1 fe 35 b5 49 
+PrCode: 94; ID: 94002; #Seq: 113; CADTestDataRx; Time: 105 (1970-01-01T00:01:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7088; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:44:47.432012] 41 5e 6f 32 72 5c 00 00 00 6a 00 62 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 114; CADTestBcnRx; Time: 106 (1970-01-01T00:01:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7089; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:48.283690] 41 5e 6f 32 73 5c 00 00 00 6b 00 64 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 115; CADTestBcnRx; Time: 107 (1970-01-01T00:01:47Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7090; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:49.135643] 41 5e 6f 32 74 5c 00 00 00 6c 00 66 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 116; CADTestBcnRx; Time: 108 (1970-01-01T00:01:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7091; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:50.839368] 41 5e 6f 32 75 5c 00 00 00 6d 00 6a 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 117; CADTestBcnRx; Time: 109 (1970-01-01T00:01:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7093; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:53.939316] 41 5e 6f 32 76 5c 00 00 00 71 00 70 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 118; CADTestBcnRx; Time: 113 (1970-01-01T00:01:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7096; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:55.064319] 41 5e 6f 32 77 5c 00 00 00 72 00 72 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 119; CADTestBcnRx; Time: 114 (1970-01-01T00:01:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7097; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:58.164193] 41 5e 6f 32 78 5c 00 00 00 75 00 78 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 120; CADTestBcnRx; Time: 117 (1970-01-01T00:01:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7100; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:58.498844] 41 5e 6f 32 79 5e 00 00 00 75 00 78 37 bc b5 3d e2 7f 23 be 11 1e 93 91 09 fc aa 24 1d e9 ed ef 52 0d a6 88 47 d5 5d 73 
+PrCode: 94; ID: 94002; #Seq: 121; CADTestDataRx; Time: 117 (1970-01-01T00:01:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7100; Tx Pow: 30; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:44:59.288186] 41 5e 6f 32 7a 5c 00 00 00 76 00 7a 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 122; CADTestBcnRx; Time: 118 (1970-01-01T00:01:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7101; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:44:59.623610] 41 5e 6f 32 7b 5e 00 00 00 76 00 7a 37 9c f6 3d e2 7f 8c 37 c6 a1 f1 f5 d8 aa a7 4e 94 65 dc 86 86 f4 03 7c 90 3d 38 7c 
+PrCode: 94; ID: 94002; #Seq: 123; CADTestDataRx; Time: 118 (1970-01-01T00:01:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7101; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:45:00.411535] 41 5e 6f 32 7c 5c 00 00 00 77 00 7c 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 124; CADTestBcnRx; Time: 119 (1970-01-01T00:01:59Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7102; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:01.264729] 41 5e 6f 32 7d 5c 00 00 00 78 00 7e 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 125; CADTestBcnRx; Time: 120 (1970-01-01T00:02:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7103; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:02.115829] 41 5e 6f 32 7e 5c 00 00 00 79 00 80 37 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 126; CADTestBcnRx; Time: 121 (1970-01-01T00:02:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7104; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:02.967818] 41 5e 6f 32 7f 5c 00 00 00 7a 00 82 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 127; CADTestBcnRx; Time: 122 (1970-01-01T00:02:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7105; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:03.302970] 41 5e 6f 32 80 5e 00 00 00 7a 00 82 37 9c f6 3d e2 7f d1 6c f0 b9 7c 14 55 07 5f f2 1a 57 e6 d4 91 b9 7a a4 b0 1f e6 96 
+PrCode: 94; ID: 94002; #Seq: 128; CADTestDataRx; Time: 122 (1970-01-01T00:02:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7105; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:45:05.216150] 41 5e 6f 32 81 5c 00 00 00 7c 00 86 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 129; CADTestBcnRx; Time: 124 (1970-01-01T00:02:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7107; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:06.068594] 41 5e 6f 32 82 5c 00 00 00 7d 00 88 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 130; CADTestBcnRx; Time: 125 (1970-01-01T00:02:05Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7108; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:06.403066] 41 5e 6f 32 83 5e 00 00 00 7d 00 88 37 9c b5 3d e2 7f 2f f4 a2 0d 41 92 cf c4 40 b8 c4 16 34 60 f7 37 e7 1b 95 a1 32 f4 
+PrCode: 94; ID: 94002; #Seq: 131; CADTestDataRx; Time: 125 (1970-01-01T00:02:05Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7108; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:45:08.044772] 41 5e 6f 32 84 5c 00 00 00 7f 00 8c 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 132; CADTestBcnRx; Time: 127 (1970-01-01T00:02:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7110; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:10.020550] 41 5e 6f 32 85 5c 00 00 00 81 00 90 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 133; CADTestBcnRx; Time: 129 (1970-01-01T00:02:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7112; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:11.145251] 41 5e 6f 32 86 5c 00 00 00 82 00 92 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 134; CADTestBcnRx; Time: 130 (1970-01-01T00:02:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7113; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:11.997421] 41 5e 6f 32 87 5c 00 00 00 83 00 94 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 135; CADTestBcnRx; Time: 131 (1970-01-01T00:02:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7114; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:12.849207] 41 5e 6f 32 88 5c 00 00 00 83 00 96 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 136; CADTestBcnRx; Time: 131 (1970-01-01T00:02:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7115; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:13.701128] 41 5e 6f 32 89 5c 00 00 00 84 00 98 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 137; CADTestBcnRx; Time: 132 (1970-01-01T00:02:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7116; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:14.552570] 41 5e 6f 32 8a 5c 00 00 00 85 00 9a 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 138; CADTestBcnRx; Time: 133 (1970-01-01T00:02:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7117; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:16.528603] 41 5e 6f 32 8b 5c 00 00 00 87 00 9e 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 139; CADTestBcnRx; Time: 135 (1970-01-01T00:02:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7119; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:17.380458] 41 5e 6f 32 8c 5c 00 00 00 88 00 a0 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 140; CADTestBcnRx; Time: 136 (1970-01-01T00:02:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7120; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:19.084176] 41 5e 6f 32 8d 5c 00 00 00 8a 00 a4 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 141; CADTestBcnRx; Time: 138 (1970-01-01T00:02:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7122; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:20.788076] 41 5e 6f 32 8e 5c 00 00 00 8b 00 a8 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 142; CADTestBcnRx; Time: 139 (1970-01-01T00:02:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7124; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:21.640185] 41 5e 6f 32 8f 5c 00 00 00 8c 00 aa 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 143; CADTestBcnRx; Time: 140 (1970-01-01T00:02:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7125; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:21.974934] 41 5e 6f 32 90 5e 00 00 00 8d 00 aa 37 9c f6 3d e2 7f dd d3 be c5 f1 fc 6c 8c b3 4b 87 96 10 cc 4b c8 f5 6d 6a 80 51 6d 
+PrCode: 94; ID: 94002; #Seq: 144; CADTestDataRx; Time: 141 (1970-01-01T00:02:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7125; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:45:23.616331] 41 5e 6f 32 91 5c 00 00 00 8e 00 ae 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 145; CADTestBcnRx; Time: 142 (1970-01-01T00:02:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7127; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:23.949946] 41 5e 6f 32 92 5e 00 00 00 8f 00 ae 37 9c b5 3d e2 7f c3 b5 85 cc cb f6 96 8f c1 0d 17 b1 39 66 76 cb a0 f3 3a 93 a1 4e 
+PrCode: 94; ID: 94002; #Seq: 146; CADTestDataRx; Time: 143 (1970-01-01T00:02:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7127; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:45:26.716685] 41 5e 6f 32 93 5c 00 00 00 91 00 b4 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 147; CADTestBcnRx; Time: 145 (1970-01-01T00:02:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7130; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:27.568745] 41 5e 6f 32 94 5c 00 00 00 92 00 b6 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 148; CADTestBcnRx; Time: 146 (1970-01-01T00:02:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7131; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:28.420228] 41 5e 6f 32 95 5c 00 00 00 93 00 b8 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 149; CADTestBcnRx; Time: 147 (1970-01-01T00:02:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7132; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:28.754910] 41 5e 6f 32 96 5e 00 00 00 93 00 b8 37 9c f6 3d e2 7f 80 35 2e ef 37 c7 52 1c e9 cb 53 14 fe d6 e5 39 9e bc 50 ca f7 e2 
+PrCode: 94; ID: 94002; #Seq: 150; CADTestDataRx; Time: 147 (1970-01-01T00:02:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7132; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:45:29.544207] 41 5e 6f 32 97 5c 00 00 00 94 00 ba 37 9c 74 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 151; CADTestBcnRx; Time: 148 (1970-01-01T00:02:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7133; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:29.881643] 41 5e 6f 32 98 5e 00 00 00 94 00 ba 37 9c b5 3d e2 7f f6 d9 d0 66 91 25 d0 34 21 58 72 24 c0 19 05 5b 6f 7f ce 77 df 4b 
+PrCode: 94; ID: 94002; #Seq: 152; CADTestDataRx; Time: 148 (1970-01-01T00:02:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7133; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:45:30.668055] 41 5e 6f 32 99 5c 00 00 00 95 00 bc 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 153; CADTestBcnRx; Time: 149 (1970-01-01T00:02:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7134; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:31.519491] 41 5e 6f 32 9a 5c 00 00 00 96 00 be 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 154; CADTestBcnRx; Time: 150 (1970-01-01T00:02:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7135; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:32.372596] 41 5e 6f 32 9b 5c 00 00 00 97 00 c0 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 155; CADTestBcnRx; Time: 151 (1970-01-01T00:02:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7136; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:32.707082] 41 5e 6f 32 9c 5e 00 00 00 97 90 59 ae 9c b5 3d e2 7f 4d 91 34 83 53 a6 83 98 44 61 ea b3 28 de 00 af 4e f2 a6 b3 2a 09 
+PrCode: 94; ID: 94002; #Seq: 156; CADTestDataRx; Time: 151 (1970-01-01T00:02:31Z); Node ID: 0; SF: 1; BW: 3; Pkt ID: 22316; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:45:37.176321] 41 5e 6f 32 9d 5c 00 00 00 9c 00 ca 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 157; CADTestBcnRx; Time: 156 (1970-01-01T00:02:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7141; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:38.028551] 41 5e 6f 32 9e 5c 00 00 00 9d 00 cc 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 158; CADTestBcnRx; Time: 157 (1970-01-01T00:02:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7142; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:38.363096] 41 5e 6f 32 9f 5e 00 00 00 9d 00 cc 37 9c b5 3d e2 7f 78 e1 9a e0 01 c3 50 ed 9b f5 1c 3f 3a 19 9f 07 f1 7e 9f 54 14 20 
+PrCode: 94; ID: 94002; #Seq: 159; CADTestDataRx; Time: 157 (1970-01-01T00:02:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7142; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:45:39.152186] 41 5e 6f 32 a0 5c 00 00 00 9e 00 ce 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 160; CADTestBcnRx; Time: 158 (1970-01-01T00:02:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7143; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:39.487146] 41 5e 6f 32 a1 5e 00 00 00 9e 00 ce 37 9c f6 3d e2 7f 73 4d ae 5b ad e4 a4 5f dd 0d 68 cc a5 30 93 87 02 b7 1a d6 9c 8d 
+PrCode: 94; ID: 94002; #Seq: 161; CADTestDataRx; Time: 158 (1970-01-01T00:02:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7143; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:45:43.955834] 41 5e 6f 32 a2 5c 00 00 00 a3 00 d8 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 162; CADTestBcnRx; Time: 163 (1970-01-01T00:02:43Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7148; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:46.511031] 41 5e 6f 32 a3 5c 00 00 00 a5 00 de 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 163; CADTestBcnRx; Time: 165 (1970-01-01T00:02:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7151; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:46.846697] 41 5e 6f 32 a4 5e 00 00 00 a5 00 de 37 9c f6 3d e2 7f 26 62 92 16 43 6f 21 17 61 a5 83 1e c2 97 63 ca 8b 36 a3 ee d4 6b 
+PrCode: 94; ID: 94002; #Seq: 164; CADTestDataRx; Time: 165 (1970-01-01T00:02:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7151; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:45:49.339454] 41 5e 6f 32 a5 5c 00 00 00 a8 00 e4 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 165; CADTestBcnRx; Time: 168 (1970-01-01T00:02:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7154; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:50.191385] 41 5e 6f 32 a6 5c 00 00 00 a9 00 e6 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 166; CADTestBcnRx; Time: 169 (1970-01-01T00:02:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7155; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:50.526320] 41 5e 6f 32 a7 5e 00 00 00 a9 00 e6 37 9c 74 3d e2 7f 31 b8 9f 8b 05 77 ca dc f1 d4 47 b8 a7 ed 16 4e 3f 44 6f fc 04 57 
+PrCode: 94; ID: 94002; #Seq: 167; CADTestDataRx; Time: 169 (1970-01-01T00:02:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7155; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:45:52.439217] 41 5e 6f 32 a8 5c 00 00 00 ab 00 ea 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 168; CADTestBcnRx; Time: 171 (1970-01-01T00:02:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7157; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:45:56.119297] 41 5e 6f 32 a9 5c 00 00 00 af 00 f2 37 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 169; CADTestBcnRx; Time: 175 (1970-01-01T00:02:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7161; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:01.775294] 41 5e 6f 32 aa 5c 00 00 00 b4 00 fe 37 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 170; CADTestBcnRx; Time: 180 (1970-01-01T00:03:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7167; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:02.109358] 41 5e 6f 32 ab 5e 00 00 00 b5 00 fe 37 9c 74 3d e2 7f cb 91 ab 00 46 8d 81 1c e5 3c 4b 60 66 88 7a 28 b9 fd a7 57 8b 67 
+PrCode: 94; ID: 94002; #Seq: 171; CADTestDataRx; Time: 181 (1970-01-01T00:03:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7167; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:46:02.900025] 41 5e 6f 32 ac 5c 00 00 00 b5 00 00 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 172; CADTestBcnRx; Time: 181 (1970-01-01T00:03:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7168; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:03.751304] 41 5e 6f 32 ad 5c 00 00 00 b6 00 02 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 173; CADTestBcnRx; Time: 182 (1970-01-01T00:03:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7169; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:05.453986] 41 5e 6f 32 ae 5c 00 00 00 b8 00 06 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 174; CADTestBcnRx; Time: 184 (1970-01-01T00:03:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7171; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:06.306550] 41 5e 6f 32 af 5c 00 00 00 b9 00 08 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 175; CADTestBcnRx; Time: 185 (1970-01-01T00:03:05Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7172; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:07.158937] 41 5e 6f 32 b0 5c 00 00 00 ba 00 0a 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 176; CADTestBcnRx; Time: 186 (1970-01-01T00:03:06Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7173; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:11.110522] 41 5e 6f 32 b1 5c 00 00 00 be 00 12 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 177; CADTestBcnRx; Time: 190 (1970-01-01T00:03:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7177; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:11.445069] 41 5e 6f 32 b2 5e 00 00 00 be 09 82 a1 95 b5 3d e2 7f 87 8a c6 a1 c7 8a b0 4f d5 9c 34 a2 fe 8a f3 40 41 68 3d 8f d7 d5 
+PrCode: 94; ID: 94002; #Seq: 178; CADTestDataRx; Time: 190 (1970-01-01T00:03:10Z); Node ID: 9; SF: 0; BW: 0; Pkt ID: 53441; Tx Pow: 10; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:46:12.234102] 41 5e 6f 32 b3 5c 00 00 00 bf 00 14 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 179; CADTestBcnRx; Time: 191 (1970-01-01T00:03:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7178; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:14.210976] 41 5e 6f 32 b4 5c 00 00 00 c1 00 18 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 180; CADTestBcnRx; Time: 193 (1970-01-01T00:03:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7180; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:16.186981] 41 5e 6f 32 b5 5c 00 00 00 c3 00 1c 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 181; CADTestBcnRx; Time: 195 (1970-01-01T00:03:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7182; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:17.038297] 41 5e 6f 32 b6 5c 00 00 00 c4 00 1e 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 182; CADTestBcnRx; Time: 196 (1970-01-01T00:03:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7183; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:17.890727] 41 5e 6f 32 b7 5c 00 00 00 c4 00 20 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 183; CADTestBcnRx; Time: 196 (1970-01-01T00:03:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7184; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:18.742364] 41 5e 6f 32 b8 5c 00 00 00 c5 00 22 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 184; CADTestBcnRx; Time: 197 (1970-01-01T00:03:17Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7185; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:23.002302] 41 5e 6f 32 b9 5c 00 00 00 ca 00 2c 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 185; CADTestBcnRx; Time: 202 (1970-01-01T00:03:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7190; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:24.126327] 41 5e 6f 32 ba 5c 00 00 00 cb 00 2e 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 186; CADTestBcnRx; Time: 203 (1970-01-01T00:03:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7191; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:24.978526] 41 5e 6f 32 bb 5c 00 00 00 cc 00 30 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 187; CADTestBcnRx; Time: 204 (1970-01-01T00:03:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7192; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:26.102897] 41 5e 6f 32 bc 5c 00 00 00 cd 00 32 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 188; CADTestBcnRx; Time: 205 (1970-01-01T00:03:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7193; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:26.953497] 41 5e 6f 32 bd 5c 00 00 00 ce 00 34 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 189; CADTestBcnRx; Time: 206 (1970-01-01T00:03:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7194; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:28.078304] 41 5e 6f 32 be 5c 00 00 00 cf 00 36 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 190; CADTestBcnRx; Time: 207 (1970-01-01T00:03:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7195; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:28.413537] 41 5e 6f 32 bf 5e 00 00 00 cf 00 36 38 9c 37 3e e2 7f 66 02 c0 67 7e 8f 2e c8 9a f5 62 08 05 5d 90 93 ec 84 05 1b af cf 
+PrCode: 94; ID: 94002; #Seq: 191; CADTestDataRx; Time: 207 (1970-01-01T00:03:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7195; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:46:29.202838] 41 5e 6f 32 c0 5c 00 00 00 d0 00 38 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 192; CADTestBcnRx; Time: 208 (1970-01-01T00:03:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7196; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:30.326560] 41 5e 6f 32 c1 5c 00 00 00 d1 00 3a 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 193; CADTestBcnRx; Time: 209 (1970-01-01T00:03:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7197; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:31.178761] 41 5e 6f 32 c2 5c 00 00 00 d2 00 3c 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 194; CADTestBcnRx; Time: 210 (1970-01-01T00:03:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7198; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:32.029616] 41 5e 6f 32 c3 5c 00 00 00 d3 00 3e 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 195; CADTestBcnRx; Time: 211 (1970-01-01T00:03:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7199; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:32.881353] 41 5e 6f 32 c4 5c 00 00 00 d3 00 40 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 196; CADTestBcnRx; Time: 211 (1970-01-01T00:03:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7200; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:33.733178] 41 5e 6f 32 c5 5c 00 00 00 d4 00 42 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 197; CADTestBcnRx; Time: 212 (1970-01-01T00:03:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7201; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:34.585892] 41 5e 6f 32 c6 5c 00 00 00 d5 00 44 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 198; CADTestBcnRx; Time: 213 (1970-01-01T00:03:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7202; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:34.920595] 41 5e 6f 32 c7 5e 00 00 00 d5 00 44 38 9c f6 3d e2 7f 66 14 b5 c3 8e a2 b7 b3 65 37 75 4c 90 af 07 4b 8c f3 d1 6c a7 31 
+PrCode: 94; ID: 94002; #Seq: 199; CADTestDataRx; Time: 213 (1970-01-01T00:03:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7202; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:46:35.709678] 41 5e 6f 32 c8 5c 00 00 00 d6 00 46 38 9c 78 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 200; CADTestBcnRx; Time: 214 (1970-01-01T00:03:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7203; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -7; Raw snr: 226; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:36.561189] 41 5e 6f 32 c9 5c 00 00 00 d7 00 48 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 201; CADTestBcnRx; Time: 215 (1970-01-01T00:03:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7204; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:37.413732] 41 5e 6f 32 ca 5c 00 00 00 d8 00 4a 38 9c f6 7d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 202; CADTestBcnRx; Time: 216 (1970-01-01T00:03:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7205; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:37.748602] 41 5e 6f 32 cb 5e 00 00 00 d8 00 4a 38 9c f6 3d e2 7f 30 ba fe 51 7e 4a 6a d0 7e e6 d4 54 7a 54 ba 17 3c 43 1d 3f 68 7b 
+PrCode: 94; ID: 94002; #Seq: 203; CADTestDataRx; Time: 216 (1970-01-01T00:03:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7205; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:46:38.537869] 41 5e 6f 32 cc 5c 00 00 00 d9 00 4c 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 204; CADTestBcnRx; Time: 217 (1970-01-01T00:03:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7206; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:38.872365] 41 5e 6f 32 cd 5e 00 00 00 d9 00 4c 38 9c f6 3d e2 7f d6 29 ed 1e a9 4f fe 97 16 38 24 94 4a 14 86 06 b8 65 67 c6 c6 73 
+PrCode: 94; ID: 94002; #Seq: 205; CADTestDataRx; Time: 217 (1970-01-01T00:03:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7206; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:46:39.662092] 41 5e 6f 32 ce 5c 00 00 00 da 00 4e 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 206; CADTestBcnRx; Time: 218 (1970-01-01T00:03:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7207; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:39.996096] 41 5e 6f 32 cf 5e 00 00 00 db 00 4e 38 9c f6 3d e2 7f fe 8f d7 98 35 d2 86 e4 e2 48 8e f4 69 10 60 0b d0 54 6b 29 43 b1 
+PrCode: 94; ID: 94002; #Seq: 207; CADTestDataRx; Time: 219 (1970-01-01T00:03:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7207; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:46:40.786182] 41 5e 6f 32 d0 5c 00 00 00 db 00 50 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 208; CADTestBcnRx; Time: 219 (1970-01-01T00:03:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7208; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:41.637938] 41 5e 6f 32 d1 5c 00 00 00 dc 00 52 38 9c 78 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 209; CADTestBcnRx; Time: 220 (1970-01-01T00:03:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7209; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -7; Raw snr: 226; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:41.972265] 41 5e 6f 32 d2 5e 00 00 00 dd 00 52 38 9c 37 3e e2 7f 3b e9 4e d8 d8 d1 36 c0 e8 bc 9d 5c c7 1f 32 58 8d 05 69 88 75 29 
+PrCode: 94; ID: 94002; #Seq: 210; CADTestDataRx; Time: 221 (1970-01-01T00:03:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7209; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:46:42.762476] 41 5e 6f 32 d3 5c 00 00 00 dd 00 54 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 211; CADTestBcnRx; Time: 221 (1970-01-01T00:03:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7210; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:43.614411] 41 5e 6f 32 d4 5c 00 00 00 de 00 56 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 212; CADTestBcnRx; Time: 222 (1970-01-01T00:03:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7211; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:44.466124] 41 5e 6f 32 d5 5c 00 00 00 df 00 58 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 213; CADTestBcnRx; Time: 223 (1970-01-01T00:03:43Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7212; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:45.317992] 41 5e 6f 32 d6 5c 00 00 00 e0 00 5a 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 214; CADTestBcnRx; Time: 224 (1970-01-01T00:03:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7213; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:45.652806] 41 5e 6f 32 d7 5e 00 00 00 e0 00 6a 38 9c f6 3d e2 7f 0b d8 ba 7b 7f 99 9f 1e ef 29 df 5f 41 2a 9f ee d8 04 f3 e5 0b f8 
+PrCode: 94; ID: 94002; #Seq: 215; CADTestDataRx; Time: 224 (1970-01-01T00:03:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7221; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:46:46.442322] 41 5e 6f 32 d8 5c 00 00 00 e1 00 5c 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 216; CADTestBcnRx; Time: 225 (1970-01-01T00:03:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7214; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:47.293198] 41 5e 6f 32 d9 5c 00 00 00 e2 00 5e 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 217; CADTestBcnRx; Time: 226 (1970-01-01T00:03:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7215; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:48.145825] 41 5e 6f 32 da 5c 00 00 00 e3 00 60 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 218; CADTestBcnRx; Time: 227 (1970-01-01T00:03:47Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7216; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:48.997824] 41 5e 6f 32 db 5c 00 00 00 e4 00 62 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 219; CADTestBcnRx; Time: 228 (1970-01-01T00:03:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7217; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:53.257009] 41 5e 6f 32 dc 5c 00 00 00 e8 00 6c 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 220; CADTestBcnRx; Time: 232 (1970-01-01T00:03:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7222; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:54.108794] 41 5e 6f 32 dd 5c 00 00 00 e9 00 6e 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 221; CADTestBcnRx; Time: 233 (1970-01-01T00:03:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7223; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:55.813609] 41 5e 6f 32 de 5c 00 00 00 ea 00 72 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 222; CADTestBcnRx; Time: 234 (1970-01-01T00:03:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7225; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:56.147831] 41 5e 6f 32 df 5e 00 00 00 eb 00 72 38 9c f6 3d e2 7f e5 b9 e3 86 b7 7b 52 3f d9 af 77 f3 fd 1c 68 03 25 ea 6b 40 e9 68 
+PrCode: 94; ID: 94002; #Seq: 223; CADTestDataRx; Time: 235 (1970-01-01T00:03:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7225; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:46:56.936950] 41 5e 6f 32 e0 5c 00 00 00 eb 00 74 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 224; CADTestBcnRx; Time: 235 (1970-01-01T00:03:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7226; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:57.788859] 41 5e 6f 32 e1 5c 00 00 00 ec 00 76 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 225; CADTestBcnRx; Time: 236 (1970-01-01T00:03:56Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7227; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:58.124259] 41 5e 6f 32 e2 5e 00 00 00 ed 00 76 38 9c f6 3d e2 7f fd fe 85 d8 49 e8 e0 e3 c2 31 68 9b 27 0c ff ab 83 b8 a0 f7 82 17 
+PrCode: 94; ID: 94002; #Seq: 226; CADTestDataRx; Time: 237 (1970-01-01T00:03:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7227; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:46:58.912793] 41 5e 6f 32 e3 5c 00 00 00 ed 00 78 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 227; CADTestBcnRx; Time: 237 (1970-01-01T00:03:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7228; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:46:59.764541] 41 5e 6f 32 e4 5c 00 00 00 ee 00 7a 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 228; CADTestBcnRx; Time: 238 (1970-01-01T00:03:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7229; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:00.616504] 41 5e 6f 32 e5 5c 00 00 00 ef 00 7c 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 229; CADTestBcnRx; Time: 239 (1970-01-01T00:03:59Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7230; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:01.741028] 41 5e 6f 32 e6 5c 00 00 00 f0 00 7e 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 230; CADTestBcnRx; Time: 240 (1970-01-01T00:04:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7231; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:02.076308] 41 5e 6f 32 e7 5e 00 00 00 f1 00 7e 38 9c f6 3d e2 7f f1 84 f3 4f 50 d4 65 58 ab ab 69 3f 4b d9 c4 72 68 f3 2a d2 6b 0b 
+PrCode: 94; ID: 94002; #Seq: 231; CADTestDataRx; Time: 241 (1970-01-01T00:04:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7231; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:03.716436] 41 5e 6f 32 e8 5c 00 00 00 f2 00 82 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 232; CADTestBcnRx; Time: 242 (1970-01-01T00:04:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7233; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:04.051768] 41 5e 6f 32 e9 5e 00 00 00 f3 00 82 38 9c f6 3d e2 7f ec 2a 6b 83 a3 77 a3 1a 25 90 97 db 1c 9e 9e 64 3e 88 d9 68 4c 2d 
+PrCode: 94; ID: 94002; #Seq: 233; CADTestDataRx; Time: 243 (1970-01-01T00:04:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7233; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:04.840258] 41 5e 6f 32 ea 5c 00 00 00 f3 00 84 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 234; CADTestBcnRx; Time: 243 (1970-01-01T00:04:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7234; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:05.176198] 41 5e 6f 32 eb 5e 00 00 00 f4 00 84 38 9c f6 3d e2 7f 33 e4 8a 26 0a 5d 92 e4 80 17 57 94 dd 93 61 6c a0 a0 28 2e d0 27 
+PrCode: 94; ID: 94002; #Seq: 235; CADTestDataRx; Time: 244 (1970-01-01T00:04:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7234; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:07.941461] 41 5e 6f 32 ec 5c 00 00 00 f7 00 8a 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 236; CADTestBcnRx; Time: 247 (1970-01-01T00:04:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7237; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:08.276122] 41 5e 6f 32 ed 5e 00 00 00 f7 00 8a 38 9c 37 3e e2 7f 6d dd fc c8 59 46 31 d2 97 33 d1 d0 bd ed 2c fb c2 48 99 f6 b7 f6 
+PrCode: 94; ID: 94002; #Seq: 237; CADTestDataRx; Time: 247 (1970-01-01T00:04:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7237; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:47:09.065244] 41 5e 6f 32 ee 5c 00 00 00 f8 00 8c 38 9c 74 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 238; CADTestBcnRx; Time: 248 (1970-01-01T00:04:08Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7238; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:09.400351] 41 5e 6f 32 ef 5e 00 00 00 f8 00 8c 38 9c f6 3d e2 7f 74 3d c9 a4 ac 13 4c 99 1f d5 d9 82 75 3c c7 73 d1 f3 34 d0 15 c9 
+PrCode: 94; ID: 94002; #Seq: 239; CADTestDataRx; Time: 248 (1970-01-01T00:04:08Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7238; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:11.892881] 41 5e 6f 32 f0 5c 00 00 00 fa 00 92 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 240; CADTestBcnRx; Time: 250 (1970-01-01T00:04:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7241; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:12.744900] 41 5e 6f 32 f1 5c 00 00 00 fb 00 94 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 241; CADTestBcnRx; Time: 251 (1970-01-01T00:04:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7242; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:14.721599] 41 5e 6f 32 f2 5c 00 00 00 fd 00 98 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 242; CADTestBcnRx; Time: 253 (1970-01-01T00:04:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7244; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:15.056498] 41 5e 6f 32 f3 5e 00 00 00 fe 00 98 38 9c f6 3d e2 7f 7c c4 b8 26 7c fe 67 33 f1 bc d0 d9 0d cd d2 2b 01 0c ab 6c 46 16 
+PrCode: 94; ID: 94002; #Seq: 243; CADTestDataRx; Time: 254 (1970-01-01T00:04:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7244; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:15.845770] 41 5e 6f 32 f4 5c 00 00 00 fe 00 9a 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 244; CADTestBcnRx; Time: 254 (1970-01-01T00:04:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7245; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:16.181101] 41 5e 6f 32 f5 5e 00 00 00 ff 00 9a 38 9c f6 3d e2 7f 96 85 17 07 7f 9e 92 a4 39 e0 6e f4 d7 7e 8e a0 5d 2a 74 08 c8 5b 
+PrCode: 94; ID: 94002; #Seq: 245; CADTestDataRx; Time: 255 (1970-01-01T00:04:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7245; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:16.969844] 41 5e 6f 32 f6 5c 00 00 01 00 00 9c 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 246; CADTestBcnRx; Time: 256 (1970-01-01T00:04:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7246; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:17.821106] 41 5e 6f 32 f7 5c 00 00 01 00 00 9e 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 247; CADTestBcnRx; Time: 256 (1970-01-01T00:04:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7247; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:18.156968] 41 5e 6f 32 f8 5e 00 00 01 01 00 9e 38 9c b5 3d e2 7f c7 ec e0 0d 88 27 e8 e5 c5 a7 63 04 77 3d d7 be bc 0f d9 1a 12 61 
+PrCode: 94; ID: 94002; #Seq: 248; CADTestDataRx; Time: 257 (1970-01-01T00:04:17Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7247; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:47:19.797595] 41 5e 6f 32 f9 5c 00 00 01 02 00 a2 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 249; CADTestBcnRx; Time: 258 (1970-01-01T00:04:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7249; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:24.329223] 41 5e 6f 32 fa 5c 00 00 01 07 00 ac 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 250; CADTestBcnRx; Time: 263 (1970-01-01T00:04:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7254; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:26.305042] 41 5e 6f 32 fb 5c 00 00 01 09 00 b0 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 251; CADTestBcnRx; Time: 265 (1970-01-01T00:04:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7256; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:27.429887] 41 5e 6f 32 fc 5c 00 00 01 0a 00 b2 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 252; CADTestBcnRx; Time: 266 (1970-01-01T00:04:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7257; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:27.765228] 41 5e 6f 32 fd 5e 00 00 01 0a 00 b2 38 9c f6 3d e2 7f ca d5 b3 b2 a6 d2 c5 27 38 b0 32 8a 61 93 7c 23 3f f8 9e 40 dc 65 
+PrCode: 94; ID: 94002; #Seq: 253; CADTestDataRx; Time: 266 (1970-01-01T00:04:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7257; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:28.553161] 41 5e 6f 32 fe 5c 00 00 01 0b 00 b4 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 254; CADTestBcnRx; Time: 267 (1970-01-01T00:04:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7258; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:29.405102] 41 5e 6f 32 ff 5c 00 00 01 0c 00 b6 38 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 255; CADTestBcnRx; Time: 268 (1970-01-01T00:04:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7259; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:30.257939] 41 5e 6f 32 00 5c 00 00 01 0d 00 b8 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 0; CADTestBcnRx; Time: 269 (1970-01-01T00:04:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7260; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:30.592676] 41 5e 6f 32 01 5e 00 00 01 0d 00 b8 38 9c f6 3d e2 7f 50 17 23 75 3e ef 8a d2 70 ae a6 4c c0 46 73 f3 96 bf 2a 0a b5 ec 
+PrCode: 94; ID: 94002; #Seq: 1; CADTestDataRx; Time: 269 (1970-01-01T00:04:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7260; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:31.381898] 41 5e 6f 32 02 5c 00 00 01 0e 00 ba 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 2; CADTestBcnRx; Time: 270 (1970-01-01T00:04:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7261; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:31.716968] 41 5e 6f 32 03 5e 00 00 01 0e 00 ba 38 9c f6 3d e2 7f 65 c3 68 4c 73 ce 66 49 8d 2f 94 ab 04 f0 36 1d 63 0e ee ff 04 0a 
+PrCode: 94; ID: 94002; #Seq: 3; CADTestDataRx; Time: 270 (1970-01-01T00:04:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7261; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:32.505360] 41 5e 6f 32 04 5c 00 00 01 0f 00 bc 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 4; CADTestBcnRx; Time: 271 (1970-01-01T00:04:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7262; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:33.358199] 41 5e 6f 32 05 5c 00 00 01 10 00 be 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 5; CADTestBcnRx; Time: 272 (1970-01-01T00:04:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7263; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:34.210051] 41 5e 6f 32 06 5c 00 00 01 11 00 c0 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 6; CADTestBcnRx; Time: 273 (1970-01-01T00:04:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7264; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:34.544020] 41 5e 6f 32 07 5e 00 00 01 11 00 c0 38 9c f6 3d e2 7f 86 b0 ab af 2e 4d 15 65 6e 2b d4 99 74 44 5b 67 3d 78 c5 2e d8 8b 
+PrCode: 94; ID: 94002; #Seq: 7; CADTestDataRx; Time: 273 (1970-01-01T00:04:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7264; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:35.333933] 41 5e 6f 32 08 5c 00 00 01 12 00 c2 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 8; CADTestBcnRx; Time: 274 (1970-01-01T00:04:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7265; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:35.669263] 41 5e 6f 32 09 5e 00 00 01 12 00 c2 38 9c f6 3d e2 7f 47 40 a5 c3 ee 21 af 98 d1 f9 65 89 f1 7f 35 96 9a 42 fd 1a d9 6c 
+PrCode: 94; ID: 94002; #Seq: 9; CADTestDataRx; Time: 274 (1970-01-01T00:04:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7265; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:36.458328] 41 5e 6f 32 0a 5c 00 00 01 13 00 c4 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 10; CADTestBcnRx; Time: 275 (1970-01-01T00:04:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7266; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:37.309780] 41 5e 6f 32 0b 5c 00 00 01 14 00 c6 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 11; CADTestBcnRx; Time: 276 (1970-01-01T00:04:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7267; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:38.161098] 41 5e 6f 32 0c 5c 00 00 01 15 00 c8 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 12; CADTestBcnRx; Time: 277 (1970-01-01T00:04:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7268; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:38.497611] 41 5e 6f 32 0d 5e 00 00 01 15 00 c8 38 9c 74 3d e2 7f 94 00 8c 32 fd 71 9e e0 8f b7 3f 51 27 1c 7d 07 a1 ff 40 87 a9 2e 
+PrCode: 94; ID: 94002; #Seq: 13; CADTestDataRx; Time: 277 (1970-01-01T00:04:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7268; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:47:39.286173] 41 5e 6f 32 0e 5c 00 00 01 16 00 ca 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 14; CADTestBcnRx; Time: 278 (1970-01-01T00:04:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7269; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:40.989796] 41 5e 6f 32 0f 5c 00 00 01 18 00 ce 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 15; CADTestBcnRx; Time: 280 (1970-01-01T00:04:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7271; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:41.323729] 41 5e 6f 32 10 5e 00 00 01 18 00 ce 38 9c b5 3d e2 7f 0e 96 c5 f3 e5 49 95 56 92 6e 7a ab f2 d7 07 1a 7d 67 98 61 5f 65 
+PrCode: 94; ID: 94002; #Seq: 16; CADTestDataRx; Time: 280 (1970-01-01T00:04:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7271; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:47:42.965135] 41 5e 6f 32 11 5c 00 00 01 1a 00 d2 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 17; CADTestBcnRx; Time: 282 (1970-01-01T00:04:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7273; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:43.817341] 41 5e 6f 32 12 5c 00 00 01 1a 00 d4 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 18; CADTestBcnRx; Time: 282 (1970-01-01T00:04:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7274; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:44.941492] 41 5e 6f 32 13 5c 00 00 01 1c 00 d6 38 9c 74 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 19; CADTestBcnRx; Time: 284 (1970-01-01T00:04:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7275; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:45.276713] 41 5e 6f 32 14 5e 00 00 01 1c 00 d6 30 9c 74 3d e2 7f 8f 9e 27 d5 f2 01 c2 a5 48 6a a0 8e ba f4 7b d8 e0 3c 5b 6d 43 33 
+PrCode: 94; ID: 94002; #Seq: 20; CADTestDataRx; Time: 284 (1970-01-01T00:04:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 6251; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:47:46.917748] 41 5e 6f 32 15 5c 00 00 01 1d 00 da 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 21; CADTestBcnRx; Time: 285 (1970-01-01T00:04:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7277; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:47.252730] 41 5e 6f 32 16 5e 00 00 01 1e 00 da 38 9c b5 3d e2 7f 33 2c 32 80 21 c8 b7 3a 87 a1 d2 a6 7a e4 dc cc b4 c5 a5 03 51 90 
+PrCode: 94; ID: 94002; #Seq: 22; CADTestDataRx; Time: 286 (1970-01-01T00:04:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7277; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:47:48.894218] 41 5e 6f 32 17 5c 00 00 01 1f 00 de 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 23; CADTestBcnRx; Time: 287 (1970-01-01T00:04:47Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7279; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:49.229513] 41 5e 6f 32 18 5e 00 00 01 20 00 de 38 9c f6 3d e2 7f db dc bb 97 56 e8 b6 07 f3 58 82 2d 31 61 6d 2d ca 48 f4 a3 e9 36 
+PrCode: 94; ID: 94002; #Seq: 24; CADTestDataRx; Time: 288 (1970-01-01T00:04:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7279; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:47:50.018135] 41 5e 6f 32 19 5c 00 00 01 21 00 e0 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 25; CADTestBcnRx; Time: 289 (1970-01-01T00:04:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7280; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:51.142224] 41 5e 6f 32 1a 5c 00 00 01 22 00 e2 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 26; CADTestBcnRx; Time: 290 (1970-01-01T00:04:50Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7281; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:51.994422] 41 5e 6f 32 1b 5c 00 00 01 23 00 e4 38 9c 37 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 27; CADTestBcnRx; Time: 291 (1970-01-01T00:04:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7282; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:52.845488] 41 5e 6f 32 1c 5c 00 00 01 23 00 e6 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 28; CADTestBcnRx; Time: 291 (1970-01-01T00:04:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7283; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:53.697879] 41 5e 6f 32 1d 5c 00 00 01 24 00 e8 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 29; CADTestBcnRx; Time: 292 (1970-01-01T00:04:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7284; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:54.034221] 41 5e 6f 32 1e 5e 00 00 01 25 00 e8 38 9c b5 3d e2 7f 25 43 5b a7 5c c0 f7 81 84 78 7d 03 95 6b 5f 37 f6 6c d4 dd 61 e5 
+PrCode: 94; ID: 94002; #Seq: 30; CADTestDataRx; Time: 293 (1970-01-01T00:04:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7284; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:47:54.821921] 41 5e 6f 32 1f 5c 00 00 01 25 00 ea 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 31; CADTestBcnRx; Time: 293 (1970-01-01T00:04:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7285; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:55.674326] 41 5e 6f 32 20 5c 00 00 01 26 00 ec 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 32; CADTestBcnRx; Time: 294 (1970-01-01T00:04:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7286; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:56.525782] 41 5e 6f 32 21 5c 00 00 01 27 00 ee 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 33; CADTestBcnRx; Time: 295 (1970-01-01T00:04:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7287; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:58.501919] 41 5e 6f 32 22 5c 00 00 01 29 00 f2 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 34; CADTestBcnRx; Time: 297 (1970-01-01T00:04:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7289; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:47:59.353340] 41 5e 6f 32 23 5c 00 00 01 2a 00 f4 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 35; CADTestBcnRx; Time: 298 (1970-01-01T00:04:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7290; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:00.205568] 41 5e 6f 32 24 5c 00 00 01 2b 00 f6 38 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 36; CADTestBcnRx; Time: 299 (1970-01-01T00:04:59Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7291; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:00.541788] 41 5e 6f 32 25 5e 00 00 01 2b 00 f6 38 9c f6 3d e2 7f 9e 38 0d ec f9 bb 0c 11 87 54 ba ab 37 27 f5 2e d2 0d 5c 1a e3 76 
+PrCode: 94; ID: 94002; #Seq: 37; CADTestDataRx; Time: 299 (1970-01-01T00:04:59Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7291; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:48:01.329204] 41 5e 6f 32 26 5c 00 00 01 2c 00 f8 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 38; CADTestBcnRx; Time: 300 (1970-01-01T00:05:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7292; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:01.664894] 41 5e 6f 32 27 5e 00 00 01 2c 00 f8 38 9c b5 3d e2 7f 98 ce 30 1e a9 f4 b6 90 0e 35 d8 84 ac 56 32 cc b6 fb 99 18 a3 44 
+PrCode: 94; ID: 94002; #Seq: 39; CADTestDataRx; Time: 300 (1970-01-01T00:05:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7292; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:48:02.453986] 41 5e 6f 32 28 5c 00 00 01 2d 00 fa 38 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 40; CADTestBcnRx; Time: 301 (1970-01-01T00:05:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7293; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:02.789718] 41 5e 6f 32 29 5e 00 00 01 2d 00 d8 38 9e b5 3d e2 7f f7 19 a6 c0 06 ec 5a 17 94 99 7b 5e 5f bd 49 65 0b 9c bb 11 47 f2 
+PrCode: 94; ID: 94002; #Seq: 41; CADTestDataRx; Time: 301 (1970-01-01T00:05:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7276; Tx Pow: 15; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:48:05.282382] 41 5e 6f 32 2a 5c 00 00 01 30 00 00 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 42; CADTestBcnRx; Time: 304 (1970-01-01T00:05:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7296; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:05.617676] 41 5e 6f 32 2b 5e 00 00 01 30 00 00 39 9c 74 3d e2 7f 62 41 b6 65 cf 6a 1c 7e 98 e5 f4 b0 a7 21 f7 de 4f e6 cc 73 ef 4c 
+PrCode: 94; ID: 94002; #Seq: 43; CADTestDataRx; Time: 304 (1970-01-01T00:05:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7296; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:48:07.258221] 41 5e 6f 32 2c 5c 00 00 01 32 00 04 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 44; CADTestBcnRx; Time: 306 (1970-01-01T00:05:06Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7298; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:08.109178] 41 5e 6f 32 2d 5c 00 00 01 33 00 06 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 45; CADTestBcnRx; Time: 307 (1970-01-01T00:05:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7299; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:08.445147] 41 5e 6f 32 2e 5e 00 00 01 33 00 06 39 9c b5 3d e2 7f 08 1f 0e 23 c3 19 36 0d ca d4 dc a4 62 ec 72 1e 75 7f 49 61 a4 fa 
+PrCode: 94; ID: 94002; #Seq: 46; CADTestDataRx; Time: 307 (1970-01-01T00:05:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7299; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:48:09.234440] 41 5e 6f 32 2f 5c 00 00 01 34 00 08 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 47; CADTestBcnRx; Time: 308 (1970-01-01T00:05:08Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7300; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:10.085712] 41 5e 6f 32 30 5c 00 00 01 35 00 0a 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 48; CADTestBcnRx; Time: 309 (1970-01-01T00:05:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7301; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:10.937746] 41 5e 6f 32 31 5c 00 00 01 35 00 0c 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 49; CADTestBcnRx; Time: 309 (1970-01-01T00:05:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7302; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:11.789800] 41 5e 6f 32 32 5c 00 00 01 36 00 0e 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 50; CADTestBcnRx; Time: 310 (1970-01-01T00:05:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7303; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:12.124628] 41 5e 6f 32 33 5e 00 00 01 37 00 0e 39 9c 37 3e e2 7f f1 eb 3f a7 cf 50 58 de 60 5a 9c 73 35 5c 62 9f c7 18 84 79 18 13 
+PrCode: 94; ID: 94002; #Seq: 51; CADTestDataRx; Time: 311 (1970-01-01T00:05:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7303; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:48:13.765485] 41 5e 6f 32 34 5c 00 00 01 38 00 12 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 52; CADTestBcnRx; Time: 312 (1970-01-01T00:05:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7305; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:15.741327] 41 5e 6f 32 35 5c 00 00 01 3a 00 16 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 53; CADTestBcnRx; Time: 314 (1970-01-01T00:05:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7307; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:16.865632] 41 5e 6f 32 36 5c 00 00 01 3b 00 18 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 54; CADTestBcnRx; Time: 315 (1970-01-01T00:05:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7308; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:17.201132] 41 5e 6f 32 37 5e 00 00 01 3c 00 18 39 9c 37 3e e2 7f fd 65 fa fd 20 4a 4c e1 7d 31 28 43 70 f9 63 09 86 34 71 39 6c 29 
+PrCode: 94; ID: 94002; #Seq: 55; CADTestDataRx; Time: 316 (1970-01-01T00:05:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7308; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:48:17.990251] 41 5e 6f 32 38 5c 00 00 01 3d 00 1a 39 9c f6 7d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 56; CADTestBcnRx; Time: 317 (1970-01-01T00:05:17Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7309; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:19.965643] 41 5e 6f 32 39 5c 00 00 01 3f 00 1e 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 57; CADTestBcnRx; Time: 319 (1970-01-01T00:05:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7311; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:21.669719] 41 5e 6f 32 3a 5c 00 00 01 40 00 22 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 58; CADTestBcnRx; Time: 320 (1970-01-01T00:05:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7313; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:22.004294] 41 5e 6f 32 3b 5e 00 00 01 41 a0 22 39 9c 33 3d e2 7f 45 a6 6d 06 14 7f e5 81 fe b4 34 27 5c 96 25 d3 31 96 da d0 71 05 
+PrCode: 94; ID: 94002; #Seq: 59; CADTestDataRx; Time: 321 (1970-01-01T00:05:21Z); Node ID: 0; SF: 2; BW: 1; Pkt ID: 7313; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -12; Raw snr: 206
+
+[2025-04-24 09:48:23.645702] 41 5e 6f 32 3c 5c 00 00 01 42 00 26 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 60; CADTestBcnRx; Time: 322 (1970-01-01T00:05:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7315; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:24.497350] 41 5e 6f 32 3d 5c 00 00 01 43 00 28 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 61; CADTestBcnRx; Time: 323 (1970-01-01T00:05:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7316; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:25.621585] 41 5e 6f 32 3e 5c 00 00 01 44 00 2a 39 9c 74 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 62; CADTestBcnRx; Time: 324 (1970-01-01T00:05:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7317; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:27.597734] 41 5e 6f 32 3f 5c 00 00 01 46 00 2e 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 63; CADTestBcnRx; Time: 326 (1970-01-01T00:05:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7319; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:29.573614] 41 5e 6f 32 40 5c 00 00 01 48 00 32 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 64; CADTestBcnRx; Time: 328 (1970-01-01T00:05:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7321; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:29.908475] 41 5e 6f 32 41 5e 00 00 01 48 00 32 39 9c b5 3d e2 7f c5 0b 2b 9a 2e 43 dc 0d 0c ad 01 bf b9 6d 7c bc ed ce af 47 bb 27 
+PrCode: 94; ID: 94002; #Seq: 65; CADTestDataRx; Time: 328 (1970-01-01T00:05:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7321; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:48:30.697787] 41 5e 6f 32 42 5c 00 00 01 49 00 34 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 66; CADTestBcnRx; Time: 329 (1970-01-01T00:05:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7322; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:31.549779] 41 5e 6f 32 43 5c 00 00 01 4a 00 36 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 67; CADTestBcnRx; Time: 330 (1970-01-01T00:05:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7323; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:31.884922] 41 5e 6f 32 44 5e 00 00 01 4a 00 36 39 9c f6 3d e2 7f f3 4a ca 86 73 3a 09 8d 5e cd 65 35 cf b7 23 7c c8 78 78 30 db e9 
+PrCode: 94; ID: 94002; #Seq: 68; CADTestDataRx; Time: 330 (1970-01-01T00:05:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7323; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:48:32.674027] 41 5e 6f 32 45 5c 00 00 01 4b 00 38 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 69; CADTestBcnRx; Time: 331 (1970-01-01T00:05:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7324; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:33.525961] 41 5e 6f 32 46 5c 00 00 01 4c 00 3a 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 70; CADTestBcnRx; Time: 332 (1970-01-01T00:05:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7325; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:33.861060] 41 5e 6f 32 47 5e 00 00 01 4c 00 3a 39 9c f6 3d e2 7f 2c 10 5e c7 51 af 63 09 a1 da a6 fa de 2d 93 1d da fb 48 a5 84 a4 
+PrCode: 94; ID: 94002; #Seq: 71; CADTestDataRx; Time: 332 (1970-01-01T00:05:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7325; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:48:34.650099] 41 5e 6f 32 48 5c 00 00 01 4d 00 3c 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 72; CADTestBcnRx; Time: 333 (1970-01-01T00:05:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7326; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:34.985064] 41 5e 6f 32 49 5e 00 00 01 4e 00 3c 39 9c b5 3d e2 7f d8 55 fc ff 75 46 de 34 db b1 d8 47 2d 2e 7d 88 4e 9b a6 52 82 44 
+PrCode: 94; ID: 94002; #Seq: 73; CADTestDataRx; Time: 334 (1970-01-01T00:05:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7326; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:48:35.774229] 41 5e 6f 32 4a 5c 00 00 01 4e 00 3e 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 74; CADTestBcnRx; Time: 334 (1970-01-01T00:05:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7327; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:36.627015] 41 5e 6f 32 4b 5c 00 00 01 4f 00 40 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 75; CADTestBcnRx; Time: 335 (1970-01-01T00:05:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7328; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:36.961720] 41 5e 6f 32 4c 5e 00 00 01 50 00 40 39 9c f6 3d e2 7f 89 5f a4 a9 0e a1 0e b3 5e eb 1e 42 79 80 20 50 a3 e9 f1 89 4d 20 
+PrCode: 94; ID: 94002; #Seq: 76; CADTestDataRx; Time: 336 (1970-01-01T00:05:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7328; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:48:38.602194] 41 5e 6f 32 4d 5c 00 00 01 51 00 44 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 77; CADTestBcnRx; Time: 337 (1970-01-01T00:05:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7330; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:41.430182] 41 5e 6f 32 4e 5c 00 00 01 54 00 4a 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 78; CADTestBcnRx; Time: 340 (1970-01-01T00:05:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7333; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:45.385130] 41 5e 6f 32 4f 5c 00 00 01 58 00 52 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 79; CADTestBcnRx; Time: 344 (1970-01-01T00:05:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7337; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:46.234947] 41 5e 6f 32 50 5c 00 00 01 59 00 54 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 80; CADTestBcnRx; Time: 345 (1970-01-01T00:05:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7338; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:47.086621] 41 5e 6f 32 51 5c 00 00 01 5a 00 56 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 81; CADTestBcnRx; Time: 346 (1970-01-01T00:05:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7339; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:47.421164] 41 5e 6f 32 52 5e 00 00 01 5a 00 56 39 9c f6 3d e2 7f 2b f4 a2 b1 ef 1e 97 58 80 3f e9 f7 b1 17 f5 e1 2a c5 07 d0 c9 d2 
+PrCode: 94; ID: 94002; #Seq: 82; CADTestDataRx; Time: 346 (1970-01-01T00:05:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7339; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:48:53.866587] 41 5e 6f 32 53 5c 00 00 01 60 00 64 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 83; CADTestBcnRx; Time: 352 (1970-01-01T00:05:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7346; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:54.718389] 41 5e 6f 32 54 5c 00 00 01 61 00 66 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 84; CADTestBcnRx; Time: 353 (1970-01-01T00:05:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7347; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:55.571409] 41 5e 6f 32 55 5c 00 00 01 62 00 68 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 85; CADTestBcnRx; Time: 354 (1970-01-01T00:05:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7348; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:56.422977] 41 5e 6f 32 56 5c 00 00 01 63 00 6a 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 86; CADTestBcnRx; Time: 355 (1970-01-01T00:05:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7349; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:58.125893] 41 5e 6f 32 57 5c 00 00 01 65 00 6e 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 87; CADTestBcnRx; Time: 357 (1970-01-01T00:05:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7351; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:58.461592] 41 5e 6f 32 58 5e 00 00 01 65 20 6e 39 9c b5 3d e2 7f 88 4b a4 ca c4 7a 05 e3 85 56 44 3b 8b 79 9f 32 0d 46 07 ca 68 b5 
+PrCode: 94; ID: 94002; #Seq: 88; CADTestDataRx; Time: 357 (1970-01-01T00:05:57Z); Node ID: 0; SF: 2; BW: 0; Pkt ID: 7351; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:48:59.250770] 41 5e 6f 32 59 5c 00 00 01 66 00 70 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 89; CADTestBcnRx; Time: 358 (1970-01-01T00:05:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7352; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:48:59.585978] 41 5e 6f 32 5a 5e 00 00 01 66 00 70 5f 9c b5 3d e2 7f e0 60 c8 e4 f8 ac 62 7a 62 91 10 76 d3 37 32 b8 86 9e b9 42 ec 1c 
+PrCode: 94; ID: 94002; #Seq: 90; CADTestDataRx; Time: 358 (1970-01-01T00:05:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 12216; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:49:01.499246] 41 5e 6f 32 5b 5c 00 00 01 68 00 74 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 91; CADTestBcnRx; Time: 360 (1970-01-01T00:06:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7354; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:04.326672] 41 5e 6f 32 5c 5c 00 00 01 6b 00 7a 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 92; CADTestBcnRx; Time: 363 (1970-01-01T00:06:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7357; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:04.661596] 41 5e 6f 32 5d 5e 00 00 01 6b 0a 18 93 9c b5 3d e2 7f b0 ed 0a f7 79 d1 2d 8a 22 d1 a1 71 ff 64 b8 58 70 21 27 84 bb ff 
+PrCode: 94; ID: 94002; #Seq: 93; CADTestDataRx; Time: 363 (1970-01-01T00:06:03Z); Node ID: 10; SF: 0; BW: 0; Pkt ID: 18828; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:49:05.451291] 41 5e 6f 32 5e 5c 00 00 01 6c 00 7c 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 94; CADTestBcnRx; Time: 364 (1970-01-01T00:06:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7358; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:08.823435] 41 5e 6f 32 5f 5c 00 00 01 6f 00 82 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 95; CADTestBcnRx; Time: 367 (1970-01-01T00:06:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7361; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:09.158378] 41 5e 6f 32 60 5e 00 00 01 70 00 82 39 9c b5 3d e2 7f 99 bb 12 04 28 b6 ec 61 56 f8 3e 13 e1 05 6a c3 c3 70 34 ca 18 80 
+PrCode: 94; ID: 94002; #Seq: 96; CADTestDataRx; Time: 368 (1970-01-01T00:06:08Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7361; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:49:09.948445] 41 5e 6f 32 61 5c 00 00 01 71 00 84 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 97; CADTestBcnRx; Time: 369 (1970-01-01T00:06:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7362; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:11.652270] 41 5e 6f 32 62 5c 00 00 01 72 00 88 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 98; CADTestBcnRx; Time: 370 (1970-01-01T00:06:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7364; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:12.503921] 41 5e 6f 32 63 5c 00 00 01 73 00 8a 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 99; CADTestBcnRx; Time: 371 (1970-01-01T00:06:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7365; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:12.838891] 41 5e 6f 32 64 5e 00 00 01 73 00 8a 39 9c b5 3d e2 7f ac 6a de b8 50 59 8f 0d 54 24 8e e7 19 3b 77 34 2a 91 4f 06 54 cf 
+PrCode: 94; ID: 94002; #Seq: 100; CADTestDataRx; Time: 371 (1970-01-01T00:06:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7365; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:49:15.331914] 41 5e 6f 32 65 5c 00 00 01 76 00 90 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 101; CADTestBcnRx; Time: 374 (1970-01-01T00:06:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7368; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:17.308200] 41 5e 6f 32 66 5c 00 00 01 78 00 94 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 102; CADTestBcnRx; Time: 376 (1970-01-01T00:06:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7370; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:17.643660] 41 5e 6f 32 67 5e 00 00 01 78 0a 1c 39 94 33 3d e2 7f c6 3c 8c a7 38 3c 9e c3 f8 e6 39 22 ea e4 2a b3 22 e3 03 0d 2a a0 
+PrCode: 94; ID: 94002; #Seq: 103; CADTestDataRx; Time: 376 (1970-01-01T00:06:16Z); Node ID: 10; SF: 0; BW: 0; Pkt ID: 7310; Tx Pow: 10; Rssi[dB]: -120; Snr[dB]: -12; Raw snr: 206
+
+[2025-04-24 09:49:19.555732] 41 5e 6f 32 68 5c 00 00 01 7a 00 98 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 104; CADTestBcnRx; Time: 378 (1970-01-01T00:06:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7372; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:19.890644] 41 5e 6f 32 69 5e 00 00 01 7a 00 9d 39 9c b5 3d e2 7f b4 ae 27 4e 31 10 27 4a 60 13 19 27 f0 53 8d dd a3 b7 08 3a 1a 4e 
+PrCode: 94; ID: 94002; #Seq: 105; CADTestDataRx; Time: 378 (1970-01-01T00:06:18Z); Node ID: 0; SF: 0; BW: 2; Pkt ID: 7374; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:49:21.805220] 41 5e 6f 32 6a 5c 00 00 01 7c 00 9c 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 106; CADTestBcnRx; Time: 380 (1970-01-01T00:06:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7374; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:23.508263] 41 5e 6f 32 6b 5c 00 00 01 7e 00 a0 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 107; CADTestBcnRx; Time: 382 (1970-01-01T00:06:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7376; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:25.212827] 41 5e 6f 32 6c 5c 00 00 01 80 00 a4 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 108; CADTestBcnRx; Time: 384 (1970-01-01T00:06:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7378; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:25.547045] 41 5e 6f 32 6d 5e 00 00 01 80 00 0e 39 96 b5 3d e2 7f 78 3d de 58 c7 ea 3f cc f1 26 33 0c e9 7b 9a e2 32 d5 68 b5 b4 f5 
+PrCode: 94; ID: 94002; #Seq: 109; CADTestDataRx; Time: 384 (1970-01-01T00:06:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7303; Tx Pow: 11; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:49:29.164296] 41 5e 6f 32 6e 5c 00 00 01 84 00 ac 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 110; CADTestBcnRx; Time: 388 (1970-01-01T00:06:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7382; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:30.015996] 41 5e 6f 32 6f 5c 00 00 01 85 00 ae 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 111; CADTestBcnRx; Time: 389 (1970-01-01T00:06:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7383; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:31.992582] 41 5e 6f 32 70 5c 00 00 01 87 00 b2 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 112; CADTestBcnRx; Time: 391 (1970-01-01T00:06:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7385; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:32.327651] 41 5e 6f 32 71 5e 00 00 01 87 00 b2 39 9c f6 3d e2 7f 2e ab c2 f7 3b 91 cd 78 2a 39 7c e7 d6 45 2c 3b 4a 90 8d fd 0d e0 
+PrCode: 94; ID: 94002; #Seq: 113; CADTestDataRx; Time: 391 (1970-01-01T00:06:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7385; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:49:33.116722] 41 5e 6f 32 72 5c 00 00 01 88 00 b4 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 114; CADTestBcnRx; Time: 392 (1970-01-01T00:06:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7386; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:34.820665] 41 5e 6f 32 73 5c 00 00 01 89 00 b8 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 115; CADTestBcnRx; Time: 393 (1970-01-01T00:06:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7388; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:35.671929] 41 5e 6f 32 74 5c 00 00 01 8a 00 ba 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 116; CADTestBcnRx; Time: 394 (1970-01-01T00:06:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7389; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:36.524314] 41 5e 6f 32 75 5c 00 00 01 8b 00 bc 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 117; CADTestBcnRx; Time: 395 (1970-01-01T00:06:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7390; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:37.375758] 41 5e 6f 32 76 5c 00 00 01 8c 00 be 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 118; CADTestBcnRx; Time: 396 (1970-01-01T00:06:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7391; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:38.227533] 41 5e 6f 32 77 5c 00 00 01 8d 00 c0 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 119; CADTestBcnRx; Time: 397 (1970-01-01T00:06:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7392; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:39.079589] 41 5e 6f 32 78 5c 00 00 01 8e 00 c2 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 120; CADTestBcnRx; Time: 398 (1970-01-01T00:06:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7393; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:39.932252] 41 5e 6f 32 79 5c 00 00 01 8e 00 c4 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 121; CADTestBcnRx; Time: 398 (1970-01-01T00:06:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7394; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:40.266590] 41 5e 6f 32 7a 5e 00 00 01 8f 00 84 39 98 f6 3d e2 7f f6 2f e4 fc c4 d7 c6 3c 40 a9 db 0f 7e 16 51 b4 70 d7 9d 20 72 0b 
+PrCode: 94; ID: 94002; #Seq: 122; CADTestDataRx; Time: 399 (1970-01-01T00:06:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7362; Tx Pow: 12; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:49:42.181024] 41 5e 6f 32 7b 5c 00 00 01 91 00 c8 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 123; CADTestBcnRx; Time: 401 (1970-01-01T00:06:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7396; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:42.515282] 41 5e 6f 32 7c 5e 00 00 01 91 00 c8 39 9c 37 3e e2 7f fc 08 d5 ac df b0 85 04 5f 86 8d 91 98 6c 22 21 00 42 59 50 28 29 
+PrCode: 94; ID: 94002; #Seq: 124; CADTestDataRx; Time: 401 (1970-01-01T00:06:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7396; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:49:43.304493] 41 5e 6f 32 7d 5c 00 00 01 92 00 ca 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 125; CADTestBcnRx; Time: 402 (1970-01-01T00:06:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7397; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:47.256454] 41 5e 6f 32 7e 5c 00 00 01 96 00 d2 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 126; CADTestBcnRx; Time: 406 (1970-01-01T00:06:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7401; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:48.108363] 41 5e 6f 32 7f 5c 00 00 01 97 00 d4 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 127; CADTestBcnRx; Time: 407 (1970-01-01T00:06:47Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7402; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:48.960666] 41 5e 6f 32 80 5c 00 00 01 98 00 d6 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 128; CADTestBcnRx; Time: 408 (1970-01-01T00:06:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7403; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:49.294983] 41 5e 6f 32 81 5e 00 00 01 98 00 d6 39 9c b5 3d e2 7f a1 96 57 7e e8 36 a8 cc 78 25 29 1d 19 1b ef 71 15 c3 19 b3 dc 0d 
+PrCode: 94; ID: 94002; #Seq: 129; CADTestDataRx; Time: 408 (1970-01-01T00:06:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7403; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:49:50.085352] 41 5e 6f 32 82 5c 00 00 01 99 00 d8 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 130; CADTestBcnRx; Time: 409 (1970-01-01T00:06:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7404; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:50.936541] 41 5e 6f 32 83 5c 00 00 01 99 00 da 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 131; CADTestBcnRx; Time: 409 (1970-01-01T00:06:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7405; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:51.271549] 41 5e 6f 32 84 5e 00 00 01 9a 00 da 39 9c f6 3d e2 7f a8 f4 0e fe 03 97 06 11 32 3c c2 5a 0d 4a 01 66 ac 56 3c c9 69 ff 
+PrCode: 94; ID: 94002; #Seq: 132; CADTestDataRx; Time: 410 (1970-01-01T00:06:50Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7405; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:49:52.060645] 41 5e 6f 32 85 5c 00 00 01 9b 00 dc 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 133; CADTestBcnRx; Time: 411 (1970-01-01T00:06:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7406; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:52.395614] 41 5e 6f 32 86 5e 00 00 01 9b 00 dc 39 9c f6 3d e2 7f a0 72 be ae 11 55 66 1b c2 e1 06 c7 9c db 51 f7 31 2f 3a 72 82 55 
+PrCode: 94; ID: 94002; #Seq: 134; CADTestDataRx; Time: 411 (1970-01-01T00:06:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7406; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:49:53.184370] 41 5e 6f 32 87 5c 00 00 01 9c 00 de 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 135; CADTestBcnRx; Time: 412 (1970-01-01T00:06:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7407; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:54.035893] 41 5e 6f 32 88 5c 00 00 01 9d 00 e0 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 136; CADTestBcnRx; Time: 413 (1970-01-01T00:06:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7408; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:54.888618] 41 5e 6f 32 89 5c 00 00 01 9d 00 e2 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 137; CADTestBcnRx; Time: 413 (1970-01-01T00:06:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7409; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:55.740283] 41 5e 6f 32 8a 5c 00 00 01 9e 00 e4 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 138; CADTestBcnRx; Time: 414 (1970-01-01T00:06:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7410; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:56.591941] 41 5e 6f 32 8b 5c 00 00 01 9f 00 e6 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 139; CADTestBcnRx; Time: 415 (1970-01-01T00:06:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7411; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:57.444306] 41 5e 6f 32 8c 5c 00 00 01 a0 00 e8 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 140; CADTestBcnRx; Time: 416 (1970-01-01T00:06:56Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7412; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:57.778478] 41 5e 6f 32 8d 5e 00 00 01 a0 00 e8 39 9c f6 3d e2 7f f8 77 e2 52 fb 93 22 91 08 d1 bb 9c fc 99 52 7e 41 44 56 d3 76 84 
+PrCode: 94; ID: 94002; #Seq: 141; CADTestDataRx; Time: 416 (1970-01-01T00:06:56Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7412; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:49:58.568223] 41 5e 6f 32 8e 5c 00 00 01 a1 00 ea 39 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 142; CADTestBcnRx; Time: 417 (1970-01-01T00:06:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7413; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:49:59.420308] 41 5e 6f 32 8f 5c 00 00 01 a2 00 ec 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 143; CADTestBcnRx; Time: 418 (1970-01-01T00:06:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7414; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:00.272483] 41 5e 6f 32 90 5c 00 00 01 a3 00 ee 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 144; CADTestBcnRx; Time: 419 (1970-01-01T00:06:59Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7415; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:01.124115] 41 5e 6f 32 91 5c 00 00 01 a4 00 f0 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 145; CADTestBcnRx; Time: 420 (1970-01-01T00:07:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7416; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:01.975690] 41 5e 6f 32 92 5c 00 00 01 a5 00 f2 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 146; CADTestBcnRx; Time: 421 (1970-01-01T00:07:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7417; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:02.827972] 41 5e 6f 32 93 5c 00 00 01 a5 00 f4 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 147; CADTestBcnRx; Time: 421 (1970-01-01T00:07:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7418; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:03.679802] 41 5e 6f 32 94 5c 00 00 01 a6 00 f6 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 148; CADTestBcnRx; Time: 422 (1970-01-01T00:07:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7419; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:04.014668] 41 5e 6f 32 95 5e 00 00 01 a7 00 f6 39 9c b5 3d e2 7f 33 80 e2 47 dc f2 c2 b6 8f e8 35 8a 97 f3 57 8c d9 de eb c2 66 46 
+PrCode: 94; ID: 94002; #Seq: 149; CADTestDataRx; Time: 423 (1970-01-01T00:07:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7419; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:50:04.803743] 41 5e 6f 32 96 5c 00 00 01 a7 00 f8 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 150; CADTestBcnRx; Time: 423 (1970-01-01T00:07:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7420; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:06.507498] 41 5e 6f 32 97 5c 00 00 01 a9 00 fc 39 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 151; CADTestBcnRx; Time: 425 (1970-01-01T00:07:05Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7422; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:07.360119] 41 5e 6f 32 98 5c 00 00 01 aa 00 fe 39 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 152; CADTestBcnRx; Time: 426 (1970-01-01T00:07:06Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7423; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:08.483296] 41 5e 6f 32 99 5c 00 00 01 ab 00 00 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 153; CADTestBcnRx; Time: 427 (1970-01-01T00:07:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7424; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:09.335823] 41 5e 6f 32 9a 5c 00 00 01 ac 00 02 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 154; CADTestBcnRx; Time: 428 (1970-01-01T00:07:08Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7425; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:11.311613] 41 5e 6f 32 9b 5c 00 00 01 ae 00 06 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 155; CADTestBcnRx; Time: 430 (1970-01-01T00:07:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7427; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:12.162838] 41 5e 6f 32 9c 5c 00 00 01 af 00 08 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 156; CADTestBcnRx; Time: 431 (1970-01-01T00:07:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7428; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:13.014741] 41 5e 6f 32 9d 5c 00 00 01 b0 00 0a 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 157; CADTestBcnRx; Time: 432 (1970-01-01T00:07:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7429; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:13.350452] 41 5e 6f 32 9e 5e 00 00 01 b0 00 0a 3a 8c b5 3d e2 7f 52 67 cc bc 93 ba a1 03 fc 85 7d 98 36 23 00 27 4e 02 3f 73 63 58 
+PrCode: 94; ID: 94002; #Seq: 158; CADTestDataRx; Time: 432 (1970-01-01T00:07:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7429; Tx Pow: 6; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:50:14.139566] 41 5e 6f 32 9f 5c 00 00 01 b1 00 0c 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 159; CADTestBcnRx; Time: 433 (1970-01-01T00:07:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7430; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:14.476093] 41 5e 6f 32 a0 5e 00 00 01 b1 00 0c 3a 9c f6 3d e2 7f 49 6d ec 5e c5 57 f3 f7 1c 0f 8e b6 12 c0 fc fd 58 84 cf 02 34 eb 
+PrCode: 94; ID: 94002; #Seq: 160; CADTestDataRx; Time: 433 (1970-01-01T00:07:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7430; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:15.263267] 41 5e 6f 32 a1 5c 00 00 01 b2 00 0e 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 161; CADTestBcnRx; Time: 434 (1970-01-01T00:07:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7431; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:17.240185] 41 5e 6f 32 a2 5c 00 00 01 b4 00 12 3a 9c f6 7d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 162; CADTestBcnRx; Time: 436 (1970-01-01T00:07:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7433; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:18.944064] 41 5e 6f 32 a3 5c 00 00 01 b6 00 16 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 163; CADTestBcnRx; Time: 438 (1970-01-01T00:07:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7435; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:19.278876] 41 5e 6f 32 a4 5e 00 00 01 b6 00 16 3a 9c f6 3d e2 7f 19 b4 6f d7 72 56 9a 99 34 81 01 8e c7 9c f3 75 cf 0f 6c 53 65 eb 
+PrCode: 94; ID: 94002; #Seq: 164; CADTestDataRx; Time: 438 (1970-01-01T00:07:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7435; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:20.067370] 41 5e 6f 32 a5 5c 00 00 01 b7 00 18 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 165; CADTestBcnRx; Time: 439 (1970-01-01T00:07:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7436; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:20.401940] 41 5e 6f 32 a6 5e 00 00 01 b7 00 18 3a 9c f6 3d e2 7f a2 a4 70 50 c5 17 c5 65 ee 2b c4 c0 c3 b0 40 33 b8 2c d1 86 d4 b7 
+PrCode: 94; ID: 94002; #Seq: 166; CADTestDataRx; Time: 439 (1970-01-01T00:07:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7436; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:22.316103] 41 5e 6f 32 a7 5c 00 00 01 b9 00 1c 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 167; CADTestBcnRx; Time: 441 (1970-01-01T00:07:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7438; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:22.653568] 41 5e 6f 32 a8 5e 00 00 01 b9 00 1c 3a 9c b5 3d e2 7f de 57 5d 46 bc e5 e6 07 4d f7 78 b2 b1 1d 97 62 24 b2 5e 2f 96 8a 
+PrCode: 94; ID: 94002; #Seq: 168; CADTestDataRx; Time: 441 (1970-01-01T00:07:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7438; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:50:23.440431] 41 5e 6f 32 a9 5c 00 00 01 ba 00 1e 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 169; CADTestBcnRx; Time: 442 (1970-01-01T00:07:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7439; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:23.775904] 41 5e 6f 32 aa 5e 00 00 01 ba 00 1e 3a 9c f6 3d e2 7f 91 d2 70 74 20 6e ea 0d 65 4e 03 b0 e0 ae 89 3c 32 7d 6c 9a c4 3b 
+PrCode: 94; ID: 94002; #Seq: 170; CADTestDataRx; Time: 442 (1970-01-01T00:07:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7439; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:24.564803] 41 5e 6f 32 ab 5c 00 00 01 bb 00 20 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 171; CADTestBcnRx; Time: 443 (1970-01-01T00:07:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7440; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:24.899903] 41 5e 6f 32 ac 5e 00 00 01 bb 00 20 3a 9c f6 3d e2 7f 89 57 92 71 74 1b 72 fd f2 7f f0 a0 27 c8 90 bb 9f 89 c3 a7 74 c5 
+PrCode: 94; ID: 94002; #Seq: 172; CADTestDataRx; Time: 443 (1970-01-01T00:07:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7440; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:25.689250] 41 5e 6f 32 ad 5c 00 00 01 bc 00 22 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 173; CADTestBcnRx; Time: 444 (1970-01-01T00:07:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7441; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:26.023845] 41 5e 6f 32 ae 5e 00 00 01 bd 00 22 3a 9c b5 3d e2 7f 42 12 cf f2 ab 53 ae a7 ac f3 47 ca fe e5 25 31 05 2e eb bd 59 c9 
+PrCode: 94; ID: 94002; #Seq: 174; CADTestDataRx; Time: 445 (1970-01-01T00:07:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7441; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:50:26.813338] 41 5e 6f 32 af 5c 00 00 01 bd 00 24 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 175; CADTestBcnRx; Time: 445 (1970-01-01T00:07:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7442; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:27.665130] 41 5e 6f 32 b0 5c 00 00 01 be 00 26 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 176; CADTestBcnRx; Time: 446 (1970-01-01T00:07:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7443; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:28.000876] 41 5e 6f 32 b1 5e 00 00 01 bf 00 26 3a 9c f6 3d e2 7f 6b 00 aa 3d 8d 8a 02 98 10 32 cc a9 40 98 0b 1d 2e a7 85 0c 27 f1 
+PrCode: 94; ID: 94002; #Seq: 177; CADTestDataRx; Time: 447 (1970-01-01T00:07:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7443; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:29.913498] 41 5e 6f 32 b2 5c 00 00 01 c0 00 2a 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 178; CADTestBcnRx; Time: 448 (1970-01-01T00:07:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7445; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:30.765349] 41 5e 6f 32 b3 5c 00 00 01 c1 00 2c 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 179; CADTestBcnRx; Time: 449 (1970-01-01T00:07:29Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7446; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:31.616592] 41 5e 6f 32 b4 5c 00 00 01 c2 00 2e 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 180; CADTestBcnRx; Time: 450 (1970-01-01T00:07:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7447; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:32.469239] 41 5e 6f 32 b5 5c 00 00 01 c3 00 30 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 181; CADTestBcnRx; Time: 451 (1970-01-01T00:07:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7448; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:34.173033] 41 5e 6f 32 b6 5c 00 00 01 c5 00 34 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 182; CADTestBcnRx; Time: 453 (1970-01-01T00:07:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7450; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:34.509001] 41 5e 6f 32 b7 5e 00 00 01 c5 00 34 3a 9c f6 3d e2 7f 2c ce a0 74 e8 09 de 65 a3 ee d6 3b bb 6e d0 fa d5 f7 b5 0e ac 6a 
+PrCode: 94; ID: 94002; #Seq: 183; CADTestDataRx; Time: 453 (1970-01-01T00:07:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7450; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:35.296317] 41 5e 6f 32 b8 5c 00 00 01 c6 00 36 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 184; CADTestBcnRx; Time: 454 (1970-01-01T00:07:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7451; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:35.632018] 41 5e 6f 32 b9 5e 00 00 01 c6 00 36 3a 9c f6 3d e2 7f 78 02 5a a0 b7 b0 5b 90 3b bc d0 31 d6 0b 4e ef ac 76 80 49 9a e8 
+PrCode: 94; ID: 94002; #Seq: 185; CADTestDataRx; Time: 454 (1970-01-01T00:07:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7451; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:36.422073] 41 5e 6f 32 ba 5c 00 00 01 c7 00 38 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 186; CADTestBcnRx; Time: 455 (1970-01-01T00:07:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7452; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:36.757714] 41 5e 6f 32 bb 5e 00 00 01 c7 00 38 3a 9c 37 7e e2 7f 88 75 b9 ec 66 c9 45 cd 9c 85 e9 2a 60 2f 25 56 70 3b 6b e7 89 3f 
+PrCode: 94; ID: 94002; #Seq: 187; CADTestDataRx; Time: 455 (1970-01-01T00:07:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7452; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:50:37.545569] 41 5e 6f 32 bc 5c 00 00 01 c8 00 3a 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 188; CADTestBcnRx; Time: 456 (1970-01-01T00:07:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7453; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:38.397619] 41 5e 6f 32 bd 5c 00 00 01 c9 00 3c 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 189; CADTestBcnRx; Time: 457 (1970-01-01T00:07:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7454; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:38.732588] 41 5e 6f 32 be 5e 00 00 01 c9 00 3c 3a 9c 37 3e e2 7f 8a 09 92 52 d3 8e 28 1c bc 6f ac d2 6a 64 33 7e 43 1b 16 2f 01 97 
+PrCode: 94; ID: 94002; #Seq: 190; CADTestDataRx; Time: 457 (1970-01-01T00:07:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7454; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:50:40.373832] 41 5e 6f 32 bf 5c 00 00 01 cb 00 40 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 191; CADTestBcnRx; Time: 459 (1970-01-01T00:07:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7456; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:41.496951] 41 5e 6f 32 c0 5c 00 00 01 cc 00 42 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 192; CADTestBcnRx; Time: 460 (1970-01-01T00:07:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7457; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:42.622189] 41 5e 6f 32 c1 5c 00 00 01 cd 00 44 3a 9c b9 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 193; CADTestBcnRx; Time: 461 (1970-01-01T00:07:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7458; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -6; Raw snr: 230; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:42.956187] 41 5e 6f 32 c2 5e 00 00 01 ce 00 44 3a 9c f6 3d e2 7f 5c 5c c8 7e e8 db b3 0f 5d 89 38 50 76 74 03 fe 47 06 11 84 3c fd 
+PrCode: 94; ID: 94002; #Seq: 194; CADTestDataRx; Time: 462 (1970-01-01T00:07:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7458; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:43.746095] 41 5e 6f 32 c3 5c 00 00 01 ce 00 46 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 195; CADTestBcnRx; Time: 462 (1970-01-01T00:07:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7459; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:44.080749] 41 5e 6f 32 c4 5e 00 00 01 cf 00 46 3a 9c 37 3e e2 7f f1 c9 6b 9d 43 35 bc 5e c2 eb 5f bd 3d 2d 35 e3 91 01 15 db 58 ff 
+PrCode: 94; ID: 94002; #Seq: 196; CADTestDataRx; Time: 463 (1970-01-01T00:07:43Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7459; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:50:44.869867] 41 5e 6f 32 c5 5c 00 00 01 cf 00 48 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 197; CADTestBcnRx; Time: 463 (1970-01-01T00:07:43Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7460; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:45.721875] 41 5e 6f 32 c6 5c 00 00 01 d0 00 4a 3a 9c b9 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 198; CADTestBcnRx; Time: 464 (1970-01-01T00:07:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7461; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -6; Raw snr: 230; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:46.573361] 41 5e 6f 32 c7 5c 00 00 01 d1 00 4c 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 199; CADTestBcnRx; Time: 465 (1970-01-01T00:07:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7462; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:47.425603] 41 5e 6f 32 c8 5c 00 00 01 d2 00 4e 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 200; CADTestBcnRx; Time: 466 (1970-01-01T00:07:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7463; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:47.762030] 41 5e 6f 32 c9 5e 00 00 01 d2 00 4e 3a 9c b5 3d e2 7f df 34 f3 0e ab 3a 84 3a 9f 35 fb 6a 29 28 a9 7a 95 80 ba f9 b9 1d 
+PrCode: 94; ID: 94002; #Seq: 201; CADTestDataRx; Time: 466 (1970-01-01T00:07:46Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7463; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:50:48.549746] 41 5e 6f 32 ca 5c 00 00 01 d3 00 50 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 202; CADTestBcnRx; Time: 467 (1970-01-01T00:07:47Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7464; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:49.674114] 41 5e 6f 32 cb 5c 00 00 01 d4 00 52 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 203; CADTestBcnRx; Time: 468 (1970-01-01T00:07:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7465; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:50.526052] 41 5e 6f 32 cc 5c 00 00 01 d5 00 54 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 204; CADTestBcnRx; Time: 469 (1970-01-01T00:07:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7466; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:51.377259] 41 5e 6f 32 cd 5c 00 00 01 d6 00 56 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 205; CADTestBcnRx; Time: 470 (1970-01-01T00:07:50Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7467; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:52.229743] 41 5e 6f 32 ce 5c 00 00 01 d7 00 58 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 206; CADTestBcnRx; Time: 471 (1970-01-01T00:07:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7468; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:53.081208] 41 5e 6f 32 cf 5c 00 00 01 d8 00 5a 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 207; CADTestBcnRx; Time: 472 (1970-01-01T00:07:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7469; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:53.416437] 41 5e 6f 32 d0 5e 00 00 01 d8 00 f0 3a 96 f6 3d e2 7f b8 0b 51 d0 e7 a5 4b 8f 12 01 f9 00 9c c4 6e 82 24 d6 c5 9c 24 c3 
+PrCode: 94; ID: 94002; #Seq: 208; CADTestDataRx; Time: 472 (1970-01-01T00:07:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7544; Tx Pow: 11; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:54.205809] 41 5e 6f 32 d1 5c 00 00 01 d9 00 5c 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 209; CADTestBcnRx; Time: 473 (1970-01-01T00:07:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7470; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:55.057339] 41 5e 6f 32 d2 5c 00 00 01 da 00 5e 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 210; CADTestBcnRx; Time: 474 (1970-01-01T00:07:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7471; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:55.394074] 41 5e 6f 32 d3 5e 00 00 01 da 00 5e 3a 9c 37 3e e2 7f f0 41 3d 27 c2 13 6d bc 92 60 bc 7c 5d 6f aa 5f e3 fb fc 85 a7 16 
+PrCode: 94; ID: 94002; #Seq: 211; CADTestDataRx; Time: 474 (1970-01-01T00:07:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7471; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:50:56.182007] 41 5e 6f 32 d4 5c 00 00 01 db 00 60 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 212; CADTestBcnRx; Time: 475 (1970-01-01T00:07:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7472; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:57.035431] 41 5e 6f 32 d5 5c 00 00 01 dc 00 62 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 213; CADTestBcnRx; Time: 476 (1970-01-01T00:07:56Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7473; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:57.368878] 41 5e 6f 32 d6 5e 00 00 01 dc 00 62 3a 9c b5 3d e2 7f ba 75 0a e1 68 9f 77 d7 08 c9 cc 0e 82 df b5 e3 b5 ef f8 ff fb e2 
+PrCode: 94; ID: 94002; #Seq: 214; CADTestDataRx; Time: 476 (1970-01-01T00:07:56Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7473; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:50:58.158337] 41 5e 6f 32 d7 5c 00 00 01 dd 00 64 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 215; CADTestBcnRx; Time: 477 (1970-01-01T00:07:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7474; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:50:58.492779] 41 5e 6f 32 d8 5e 00 00 01 dd 00 64 3a 9c f6 3d e2 7f 78 04 8e 2c 95 34 ec ab 26 ec ce 86 e1 10 19 12 8a 98 b7 e1 a1 b4 
+PrCode: 94; ID: 94002; #Seq: 216; CADTestDataRx; Time: 477 (1970-01-01T00:07:57Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7474; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:50:59.283157] 41 5e 6f 32 d9 5c 00 00 01 de 00 66 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 217; CADTestBcnRx; Time: 478 (1970-01-01T00:07:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7475; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:00.134017] 41 5e 6f 32 da 5c 00 00 01 df 00 68 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 218; CADTestBcnRx; Time: 479 (1970-01-01T00:07:59Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7476; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:00.985922] 41 5e 6f 32 db 5c 00 00 01 e0 00 6a 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 219; CADTestBcnRx; Time: 480 (1970-01-01T00:08:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7477; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:01.837621] 41 5e 6f 32 dc 5c 00 00 01 e0 00 6c 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 220; CADTestBcnRx; Time: 480 (1970-01-01T00:08:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7478; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:02.172663] 41 5e 6f 32 dd 5e 00 00 01 e1 00 6c 3a 9c f6 3d e2 7f 6a a2 a3 21 0a ad 2a be 20 bb 44 d0 dc ad 5d 29 c5 40 a4 21 cf 57 
+PrCode: 94; ID: 94002; #Seq: 221; CADTestDataRx; Time: 481 (1970-01-01T00:08:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7478; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:51:02.961860] 41 5e 6f 32 de 5c 00 00 01 e2 00 6e 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 222; CADTestBcnRx; Time: 482 (1970-01-01T00:08:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7479; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:03.296819] 41 5e 6f 32 df 5e 00 00 01 e2 00 6e 3a 9c f6 3d e2 7f 59 91 c7 e6 2c 88 93 bb 96 f7 64 cf 4f 22 74 ca 69 d6 f3 14 99 63 
+PrCode: 94; ID: 94002; #Seq: 223; CADTestDataRx; Time: 482 (1970-01-01T00:08:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7479; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:51:04.086085] 41 5e 6f 32 e0 5c 00 00 01 e3 00 70 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 224; CADTestBcnRx; Time: 483 (1970-01-01T00:08:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7480; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:04.937286] 41 5e 6f 32 e1 5c 00 00 01 e3 00 72 3a 9c 78 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 225; CADTestBcnRx; Time: 483 (1970-01-01T00:08:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7481; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -7; Raw snr: 226; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:05.790207] 41 5e 6f 32 e2 5c 00 00 01 e4 00 74 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 226; CADTestBcnRx; Time: 484 (1970-01-01T00:08:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7482; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:06.641906] 41 5e 6f 32 e3 5c 00 00 01 e5 00 76 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 227; CADTestBcnRx; Time: 485 (1970-01-01T00:08:05Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7483; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:06.976818] 41 5e 6f 32 e4 5e 00 00 01 e6 00 76 3a 9c f6 3d e2 7f 19 27 cc 7f 2d b5 d1 79 15 46 b3 bc 48 f1 a2 f2 52 2e fd 2d 00 81 
+PrCode: 94; ID: 94002; #Seq: 228; CADTestDataRx; Time: 486 (1970-01-01T00:08:06Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7483; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:51:07.766623] 41 5e 6f 32 e5 5c 00 00 01 e6 00 78 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 229; CADTestBcnRx; Time: 486 (1970-01-01T00:08:06Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7484; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:08.617896] 41 5e 6f 32 e6 5c 00 00 01 e7 00 7a 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 230; CADTestBcnRx; Time: 487 (1970-01-01T00:08:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7485; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:10.321121] 41 5e 6f 32 e7 5c 00 00 01 e9 00 7e 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 231; CADTestBcnRx; Time: 489 (1970-01-01T00:08:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7487; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:11.173298] 41 5e 6f 32 e8 5c 00 00 01 ea 00 80 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 232; CADTestBcnRx; Time: 490 (1970-01-01T00:08:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7488; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:12.025442] 41 5e 6f 32 e9 5c 00 00 01 eb 00 82 3a 9c 78 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 233; CADTestBcnRx; Time: 491 (1970-01-01T00:08:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7489; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -7; Raw snr: 226; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:12.877208] 41 5e 6f 32 ea 5c 00 00 01 eb 00 84 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 234; CADTestBcnRx; Time: 491 (1970-01-01T00:08:11Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7490; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:13.729073] 41 5e 6f 32 eb 5c 00 00 01 ec 00 86 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 235; CADTestBcnRx; Time: 492 (1970-01-01T00:08:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7491; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:14.580289] 41 5e 6f 32 ec 5c 00 00 01 ed 00 88 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 236; CADTestBcnRx; Time: 493 (1970-01-01T00:08:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7492; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:14.916860] 41 5e 6f 32 ed 5e 00 00 01 ed 00 88 3a 9c f6 3d e2 7f a9 b6 c4 c3 1b 00 73 09 2f 54 c1 25 29 eb 1e 7b ab 59 84 6e 9a c7 
+PrCode: 94; ID: 94002; #Seq: 237; CADTestDataRx; Time: 493 (1970-01-01T00:08:13Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7492; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:51:15.705216] 41 5e 6f 32 ee 5c 00 00 01 ee 00 8a 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 238; CADTestBcnRx; Time: 494 (1970-01-01T00:08:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7493; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:16.040173] 41 5e 6f 32 ef 5e 00 00 01 ef 00 8a 3a 9c 37 3e e2 7f 91 eb f9 5b 67 09 08 a7 6d a3 63 a2 90 f2 07 df 40 09 aa 13 80 ea 
+PrCode: 94; ID: 94002; #Seq: 239; CADTestDataRx; Time: 495 (1970-01-01T00:08:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7493; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:51:16.829252] 41 5e 6f 32 f0 5c 00 00 01 ef 00 8c 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 240; CADTestBcnRx; Time: 495 (1970-01-01T00:08:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7494; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:17.681192] 41 5e 6f 32 f1 5c 00 00 01 f0 00 8e 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 241; CADTestBcnRx; Time: 496 (1970-01-01T00:08:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7495; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:18.532483] 41 5e 6f 32 f2 5c 00 00 01 f1 00 90 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 242; CADTestBcnRx; Time: 497 (1970-01-01T00:08:17Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7496; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:19.384326] 41 5e 6f 32 f3 5c 00 00 01 f2 00 92 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 243; CADTestBcnRx; Time: 498 (1970-01-01T00:08:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7497; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:20.236918] 41 5e 6f 32 f4 5c 00 00 01 f3 00 94 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 244; CADTestBcnRx; Time: 499 (1970-01-01T00:08:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7498; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:21.088781] 41 5e 6f 32 f5 5c 00 00 01 f4 00 96 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 245; CADTestBcnRx; Time: 500 (1970-01-01T00:08:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7499; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:21.423695] 41 5e 6f 32 f6 5e 00 00 01 f4 00 96 3a 9c f6 3d e2 7f 89 db d0 d0 fd ba 37 1b b2 12 b7 d3 75 d0 fb 24 ec c5 86 a9 a5 f9 
+PrCode: 94; ID: 94002; #Seq: 246; CADTestDataRx; Time: 500 (1970-01-01T00:08:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7499; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:51:22.214000] 41 5e 6f 32 f7 5c 00 00 01 f5 00 98 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 247; CADTestBcnRx; Time: 501 (1970-01-01T00:08:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7500; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:23.065185] 41 5e 6f 32 f8 5c 00 00 01 f6 00 9a 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 248; CADTestBcnRx; Time: 502 (1970-01-01T00:08:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7501; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:23.916747] 41 5e 6f 32 f9 5c 00 00 01 f6 00 9c 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 249; CADTestBcnRx; Time: 502 (1970-01-01T00:08:22Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7502; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:24.768156] 41 5e 6f 32 fa 5c 00 00 01 f7 00 9e 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 250; CADTestBcnRx; Time: 503 (1970-01-01T00:08:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7503; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:25.103809] 41 5e 6f 32 fb 5e 00 00 01 f8 00 9e 3a 9c 74 3d e2 7f 27 a3 ff c5 e7 46 ab 08 74 1b a2 87 4b e7 de 42 95 9c 0b d5 c3 56 
+PrCode: 94; ID: 94002; #Seq: 251; CADTestDataRx; Time: 504 (1970-01-01T00:08:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7503; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:51:26.744618] 41 5e 6f 32 fc 5c 00 00 01 f9 00 a2 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 252; CADTestBcnRx; Time: 505 (1970-01-01T00:08:25Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7505; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:28.448488] 41 5e 6f 32 fd 5c 00 00 01 fb 00 a6 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 253; CADTestBcnRx; Time: 507 (1970-01-01T00:08:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7507; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:29.299861] 41 5e 6f 32 fe 5c 00 00 01 fc 00 a8 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 254; CADTestBcnRx; Time: 508 (1970-01-01T00:08:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7508; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:29.634597] 41 5e 6f 32 ff 5e 00 00 01 fc 60 a8 3a 9a b5 3d e2 7f 81 05 0f 30 50 7f 25 e5 30 02 24 82 7e 25 82 5a 91 40 99 96 38 14 
+PrCode: 94; ID: 94002; #Seq: 255; CADTestDataRx; Time: 508 (1970-01-01T00:08:28Z); Node ID: 0; SF: 6; BW: 0; Pkt ID: 7508; Tx Pow: 13; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:51:31.276032] 41 5e 6f 32 00 5c 00 00 01 fe 00 ac 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 0; CADTestBcnRx; Time: 510 (1970-01-01T00:08:30Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7510; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:32.400868] 41 5e 6f 32 01 5c 00 00 01 ff 00 ae 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 1; CADTestBcnRx; Time: 511 (1970-01-01T00:08:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7511; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:32.735969] 41 5e 6f 32 02 5e 00 00 01 ff 00 ae 3a 9c b5 3d e2 7f 57 fa 1f 8d 9a b2 2f 95 8c 61 d4 de 39 17 52 84 a1 4f de 0e e7 fa 
+PrCode: 94; ID: 94002; #Seq: 2; CADTestDataRx; Time: 511 (1970-01-01T00:08:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7511; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:51:33.524972] 41 5e 6f 32 03 5c 00 00 02 00 00 b0 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 3; CADTestBcnRx; Time: 512 (1970-01-01T00:08:32Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7512; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:34.376699] 41 5e 6f 32 04 5c 00 00 02 01 00 b2 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 4; CADTestBcnRx; Time: 513 (1970-01-01T00:08:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7513; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:34.713453] 41 5e 6f 32 05 5e 00 00 02 01 00 b2 3a 9c b5 3d e2 7f fa 21 65 56 92 ac 9a c4 4a 4f 09 4c 4f 8d e9 98 84 79 0d 78 4a bb 
+PrCode: 94; ID: 94002; #Seq: 5; CADTestDataRx; Time: 513 (1970-01-01T00:08:33Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7513; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:51:35.501191] 41 5e 6f 32 06 5c 00 00 02 02 00 b4 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 6; CADTestBcnRx; Time: 514 (1970-01-01T00:08:34Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7514; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:36.352505] 41 5e 6f 32 07 5c 00 00 02 03 00 b6 3a 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 7; CADTestBcnRx; Time: 515 (1970-01-01T00:08:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7515; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:36.687942] 41 5e 6f 32 08 5e 00 00 02 03 00 b6 3a 9c f6 3d e2 7f 12 76 09 a9 e0 d0 c6 fc 45 6c 00 7b 34 f6 b9 23 b7 f4 7d 40 5b 01 
+PrCode: 94; ID: 94002; #Seq: 8; CADTestDataRx; Time: 515 (1970-01-01T00:08:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7515; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:51:38.329050] 41 5e 6f 32 09 5c 00 00 02 05 00 ba 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 9; CADTestBcnRx; Time: 517 (1970-01-01T00:08:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7517; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:42.860430] 41 5e 6f 32 0a 5c 00 00 02 09 00 c4 3a 9c 74 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 10; CADTestBcnRx; Time: 521 (1970-01-01T00:08:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7522; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:46.813241] 41 5e 6f 32 0b 5c 00 00 02 0d 00 cc 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 11; CADTestBcnRx; Time: 525 (1970-01-01T00:08:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7526; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:48.516557] 41 5e 6f 32 0c 5c 00 00 02 0f 00 d0 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 12; CADTestBcnRx; Time: 527 (1970-01-01T00:08:47Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7528; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:48.851676] 41 5e 6f 32 0d 5e 00 00 02 0f 01 d0 3a 9c 74 3d e2 7f e3 ea a6 94 42 5f af a1 50 ca e5 58 44 1f bd e0 e5 76 47 aa bc 4b 
+PrCode: 94; ID: 94002; #Seq: 13; CADTestDataRx; Time: 527 (1970-01-01T00:08:47Z); Node ID: 1; SF: 0; BW: 0; Pkt ID: 7528; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:51:50.491945] 41 5e 6f 32 0e 5c 00 00 02 11 00 d4 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 14; CADTestBcnRx; Time: 529 (1970-01-01T00:08:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7530; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:50.826766] 41 5e 6f 32 0f 5e 00 00 02 11 00 d4 3a 9c b5 3d e2 7f 46 57 a5 6c 68 0f 5d b5 e0 a1 1e 84 bf 7f f3 b1 22 1b 7e ed 59 31 
+PrCode: 94; ID: 94002; #Seq: 15; CADTestDataRx; Time: 529 (1970-01-01T00:08:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7530; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:51:51.616376] 41 5e 6f 32 10 5c 00 00 02 12 00 d6 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 16; CADTestBcnRx; Time: 530 (1970-01-01T00:08:50Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7531; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:53.320924] 41 5e 6f 32 11 5c 00 00 02 14 00 da 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 17; CADTestBcnRx; Time: 532 (1970-01-01T00:08:52Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7533; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:54.172748] 41 5e 6f 32 12 5c 00 00 02 15 00 dc 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 18; CADTestBcnRx; Time: 533 (1970-01-01T00:08:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7534; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:55.024941] 41 5e 6f 32 13 5c 00 00 02 16 00 de 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 19; CADTestBcnRx; Time: 534 (1970-01-01T00:08:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7535; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:55.359382] 41 5e 6f 32 14 5e 00 00 02 16 00 de 3a 9c b5 3d e2 7f 93 c5 6d d5 ec e9 6d 43 26 ce 22 12 5d ad e2 f5 e7 40 9a 73 3c 80 
+PrCode: 94; ID: 94002; #Seq: 20; CADTestDataRx; Time: 534 (1970-01-01T00:08:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7535; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:51:56.148370] 41 5e 6f 32 15 5c 00 00 02 17 00 e0 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 21; CADTestBcnRx; Time: 535 (1970-01-01T00:08:55Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7536; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:51:59.828836] 41 5e 6f 32 16 5c 00 00 02 1a 00 e8 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 22; CADTestBcnRx; Time: 538 (1970-01-01T00:08:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7540; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:01.803540] 41 5e 6f 32 17 5c 00 00 02 1c 00 ec 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 23; CADTestBcnRx; Time: 540 (1970-01-01T00:09:00Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7542; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:02.138492] 41 5e 6f 32 18 5e 00 00 02 1d 40 ec 3e 9c b5 3d e2 7f 34 d5 8d 2c fd 10 9c 4b 34 9c 34 a5 32 8a 0b 27 5a 52 ca a8 8c 5b 
+PrCode: 94; ID: 94002; #Seq: 24; CADTestDataRx; Time: 541 (1970-01-01T00:09:01Z); Node ID: 0; SF: 4; BW: 0; Pkt ID: 8054; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:52:02.928576] 41 5e 6f 32 19 5c 00 00 02 1d 00 ee 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 25; CADTestBcnRx; Time: 541 (1970-01-01T00:09:01Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7543; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:03.263404] 41 5e 6f 32 1a 5e 00 00 02 1e 00 ee 3a 9c 74 3d e2 7f 00 62 aa 8a e6 97 9d f9 cb 8b 49 00 75 e4 b7 bb a0 6a e2 6d 75 60 
+PrCode: 94; ID: 94002; #Seq: 26; CADTestDataRx; Time: 542 (1970-01-01T00:09:02Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7543; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -11; Raw snr: 210
+
+[2025-04-24 09:52:04.903705] 41 5e 6f 32 1b 5c 00 00 02 1f 00 f2 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 27; CADTestBcnRx; Time: 543 (1970-01-01T00:09:03Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7545; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:05.755693] 41 5e 6f 32 1c 5c 00 00 02 20 00 f4 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 28; CADTestBcnRx; Time: 544 (1970-01-01T00:09:04Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7546; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:06.880118] 41 5e 6f 32 1d 5c 00 00 02 21 00 f6 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 29; CADTestBcnRx; Time: 545 (1970-01-01T00:09:05Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7547; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:07.214452] 41 5e 6f 32 1e 5e 00 00 02 22 00 f6 3a 9c f6 3d e2 7f 11 7f a7 ab 4f 0c e9 62 1e 87 50 4b 7a db 99 76 5b 62 eb 1b bf 01 
+PrCode: 94; ID: 94002; #Seq: 30; CADTestDataRx; Time: 546 (1970-01-01T00:09:06Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7547; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:52:08.004116] 41 5e 6f 32 1f 5c 00 00 02 23 00 f8 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 31; CADTestBcnRx; Time: 547 (1970-01-01T00:09:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7548; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:08.857327] 41 5e 6f 32 20 5c 00 00 02 23 00 fa 3a 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 32; CADTestBcnRx; Time: 547 (1970-01-01T00:09:07Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7549; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:09.708242] 41 5e 6f 32 21 5c 00 00 02 24 00 fc 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 33; CADTestBcnRx; Time: 548 (1970-01-01T00:09:08Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7550; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:10.560268] 41 5e 6f 32 22 5c 00 00 02 25 00 fe 3a 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 34; CADTestBcnRx; Time: 549 (1970-01-01T00:09:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7551; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:10.895181] 41 5e 6f 32 23 5e 00 00 02 25 00 fe 3a 9c b5 3d e2 7f 0a 3f 20 59 58 77 ff e8 50 83 f1 1b bf 41 9a b9 19 bf fd 61 83 df 
+PrCode: 94; ID: 94002; #Seq: 35; CADTestDataRx; Time: 549 (1970-01-01T00:09:09Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7551; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:52:11.684387] 41 5e 6f 32 24 5c 00 00 02 26 00 00 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 36; CADTestBcnRx; Time: 550 (1970-01-01T00:09:10Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7552; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:13.932292] 41 5e 6f 32 25 5c 00 00 02 28 00 04 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 37; CADTestBcnRx; Time: 552 (1970-01-01T00:09:12Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7554; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:15.909073] 41 5e 6f 32 26 5c 00 00 02 2a 00 08 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 38; CADTestBcnRx; Time: 554 (1970-01-01T00:09:14Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7556; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:16.243731] 41 5e 6f 32 27 5e 00 00 02 2b 00 08 3b 9c b5 3d e2 7f e8 6a 52 30 75 e1 24 95 d8 49 47 16 e8 07 de dd 6f 12 71 8f 11 c1 
+PrCode: 94; ID: 94002; #Seq: 39; CADTestDataRx; Time: 555 (1970-01-01T00:09:15Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7556; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:52:17.032182] 41 5e 6f 32 28 5c 00 00 02 2c 00 0a 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 40; CADTestBcnRx; Time: 556 (1970-01-01T00:09:16Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7557; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:19.009345] 41 5e 6f 32 29 5c 00 00 02 2e 00 0e 3b 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 41; CADTestBcnRx; Time: 558 (1970-01-01T00:09:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7559; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:19.861217] 41 5e 6f 32 2a 5c 00 00 02 2e 00 10 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 42; CADTestBcnRx; Time: 558 (1970-01-01T00:09:18Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7560; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:20.713285] 41 5e 6f 32 2b 5c 00 00 02 2f 00 12 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 43; CADTestBcnRx; Time: 559 (1970-01-01T00:09:19Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7561; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:21.565001] 41 5e 6f 32 2c 5c 00 00 02 30 00 14 3b 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 44; CADTestBcnRx; Time: 560 (1970-01-01T00:09:20Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7562; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:22.688031] 41 5e 6f 32 2d 5c 00 00 02 31 00 16 3b 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 45; CADTestBcnRx; Time: 561 (1970-01-01T00:09:21Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7563; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:24.936996] 41 5e 6f 32 2e 5c 00 00 02 33 00 1a 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 46; CADTestBcnRx; Time: 563 (1970-01-01T00:09:23Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7565; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:25.789102] 41 5e 6f 32 2f 5c 00 00 02 34 00 1c 3b 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 47; CADTestBcnRx; Time: 564 (1970-01-01T00:09:24Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7566; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:27.492772] 41 5e 6f 32 30 5c 00 00 02 36 00 20 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 48; CADTestBcnRx; Time: 566 (1970-01-01T00:09:26Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7568; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:28.344814] 41 5e 6f 32 31 5c 00 00 02 37 00 22 3b 9c b9 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 49; CADTestBcnRx; Time: 567 (1970-01-01T00:09:27Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7569; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -6; Raw snr: 230; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:29.468980] 41 5e 6f 32 32 5c 00 00 02 38 00 24 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 50; CADTestBcnRx; Time: 568 (1970-01-01T00:09:28Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7570; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:32.569259] 41 5e 6f 32 33 5c 00 00 02 3b 00 2a 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 51; CADTestBcnRx; Time: 571 (1970-01-01T00:09:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7573; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:32.904095] 41 5e 6f 32 34 5e 00 00 02 3b 00 2a 3b 9c b5 3d e2 7f e7 82 c4 28 30 8d ba 43 36 49 be b4 ff b9 2a dc 82 4e 73 41 b2 fc 
+PrCode: 94; ID: 94002; #Seq: 52; CADTestDataRx; Time: 571 (1970-01-01T00:09:31Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7573; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:52:36.792902] 41 5e 6f 32 35 5c 00 00 02 3f 00 32 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 53; CADTestBcnRx; Time: 575 (1970-01-01T00:09:35Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7577; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:37.128938] 41 5e 6f 32 36 5e 00 00 02 40 00 32 3b 9c b5 3d e2 7f 58 3a 7e bf c9 c8 21 c0 85 8a 03 89 eb 35 05 24 72 7c 76 27 13 3c 
+PrCode: 94; ID: 94002; #Seq: 54; CADTestDataRx; Time: 576 (1970-01-01T00:09:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7577; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:52:37.918059] 41 5e 6f 32 37 5c 00 00 02 40 00 34 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 55; CADTestBcnRx; Time: 576 (1970-01-01T00:09:36Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7578; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:38.769860] 41 5e 6f 32 38 5c 00 00 02 41 00 36 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 56; CADTestBcnRx; Time: 577 (1970-01-01T00:09:37Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7579; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:39.621927] 41 5e 6f 32 39 5c 00 00 02 42 00 38 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 57; CADTestBcnRx; Time: 578 (1970-01-01T00:09:38Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7580; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:40.473625] 41 5e 6f 32 3a 5c 00 00 02 43 00 3a 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 58; CADTestBcnRx; Time: 579 (1970-01-01T00:09:39Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7581; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:41.325367] 41 5e 6f 32 3b 5c 00 00 02 44 00 3c 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 59; CADTestBcnRx; Time: 580 (1970-01-01T00:09:40Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7582; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:42.177308] 41 5e 6f 32 3c 5c 00 00 02 45 00 3e 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 60; CADTestBcnRx; Time: 581 (1970-01-01T00:09:41Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7583; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:43.028527] 41 5e 6f 32 3d 5c 00 00 02 46 00 40 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 61; CADTestBcnRx; Time: 582 (1970-01-01T00:09:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7584; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:43.364484] 41 5e 6f 32 3e 5e 00 00 02 46 00 40 3b 9c 37 3e e2 7f 5e 2f 7a 45 f4 26 1e f5 8b df 86 3f 4d 13 b0 f8 f9 a9 46 b0 b5 33 
+PrCode: 94; ID: 94002; #Seq: 62; CADTestDataRx; Time: 582 (1970-01-01T00:09:42Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7584; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222
+
+[2025-04-24 09:52:44.153473] 41 5e 6f 32 3f 5c 00 00 02 47 00 42 3b 9c f6 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 63; CADTestBcnRx; Time: 583 (1970-01-01T00:09:43Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7585; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:45.004379] 41 5e 6f 32 40 5c 00 00 02 48 00 44 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 64; CADTestBcnRx; Time: 584 (1970-01-01T00:09:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7586; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:45.856265] 41 5e 6f 32 41 5c 00 00 02 48 00 46 3b 9c 78 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 65; CADTestBcnRx; Time: 584 (1970-01-01T00:09:44Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7587; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -7; Raw snr: 226; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:46.708794] 41 5e 6f 32 42 5c 00 00 02 49 00 48 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 66; CADTestBcnRx; Time: 585 (1970-01-01T00:09:45Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7588; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:49.537204] 41 5e 6f 32 43 5c 00 00 02 4c 00 4e 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 67; CADTestBcnRx; Time: 588 (1970-01-01T00:09:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7591; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:49.871024] 41 5e 6f 32 44 5e 00 00 02 4c 00 4e 3b 9c b5 3d e2 7f e4 a9 fb 70 cf e5 1c ae a8 a1 d2 53 10 df 84 a7 46 8a 2c 40 a5 8c 
+PrCode: 94; ID: 94002; #Seq: 68; CADTestDataRx; Time: 588 (1970-01-01T00:09:48Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7591; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214
+
+[2025-04-24 09:52:50.661280] 41 5e 6f 32 45 5c 00 00 02 4d 00 50 3b 9c b9 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 69; CADTestBcnRx; Time: 589 (1970-01-01T00:09:49Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7592; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -6; Raw snr: 230; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:50.995114] 41 5e 6f 32 46 5e 00 00 02 4e 00 50 3b 9c b9 7e e2 7f f8 16 5f 5a 29 4d 60 2c 16 a9 98 d0 ef 6d a0 b6 29 cc 6b 34 d6 34 
+PrCode: 94; ID: 94002; #Seq: 70; CADTestDataRx; Time: 590 (1970-01-01T00:09:50Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7592; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -6; Raw snr: 230
+
+[2025-04-24 09:52:51.784344] 41 5e 6f 32 47 5c 00 00 02 4e 00 52 3b 9c 78 7e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 71; CADTestBcnRx; Time: 590 (1970-01-01T00:09:50Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7593; Tx Pow: 14; Rssi[dB]: -119; Snr[dB]: -7; Raw snr: 226; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:52.118999] 41 5e 6f 32 48 5e 00 00 02 4f 00 52 3b 9c f6 3d e2 7f 9e e8 74 0a 49 fd 92 2a c3 89 ee 2c 5f 18 79 10 6e 96 48 e3 c0 66 
+PrCode: 94; ID: 94002; #Seq: 72; CADTestDataRx; Time: 591 (1970-01-01T00:09:51Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7593; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -9; Raw snr: 218
+
+[2025-04-24 09:52:54.033503] 41 5e 6f 32 49 5c 00 00 02 51 00 56 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 73; CADTestBcnRx; Time: 593 (1970-01-01T00:09:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7595; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:54.885177] 41 5e 6f 32 4a 5c 00 00 02 51 00 58 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 74; CADTestBcnRx; Time: 593 (1970-01-01T00:09:53Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7596; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:55.736749] 41 5e 6f 32 4b 5c 00 00 02 52 00 5a 3b 9c 37 3e e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 75; CADTestBcnRx; Time: 594 (1970-01-01T00:09:54Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7597; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -8; Raw snr: 222; Off Dev 1: 10; Off Dev 2: 10
+
+[2025-04-24 09:52:59.688653] 41 5e 6f 32 4c 5c 00 00 02 56 00 62 3b 9c b5 3d e2 3f 0a 0a 
+PrCode: 94; ID: 94002; #Seq: 76; CADTestBcnRx; Time: 598 (1970-01-01T00:09:58Z); Node ID: 0; SF: 0; BW: 0; Pkt ID: 7601; Tx Pow: 14; Rssi[dB]: -120; Snr[dB]: -10; Raw snr: 214; Off Dev 1: 10; Off Dev 2: 10
