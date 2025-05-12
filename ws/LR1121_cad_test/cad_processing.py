@@ -143,7 +143,7 @@ def show_rssi_snr(rssi_collection, snr_collection, x_axis_collection):
 
     axs[0, 0].set_title("RSSI over Time")
     axs[0, 0].set_xlabel("# Iteration")
-    axs[0, 0].set_ylabel("RSSI (dB)")
+    axs[0, 0].set_ylabel("RSSI (dBm)")
     axs[0, 0].legend()
     axs[0, 0].grid(True)
 
@@ -152,7 +152,7 @@ def show_rssi_snr(rssi_collection, snr_collection, x_axis_collection):
         axs[0, 1].hist(rssi_collection[node_idx][0], bins=20, alpha=0.5, color=COLORS[node_idx], label=f'Node {node_idx + 1}')
 
     axs[0, 1].set_title("RSSI Distribution")
-    axs[0, 1].set_xlabel("RSSI (dB)")
+    axs[0, 1].set_xlabel("RSSI (dBm)")
     axs[0, 1].set_ylabel("Frequency")
     axs[0, 1].legend()
     axs[0, 1].grid(True)

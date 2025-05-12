@@ -5,11 +5,11 @@ from datetime import datetime
 import seaborn as sns
 
 ### Params to configure by the user
-_TEST_ID = '01'
+_TEST_ID = '02'
 _NODES_ID = [0, 1, 2]
 _PATH_TEMPLATE = 'data/rf_switch_test/test{}/{}.log'
 _LOW_LIMIT_PKT_ID = 0
-_HIGH_LIMIT_PKT_ID = 700
+_HIGH_LIMIT_PKT_ID = 5000
 
 
 ### Data required by the script
@@ -134,25 +134,26 @@ def show_rssi_snr(rssi_collection, snr_collection, x_axis_collection):
     COLORS = ['#EE7733', '#0077BB', '#33BBEE', '#EE3377', '#CC3311', '#009988', '#BBBBBB']
 
     fig, axs = plt.subplots(2, 2, figsize=(14, 10))  # 2 rows, 2 columns
-
+    label_test = ['Actual RF Switch config', 'Fixed RF Switch config']
     # --- ROW 1, COL 1: RSSI over time ---
     for node_idx in range(len(rssi_collection)):
         y_rssi_axis = rssi_collection[node_idx][0]
         x_axis = x_axis_collection[node_idx][0]
-        axs[0, 0].scatter(x_axis, y_rssi_axis, color=COLORS[node_idx], label=f'Node {node_idx + 1}', alpha=0.5)
-
+        axs[0, 0].scatter(x_axis, y_rssi_axis, color=COLORS[node_idx], label=f'{label_test[node_idx]}', alpha=0.5)
+    print(f'x_axis: {len(x_axis)}')
+    print(f'y_axis: {len(y_rssi_axis)}')
     axs[0, 0].set_title("RSSI over Time")
     axs[0, 0].set_xlabel("# Iteration")
-    axs[0, 0].set_ylabel("RSSI (dB)")
+    axs[0, 0].set_ylabel("RSSI (dBm)")
     axs[0, 0].legend()
     axs[0, 0].grid(True)
 
     # --- ROW 1, COL 2: RSSI Histogram ---
     for node_idx in range(len(rssi_collection)):
-        axs[0, 1].hist(rssi_collection[node_idx][0], bins=20, alpha=0.5, color=COLORS[node_idx], label=f'Node {node_idx + 1}')
+        axs[0, 1].hist(rssi_collection[node_idx][0], bins=20, alpha=0.5, color=COLORS[node_idx], label=f'{label_test[node_idx]}')
 
     axs[0, 1].set_title("RSSI Distribution")
-    axs[0, 1].set_xlabel("RSSI (dB)")
+    axs[0, 1].set_xlabel("RSSI (dBm)")
     axs[0, 1].set_ylabel("Frequency")
     axs[0, 1].legend()
     axs[0, 1].grid(True)
@@ -161,7 +162,7 @@ def show_rssi_snr(rssi_collection, snr_collection, x_axis_collection):
     for node_idx in range(len(snr_collection)):
         y_snr_axis = snr_collection[node_idx][0]
         x_axis = x_axis_collection[node_idx][0]
-        axs[1, 0].plot(x_axis, y_snr_axis, color=COLORS[node_idx], marker='x', label=f'Node {node_idx + 1}', alpha=0.5)
+        axs[1, 0].plot(x_axis, y_snr_axis, color=COLORS[node_idx], marker='x', label=f'{label_test[node_idx]}', alpha=0.5)
 
     axs[1, 0].set_title("SNR over Time")
     axs[1, 0].set_xlabel("# Iteration")
@@ -171,7 +172,7 @@ def show_rssi_snr(rssi_collection, snr_collection, x_axis_collection):
 
     # --- ROW 2, COL 2: SNR Histogram ---
     for node_idx in range(len(snr_collection)):
-        axs[1, 1].hist(snr_collection[node_idx][0], bins=20, alpha=0.5, color=COLORS[node_idx], label=f'Node {node_idx + 1}')
+        axs[1, 1].hist(snr_collection[node_idx][0], bins=20, alpha=0.5, color=COLORS[node_idx], label=f'{label_test[node_idx]}')
 
     axs[1, 1].set_title("SNR Distribution")
     axs[1, 1].set_xlabel("SNR (dB)")
@@ -244,8 +245,9 @@ def show_results(multiple_data_container):
     # print(node_all_data)
     for node_idx in range(len(y_axis_collection)):
         x_axis = x_axis_collection[node_idx]
-        print(x_axis)
         y_axis = y_axis_collection[node_idx]
+        print(f'x_axis: {x_axis}')
+        print(f'y_axis: {y_axis}')
         if ('busy_channel' in x_axis[1]):
             plt.bar(x_axis, y_axis, color=COLORS[node_idx], width=0.4, label=f'Node: {node_idx + 1}, busy_channel/beacn_received = {y_axis[1]/y_axis[0]:.3f}', alpha=0.6)
         elif ('data_frame_received' in x_axis[1]):
